@@ -19,7 +19,8 @@ async function setClock() {
       const t1 = performance.now(), date = Date.parse(r.headers.get('date'));
       if (!date) return;
       // The Date header is in whole seconds, so assume the middle of that second.
-      const server = date / 1000 + Number(r.headers.get('age') || 0) + 0.5 - (t0 + t1) / 2000;
+      // Don't add the Age header: GitHub Pages already sends the current time in Date, even for cached files.
+      const server = date / 1000 + 0.5 - (t0 + t1) / 2000;
       if (!best || t1 - t0 < best.rtt) best = { rtt: t1 - t0, server };
     }
     // Leave an accurate device clock alone: it is finer-grained than the header.
