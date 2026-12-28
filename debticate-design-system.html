@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Debticate design system, Ian Bonaparte</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="A component library and interface redesign for Debticate, a fintech loan syndication platform.">
+<meta property="og:title" content="Debticate design system, Ian Bonaparte">
+<meta property="og:description" content="A component library and interface redesign for Debticate, a fintech loan syndication platform.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&display=swap">
+<meta property="og:url" content="https://ianbonaparte.com/debticate-design-system.html">
+<meta property="og:image" content="https://ianbonaparte.com/images/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://ianbonaparte.com/debticate-design-system.html">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top wrap">
+  <a href="./">Ian Bonaparte</a>
+  <nav aria-label="Main">
+    <a href="./#work">Work</a>
+    <a href="./#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+<div class="wrap case">
+  <h1>Debticate design system</h1>
+  <p class="lede">A component library that let a loan syndication platform replace its 2000s interface and build custom screens for clients quickly.</p>
+  <dl class="facts"><div><dt>Role</dt><dd>Designer and front-end engineer</dd></div><div><dt>Year</dt><dd>2024–26</dd></div></dl>
+</div>
+<div class="plane sky"><figure class="wrap shot"><picture><source media="(max-width: 600px)" srcset="images/debticate-deal-page-mobile.webp" width="780" height="1574"><img src="images/debticate-deal-page.webp" srcset="images/debticate-deal-page-1000.webp 1000w, images/debticate-deal-page.webp 2000w" sizes="(max-width: 1320px) 90vw, 1190px" width="2000" height="1090" alt="Debticate deal page with contacts, a calendar and a contact details table"></picture><figcaption>A deal page from the component library, shown with sample data.</figcaption></figure></div>
+<div class="wrap body">
+<section><h2>Results</h2><div><ul class="outcomes" role="list">
+<li>Functionality “genuinely ahead of its competition,” <a href="https://www.linkedin.com/feed/update/urn:li:share:7423085145429078016/">according to a client on LinkedIn</a></li>
+<li>Engineers deploying new pages 100% faster, with consistency</li>
+<li>A core interface that works without JavaScript, which is only there to enhance it</li>
+<li>A pixel-perfect Claude Design skill</li>
+<li>The ability to spin up designs for new experiences in minutes</li>
+</ul></div></section>
+<section class="divided"><h2>The problem</h2><div><p>There was no shared visual language. Buttons that did the same job looked different from page to page, because each engineer had written their own CSS. Whether a page felt consistent came down to who had built it.</p></div></section>
+<section><h2>Building the system</h2><div><p>I used atomic design, so larger pieces are assembled from smaller ones. A button lives in one place, with its variants written down. Accessible, semantic HTML and predictable BEM class names mean engineers can find the right component and reuse it without asking me.</p></div></section>
+</div>
+<div class="plane sky"><figure class="wrap shot icons"><picture><source media="(max-width: 600px)" srcset="images/debticate-icons-mobile.webp" width="844" height="946"><img src="images/debticate-icons.webp" width="1644" height="946" alt="Twelve line icons from the library, including deals, companies and calendar, each labeled with its CSS class name" loading="lazy"></picture><figcaption>Part of the fully custom CSS icon library. Engineers add an icon by its class name.</figcaption></figure></div>
+<div class="wrap body">
+<section><h2>Custom interfaces, built quickly</h2><div><p>With the components in place, a custom screen for a client no longer started from scratch. We could assemble it from existing parts and have it ready for QA sooner.</p>
+<p>An AI assistant is the clearest example. It was a new kind of interface for the product, and it went from the original idea to deployment in under 60 days.</p></div></section>
+<section><h2>Works with or without JavaScript</h2><div><p>The core interface works without JavaScript. Scripts are only there to make it faster and smoother, an approach known as progressive enhancement.</p>
+<p>The search page is a great showcase for this. With JavaScript, results update almost instantly as filters change. If it is turned off, or breaks for any reason, a button appears so people can still run the search themselves.</p></div></section>
+</div>
+<div class="plane stone"><figure class="wrap modes">
+<div><h3>With JavaScript</h3><p>Picking a filter updates the results.</p><img src="images/debticate-filters-js-on.webp" width="596" height="1010" alt="Search filters with Calls ticked and no button to press" loading="lazy"></div>
+<div><h3>Without JavaScript</h3><p>Picking a filter brings up “Apply Filters.”</p><img src="images/debticate-filters-js-off.webp" width="596" height="1010" alt="The same search filters with Calls ticked, and Cancel and Apply Filters buttons at the bottom" loading="lazy"></div>
+<figcaption>The search page filters from the component library, shown with sample data.</figcaption>
+</figure></div>
+<div class="wrap body">
+<section id="claude"><h2>Designing and building with Claude</h2><div><p>The design system came two years before we started designing with AI, and AI is where its value really showed. Because the components, spacing and variants were already defined, I could train our own company Claude Design skill on them. We now assemble new designs even faster, and they come out pixel perfect.</p>
+<p>Engineers work from the same system. They use Claude to build the approved design from components that already exist in code, which gets new experiences into production even faster.</p></div></section>
+</div>
+<div class="wrap"><p class="next"><span>Next project</span><a href="enchanted-village.html">The Enchanted Village</a></p></div>
+</main>
+<section class="sage" id="contact">
+  <div class="wrap contact">
+    <h2>Have a site or product that needs work?</h2>
+    <div>
+    <p>Tell me what it is, what is going wrong and when you need it. A few lines are enough to start.</p>
+    <p class="mail"><a href="mailto:IanNBonaparte@gmail.com">IanNBonaparte@gmail.com</a></p>
+    <p><a href="https://www.linkedin.com/in/ian-napoleon-bonaparte/">LinkedIn</a></p>
+    </div>
+  </div>
+</section>
+<footer class="wrap"><span>© 2026 Ian Bonaparte</span><span>Boston, MA</span></footer>
+</body>
+</html>
