@@ -33,8 +33,10 @@
     <div class="controls">
       <button id="live" hidden>Back to live</button>
       <span class="spacer"></span>
-      <button id="mute" aria-pressed="false">Mute</button>
-      <label>Volume <input id="volume" type="range" min="0" max="100" value="70"></label>
+      <div class="vol" id="vol">
+        <button id="mute" aria-label="Mute" aria-pressed="false" title="Mute"><svg viewBox="0 0 24 20" width="24" height="20" aria-hidden="true"><path d="M2 7h4l6-5v16l-6-5H2z" fill="currentColor"/><path d="M15 6.5a5 5 0 0 1 0 7M18 3.5a9.2 9.2 0 0 1 0 13" fill="none" stroke="currentColor" stroke-width="2.2"/><g class="slash" fill="none"><path d="M3 1l18 18" stroke="var(--b)" stroke-width="6.5"/><path d="M3 1l18 18" stroke="currentColor" stroke-width="2.6"/></g></svg></button>
+        <input id="volume" type="range" min="0" max="100" value="70" aria-label="Volume">
+      </div>
       <button id="full">Full screen</button>
       <button id="cast"><svg viewBox="0 0 24 20" width="20" height="17" aria-hidden="true"><path d="M2 6V2h20v16h-7" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M2 9.5a8.5 8.5 0 0 1 8.5 8.5M2 13.5a4.5 4.5 0 0 1 4.5 4.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="2.6" cy="17.4" r="1.6" fill="currentColor"/></svg><span id="castLabel">Cast</span></button>
       <button id="tvExit">Exit TV view</button>

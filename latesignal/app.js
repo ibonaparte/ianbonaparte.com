@@ -110,7 +110,7 @@ function powerOn() {
 }
 
 let muted = false;
-function setMute(m) { muted = m; $('mute').setAttribute('aria-pressed', m); $('mute').textContent = m ? 'Unmute' : 'Mute'; if (ready) m ? player.mute() : player.unMute(); }
+function setMute(m) { muted = m; $('mute').setAttribute('aria-pressed', m); $('mute').title = m ? 'Unmute' : 'Mute'; $('vol').classList.toggle('muted', m); if (ready) m ? player.mute() : player.unMute(); }
 
 // ---- Credits, channel buttons, guide ----
 let creditKey = '';
