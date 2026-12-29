@@ -1,0 +1,73 @@
+/* The dance floor: one room, shared by every channel, so it has its own look. */
+.floor{grid-column:1/-1;position:relative;height:370px;background:#4b2a8c;border-radius:20px;box-shadow:0 0 0 4px var(--chip);overflow:hidden;user-select:none}
+.lights{position:absolute;left:0;right:0;bottom:0;width:100%;height:51%;display:block;background:#0b0b0d}
+.lights path{stroke:#0b0b0d;stroke-width:2.5;vector-effect:non-scaling-stroke;transition:fill .25s}
+.ball{position:absolute;left:50%;top:-8px;width:76px;margin-left:-38px}
+.floorbar{position:absolute;z-index:2000;left:0;right:0;top:0;padding:14px 18px;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
+.floorbar h2{margin:0;font:26px/1.05 var(--fat);letter-spacing:-.02em;color:#fff}.floorbar p{margin:3px 0 0;font-size:16px}
+.floorbar button{pointer-events:auto;background:#000;border-radius:99px}.floorbar button:hover{background:#fff;color:#000}
+.stage{position:absolute;inset:0;cursor:pointer}
+.dancer{position:absolute;width:112px;margin-left:-56px;transform:translateY(-96%) scale(var(--size));transform-origin:50% 96%;transition:left .9s ease-in-out,top .9s ease-in-out;pointer-events:none}
+.dancer svg,.preview svg{display:block;width:100%;overflow:visible}.shade{fill:rgba(0,0,0,.45)}
+.tag{position:absolute;left:50%;bottom:100%;transform:translateX(-50%);background:var(--c);color:#000;font-size:15px;line-height:1.2;padding:2px 8px;white-space:nowrap;text-align:center;pointer-events:auto;cursor:default}
+.tag small{display:none;font-size:13px}.dancer:hover .tag small{display:block}.dancer:hover{z-index:1500!important}
+.dancer.me .tag{outline:3px solid #fff}
+
+/* Moves. Right-side limbs are mirrored in the drawing, so for both sides a positive turn lifts the limb outwards. */
+.dancer g[class],.preview g[class]{animation:0s ease-in-out var(--d,0s) infinite;animation-duration:var(--beat)}
+.up{transform-origin:60px 121px}.head{transform-origin:60px 72px}.arm{transform-origin:43px 88px}.fore{transform-origin:36px 107px}.leg{transform-origin:51px 122px}.shin{transform-origin:49px 147px}
+.pogo{--beat:.5s}.pogo .all{animation-name:hop}.pogo .leg{animation-name:hop-leg}.pogo .shin{animation-name:hop-shin}.pogo .l .arm{animation-name:hop-arm}.pogo .r .arm{animation-name:hop-fist}.pogo .fore{transform:rotate(15deg)}
+@keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-24px)}}
+@keyframes hop-leg{0%,100%{transform:rotate(4deg)}50%{transform:rotate(26deg)}}@keyframes hop-shin{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(-48deg)}}
+@keyframes hop-arm{0%,100%{transform:rotate(38deg)}50%{transform:rotate(70deg)}}@keyframes hop-fist{0%,100%{transform:rotate(125deg)}50%{transform:rotate(152deg)}}
+.bang{--beat:.6s}.bang .leg{transform:rotate(11deg)}.bang .shin{transform:rotate(-7deg)}.bang .up{animation-name:bang-up}.bang .head{animation-name:bang-head}.bang .r .arm{animation-name:bang-fist}.bang .l .arm{transform:rotate(30deg)}.bang .l .fore{transform:rotate(-65deg)}
+@keyframes bang-up{0%,100%{transform:translateY(0)}50%{transform:translateY(6px) scaleY(.95)}}
+@keyframes bang-head{0%,100%{transform:translateY(-3px) rotate(-5deg)}50%{transform:translateY(17px) rotate(7deg) scaleY(.86)}}
+@keyframes bang-fist{0%,100%{transform:rotate(152deg)}50%{transform:rotate(126deg)}}
+.sway{--beat:2s}.sway .up{animation-name:sway-up}.sway .head{animation-name:sway-head}.sway .l .leg{animation-name:sway-l}.sway .r .leg{animation-name:sway-r}.sway .l .arm{animation-name:sway-arm}.sway .r .arm{animation-name:sway-arm2}.sway .fore{transform:rotate(-28deg)}
+@keyframes sway-up{0%,100%{transform:translateX(-7px) rotate(-6deg)}50%{transform:translateX(7px) rotate(6deg)}}
+@keyframes sway-head{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+@keyframes sway-l{0%,100%{transform:translateX(-5px) rotate(-5deg)}50%{transform:translateX(5px) rotate(12deg)}}@keyframes sway-r{0%,100%{transform:translateX(5px) rotate(12deg)}50%{transform:translateX(-5px) rotate(-5deg)}}
+@keyframes sway-arm{0%,100%{transform:rotate(12deg)}50%{transform:rotate(48deg)}}@keyframes sway-arm2{0%,100%{transform:rotate(48deg)}50%{transform:rotate(12deg)}}
+.disco{--beat:1.05s}.disco .up{animation-name:disco-up}.disco .head{animation-name:disco-head}.disco .r .arm{animation-name:disco-point}.disco .l .arm{transform:rotate(58deg)}.disco .l .fore{transform:rotate(-112deg)}.disco .r .leg{animation-name:disco-knee}.disco .r .shin{animation-name:disco-shin}.disco .l .leg{transform:rotate(9deg)}.disco .l .shin{transform:rotate(-6deg)}
+@keyframes disco-up{0%,20%,100%{transform:translateX(-5px) rotate(-5deg)}50%,70%{transform:translateX(4px) rotate(5deg)}}
+@keyframes disco-head{0%,20%,100%{transform:rotate(9deg)}50%,70%{transform:rotate(-7deg)}}
+@keyframes disco-point{0%,20%,100%{transform:rotate(138deg)}50%,70%{transform:rotate(-38deg)}}
+@keyframes disco-knee{0%,20%,100%{transform:rotate(14deg)}50%,70%{transform:rotate(26deg)}}@keyframes disco-shin{0%,20%,100%{transform:rotate(-6deg)}50%,70%{transform:rotate(-34deg)}}
+.bounce{--beat:1.2s}.bounce .up{animation-name:bounce-up;animation-duration:.6s}.bounce .head{animation-name:bounce-head}.bounce .leg{animation-name:bounce-leg;animation-duration:.6s}.bounce .shin{animation-name:bounce-shin;animation-duration:.6s}.bounce .l .arm{animation-name:bounce-arm}.bounce .r .arm{animation-name:bounce-arm2}.bounce .fore{transform:rotate(42deg)}
+@keyframes bounce-up{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}@keyframes bounce-head{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+@keyframes bounce-leg{0%,100%{transform:rotate(8deg)}50%{transform:rotate(24deg)}}@keyframes bounce-shin{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(-28deg)}}
+@keyframes bounce-arm{0%,100%{transform:rotate(100deg)}50%{transform:rotate(30deg)}}@keyframes bounce-arm2{0%,100%{transform:rotate(30deg)}50%{transform:rotate(100deg)}}
+.step{--beat:1.4s}.step .all{animation-name:step-all}.step .up{animation-name:step-up}.step .l .leg{animation-name:step-l}.step .r .leg{animation-name:step-r}.step .l .arm{animation-name:step-arm}.step .r .arm{animation-name:step-arm2}.step .fore{transform:rotate(-70deg)}
+@keyframes step-all{0%,100%{transform:translateX(-13px)}50%{transform:translateX(13px)}}@keyframes step-up{0%,50%,100%{transform:translateY(0)}25%,75%{transform:translateY(-6px)}}
+@keyframes step-l{0%,100%{transform:rotate(16deg)}50%{transform:rotate(-3deg)}}@keyframes step-r{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(16deg)}}
+@keyframes step-arm{0%,100%{transform:rotate(66deg)}50%{transform:rotate(14deg)}}@keyframes step-arm2{0%,100%{transform:rotate(14deg)}50%{transform:rotate(66deg)}}
+.robot{--beat:2.4s}.robot .l .arm{animation-name:robot-arm}.robot .r .arm{animation-name:robot-arm2}.robot .l .fore{animation-name:robot-fore}.robot .r .fore{animation-name:robot-fore2}.robot .up{animation-name:robot-up}.robot .head{animation-name:robot-head}.robot .leg{transform:rotate(6deg)}
+@keyframes robot-arm{0%,20%,100%{transform:rotate(80deg)}25%,45%{transform:rotate(80deg)}50%,70%{transform:rotate(10deg)}75%,95%{transform:rotate(60deg)}}
+@keyframes robot-arm2{0%,20%,100%{transform:rotate(10deg)}25%,45%{transform:rotate(60deg)}50%,70%{transform:rotate(80deg)}75%,95%{transform:rotate(80deg)}}
+@keyframes robot-fore{0%,20%,100%{transform:rotate(90deg)}25%,45%{transform:rotate(-80deg)}50%,95%{transform:rotate(0)}}
+@keyframes robot-fore2{0%,45%,100%{transform:rotate(0)}50%,70%{transform:rotate(90deg)}75%,95%{transform:rotate(-80deg)}}
+@keyframes robot-up{0%,20%,100%{transform:rotate(-6deg)}25%,45%{transform:rotate(0)}50%,70%{transform:rotate(6deg)}75%,95%{transform:rotate(0)}}
+@keyframes robot-head{0%,45%,100%{transform:translateX(-4px)}50%,95%{transform:translateX(4px)}}
+.floor.rest g[class]{animation-play-state:paused}        /* scrolled out of view */
+
+/* Making your dancer */
+#dancerSheet{max-width:560px}#dancerSheet form{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 20px;margin-top:12px}
+.preview{grid-row:1/9;align-self:start;background:#4b2a8c;padding:34px 12px 10px}
+#dancerSheet label.text,#dancerSheet legend{font-size:16px;padding:0}#dancerSheet input[type=text]{display:block;width:100%;font:18px var(--wide);padding:7px 10px;border:3px solid #000;border-radius:0;background:#fff;color:#000;margin:3px 0 8px}
+#dancerSheet fieldset{border:0;margin:0 0 8px;padding:0;display:flex;flex-wrap:wrap;gap:6px}#dancerSheet legend{margin-bottom:3px}
+.pick{position:relative;display:block;cursor:pointer}.pick input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.pick span{display:block;border:3px solid #000;padding:3px 9px;font-size:15px}.pick .dot{width:32px;height:32px;padding:0;background:var(--c)}
+.pick input:checked+span{background:#000;color:#fff}.pick input:checked+.dot{background:var(--c);box-shadow:inset 0 0 0 3px #fff}
+.pick input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
+#dancerSheet .done{background:#000;color:#fff;padding:9px 22px}#dancerSheet .done:hover{background:#333}
+
+@media(max-width:900px){.floor{height:360px;border-radius:14px}.stage{top:52px}.lights{height:157px}.floorbar{padding:8px 12px;background:#4b2a8c;align-items:center}.floorbar h2{font-size:21px}.dancer{width:92px;margin-left:-46px}.tag{font-size:14px;padding:1px 6px}.ball{display:none}}
+@media(max-width:520px){#dancerSheet form{grid-template-columns:minmax(0,1fr)}.preview{grid-row:auto;padding:26px 0 6px}.preview svg{width:104px;margin:auto}}
+@media(prefers-reduced-motion:reduce){.dancer,.lights path{transition:none}.dancer g[class],.preview g[class]{animation:none}}
+
+/* TV view: a small floor under the channel list, where there's room */
+.tv .floor{grid-area:2/2;align-self:end;height:150px;border-radius:14px}.tv .floorbar,.tv .ball,.tv.squat .floor{display:none}
+.tv .stage{top:36px}.tv .lights{height:60px}.tv .dancer{width:62px;margin-left:-31px}.tv .tag{font-size:13px;padding:0 5px}
+.tv.dancing aside{justify-content:flex-start}.tv.dancing.squat aside{justify-content:space-between}
+.tv.dancing:not(.squat) nav{grid-template-columns:repeat(3,1fr);gap:4px 10px}.tv.dancing:not(.squat) nav button{font-size:14px;line-height:1.15}.tv.dancing:not(.squat) nav button b{width:28px}.tv.dancing:not(.squat) nav button span{padding:2px 6px;align-self:center}

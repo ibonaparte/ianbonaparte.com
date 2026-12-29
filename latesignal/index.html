@@ -9,6 +9,7 @@
 <meta name="robots" content="noindex">
 <link rel="icon" href="icon.svg">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="floor.css">
 <script type="module" src="app.js"></script>
 </head>
 <body>
@@ -41,6 +42,12 @@
     <div class="credit" id="credit" aria-live="polite"></div>
     <nav id="channels" aria-label="Channels"></nav>
   </aside>
+  <section class="floor" id="floor" aria-label="Dance floor" hidden>
+    <svg class="lights" id="lights" viewBox="0 0 1000 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <svg class="ball" viewBox="0 0 76 100" aria-hidden="true"><path d="M38 0v30" stroke="#0b0b0d" stroke-width="4"/><circle cx="38" cy="62" r="32" fill="#c9d3e6" stroke="#0b0b0d" stroke-width="4"/><path d="M7 54h62M7 70h62M14 41h48M14 83h48M38 30v64M38 30q-34 32 0 64M38 30q34 32 0 64" fill="none" stroke="#0b0b0d" stroke-width="2"/><path d="M22 43h13v9H19zM42 56h13v12H42zM24 72h12v9H27z" fill="#fff"/></svg>
+    <div class="floorbar"><div><h2>Dance floor</h2><p id="crowd" aria-live="polite"></p></div><button id="dress">Dress your dancer</button></div>
+    <div class="stage" id="stage"></div>
+  </section>
   <section class="guide" id="guide" aria-label="Channel guide"></section>
 </main>
 <footer>
@@ -53,6 +60,15 @@
   <div><button id="castGo">Start TV view</button><button id="castClose">Not now</button></div>
   <p>TV has its own web browser? Open this there instead. It joins the same broadcast.<b id="castUrl"></b></p>
   <p id="castLocal" hidden>This copy only runs on this computer. Your TV and phone can open it once the site is online.</p>
+</dialog>
+<dialog id="dancerSheet" aria-labelledby="dancerTitle">
+  <h2 id="dancerTitle">Your dancer</h2>
+  <form id="dancerForm">
+    <div class="preview" id="preview"></div>
+    <label class="text">Name<input type="text" id="dancerName" maxlength="16" autocomplete="off"></label>
+    <div id="choices" style="display:block"></div>
+    <div><button class="done">Done</button></div>
+  </form>
 </dialog>
 </body>
 </html>

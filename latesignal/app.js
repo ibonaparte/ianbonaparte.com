@@ -2,6 +2,7 @@ import { seed, channels } from './catalog.js';
 import { slots } from './schedule.js';
 import { wear, riffle, chip } from './looks.js';
 import { setup, follow, inTvView, onCastScreen } from './cast.js';
+import { setupFloor } from './floor.js';
 
 const $ = (id) => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -40,6 +41,7 @@ function tune(c) {
   if (fromHash() !== c) history.replaceState(null, '', '#' + c.id);
   wear(c.id);
   follow(c);
+  floor.follow();
   resync();
 }
 function resync() { loaded = cued = failed = null; paused = false; guideKey = ''; tick(); }
@@ -185,7 +187,7 @@ $('volume').oninput = (e) => { if (muted) setMute(false); if (ready) player.setV
 $('full').onclick = () => (document.fullscreenElement ? document.exitFullscreen() : $('screen').requestFullscreen?.());
 addEventListener('hashchange', () => fromHash() && tune(fromHash()));
 addEventListener('keydown', (e) => {
-  if (e.target.matches('input') || e.ctrlKey || e.metaKey || e.altKey) return;
+  if (e.target.matches('input') || document.querySelector('dialog[open]') || e.ctrlKey || e.metaKey || e.altKey) return;
   const i = channels.indexOf(channel), n = channels.length;
   const digit = /^\d$/.test(e.key) ? channels[(+e.key || 10) - 1] : null;      // 0 is channel 10
   if (digit) tune(digit);
@@ -201,6 +203,7 @@ setup({
   getChannel: () => channel, tuneTo: (id) => { const c = channels.find((x) => x.id === id); if (c) tune(c); },
   onRedraw: () => { guideKey = ''; tick(); }, hush: setMute, powerOn,
 });
+const floor = setupFloor({ channels, getChannel: () => channel, now });
 $('full').hidden = !$('screen').requestFullscreen;         // iPhones don't offer it
 noise();
 tick();
