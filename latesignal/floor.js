@@ -1,7 +1,8 @@
 // The dance floor: everyone on the site, whichever channel they're watching, dancing in one room.
 import { chip } from './looks.js';
 import { onCastScreen } from './cast.js';
-import { draw, fits, SKINS, DYES, HAIRS } from './dancer.js';
+import { draw, fits, loopLength, SKINS, DYES, HAIRS } from './dancer.js';
+import { tempos } from './tempos.js';
 
 const HOSTED = 'wss://late-signal-floor.iannbonaparte.workers.dev/';   // the hosted room (floor/worker.mjs)
 const local = /^(localhost|127\.0\.0\.1)$/.test(location.hostname);
@@ -51,15 +52,33 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
     };
     line.onclose = () => { line = null; count(); setTimeout(join, retry * (0.7 + Math.random() * 0.6)); retry = Math.min(30000, retry * 2); };
   }
-  // Starting every dance at the same point on the station clock keeps the whole room on the beat.
-  const beat = () => `-${(now() % 84).toFixed(2)}s`;       // 84 s is a whole number of loops of every move
+  // Dances run at the tempo of the song on that channel. Everyone on it counts from the moment the song
+  // started, so they move together, and look the same on everyone's screen.
+  const songs = new Map();
+  function songOn(ch) {
+    let s = songs.get(ch); const t = now();
+    if (!s || t < s.start || t >= s.next) songs.set(ch, s = playing(channels.find((c) => c.id === ch) || channels[0]));
+    return s;
+  }
+  function redraw(d) {
+    const slot = songOn(d.p.ch), into = Math.max(0, now() - slot.start);
+    d.song = slot.start + slot.video.id;
+    d.art.innerHTML = draw(d.p); d.dance = d.art.firstChild.getAttribute('class');
+    const loop = loopLength(d.pit ? 'mosh' : d.dance, tempos[slot.video.id]);
+    d.art.firstChild.setAttribute('class', d.pit ? 'mosh' : d.dance);
+    d.box.style.setProperty('--loop', loop.toFixed(4) + 's');
+    d.box.style.setProperty('--d', `-${(into % (loop * 2)).toFixed(3)}s`);
+  }
+  function nextSongs() {
+    for (const d of people.values()) { const s = songOn(d.p.ch); if (s.start + s.video.id !== d.song) redraw(d); }
+  }
   function show(p) {
     let d = people.get(p.id);
     if (!d) { d = { box: el('div', 'dancer'), art: el('div'), tag: el('button', 'tag') }; d.tag.onclick = () => meet(p.id); d.box.append(d.tag, d.art); stage.append(d.box); people.set(p.id, d); }
     d.p = p;
     if (p.id === you) spot = { x: p.x, y: p.y };
     const looks = [p.skin, p.hair, p.dye, p.ch, p.fit].join();
-    if (looks !== d.looks) { d.looks = looks; d.box.style.setProperty('--d', beat()); d.art.innerHTML = draw(p); d.dance = d.art.firstChild.getAttribute('class'); }
+    if (looks !== d.looks) { d.looks = looks; redraw(d); }
     d.tag.replaceChildren(p.name, el('small', '', nameOf(p.ch)));
     d.box.classList.toggle('me', p.id === you);
     d.box.style.setProperty('--c', chip(p.ch));
@@ -90,10 +109,9 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
       s.left = 50 + (x - 0.5) * (64 + y * 28) + '%'; s.top = TOP + y * DEEP + '%';
       s.zIndex = Math.round(y * 1000); s.setProperty('--z', Math.round(y * 1000));
       if (key !== d.pit) {
-        d.pit = key; d.box.classList.toggle('pit', !!pit);
+        d.pit = key; d.box.classList.toggle('pit', !!pit); redraw(d);
         if (pit) { s.setProperty('--wide', pit.wide * 100 + '%'); s.setProperty('--tall', pit.wide * 20 + '%'); s.setProperty('--lap', `-${(now() % LAP + pit.turn * LAP).toFixed(2)}s`); }
       }
-      d.art.firstChild.setAttribute('class', pit ? 'mosh' : d.dance);
     }
   }
 
@@ -114,7 +132,7 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
     if (id && id === you) { $('dress').click(); return; }
     met = c ? id : 0; card.hidden = !met;
     if (!met) return;
-    const v = playing(c), same = c === getChannel(), join = el('button', 'join', same ? 'Dance with them' : `Join them on ${c.name}`), shut = el('button', '', 'Close');
+    const v = playing(c).video, same = c === getChannel(), join = el('button', 'join', same ? 'Dance with them' : `Join them on ${c.name}`), shut = el('button', '', 'Close');
     join.onclick = () => {
       const p = people.get(id)?.p; meet(0);
       if (!same) tune(c);
@@ -157,8 +175,8 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
     for (const [t, c, r] of tiles) { t.style.fill = chips[(c * 5 + r * 3 + b * 4) % chips.length]; t.style.fillOpacity = (c + r + b) % 2 ? 0.95 : 0.4; }
   }
   let visible = true;
-  new IntersectionObserver(([e]) => { visible = e.isIntersecting; root.classList.toggle('rest', !visible); }).observe(root);
-  setInterval(() => { if (visible) lights(); if (Date.now() - lastPing > 25000) { lastPing = Date.now(); if (line?.readyState === 1) line.send('ping'); } }, 200);
+  new IntersectionObserver(([e]) => { visible = e.isIntersecting; root.classList.toggle('rest', !visible); if (visible) people.forEach(redraw); }).observe(root);
+  setInterval(() => { if (visible) { lights(); nextSongs(); } if (Date.now() - lastPing > 25000) { lastPing = Date.now(); if (line?.readyState === 1) line.send('ping'); } }, 200);
 
   // ---- Making your dancer. Changes show on the floor as you make them. ----
   const sheet = $('dancerSheet'), form = $('dancerForm');

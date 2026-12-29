@@ -65,6 +65,16 @@ export const fits = (ch) => FITS[ch] || FITS['80s'];
 // How each channel dances. The moves themselves are in floor.css.
 const MOVES = { '80s': 'disco', onehit: 'disco', poppunk: 'pogo', punk: 'pogo', metal: 'bang', numetal: 'bang', altgrunge: 'sway', indie: 'sway', emo: 'sway', modernemo: 'pogo', industrial: 'robot', hiphop: 'bounce', poprnb: 'step' };
 
+// How long one loop of each move is, in beats, and the length in seconds it was drawn for.
+const LOOPS = { pogo: [1, 0.5], bang: [1, 0.6], mosh: [1, 0.45], disco: [2, 1.05], bounce: [2, 1.2], step: [2, 1.4], sway: [4, 2], robot: [4, 2.4] };
+// Fit a move to a song. A tempo can be counted at half or double speed, so take whichever suits the move best.
+export function loopLength(move, bpm) {
+  const [beats, usual] = LOOPS[move] || LOOPS.disco;
+  if (!(bpm > 0)) return usual;
+  const loop = beats * 60 / bpm;
+  return loop * 2 ** Math.round(Math.log2(usual / loop));
+}
+
 const shape = (d, fill, w = 4) => `<path d="${d}" fill="${fill}" stroke="${O}" stroke-width="${w}" stroke-linejoin="round"/>`;
 const line = (d, c, w) => `<path d="${d}" stroke="${c}" stroke-width="${w}" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`;
 const limb = (d, c, w) => line(d, O, w + 7) + line(d, c, w);

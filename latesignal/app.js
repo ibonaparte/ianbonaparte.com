@@ -203,7 +203,7 @@ setup({
   getChannel: () => channel, tuneTo: (id) => { const c = channels.find((x) => x.id === id); if (c) tune(c); },
   onRedraw: () => { guideKey = ''; tick(); }, hush: setMute, powerOn,
 });
-const floor = setupFloor({ channels, getChannel: () => channel, now, tune, playing: (c) => slots(c, seed, now())[0].video });
+const floor = setupFloor({ channels, getChannel: () => channel, now, tune, playing: (c) => slots(c, seed, now())[0] });
 $('full').hidden = !$('screen').requestFullscreen;         // iPhones don't offer it
 noise();
 tick();

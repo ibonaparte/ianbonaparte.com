@@ -14,35 +14,36 @@
 .dancer.me .tag{outline:3px solid #fff}
 
 /* Moves. Right-side limbs are mirrored in the drawing, so for both sides a positive turn lifts the limb outwards. */
-.dancer g[class],.preview g[class]{animation:0s ease-in-out var(--d,0s) infinite;animation-duration:var(--beat)}
+/* :where() keeps this rule weaker than every move below */
+:where(.dancer,.preview) :where(g[class]){animation:0s ease-in-out var(--d,0s) infinite;animation-duration:var(--loop,1s)}   /* --loop comes from the song's tempo */
 .up{transform-origin:60px 121px}.head{transform-origin:60px 72px}.arm{transform-origin:43px 88px}.fore{transform-origin:36px 107px}.leg{transform-origin:51px 122px}.shin{transform-origin:49px 147px}
-.pogo{--beat:.5s}.pogo .all{animation-name:hop}.pogo .leg{animation-name:hop-leg}.pogo .shin{animation-name:hop-shin}.pogo .l .arm{animation-name:hop-arm}.pogo .r .arm{animation-name:hop-fist}.pogo .fore{transform:rotate(15deg)}
+.pogo .all{animation-name:hop}.pogo .leg{animation-name:hop-leg}.pogo .shin{animation-name:hop-shin}.pogo .l .arm{animation-name:hop-arm}.pogo .r .arm{animation-name:hop-fist}.pogo .fore{transform:rotate(15deg)}
 @keyframes hop{0%,100%{transform:translateY(0)}50%{transform:translateY(-24px)}}
 @keyframes hop-leg{0%,100%{transform:rotate(4deg)}50%{transform:rotate(26deg)}}@keyframes hop-shin{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(-48deg)}}
 @keyframes hop-arm{0%,100%{transform:rotate(38deg)}50%{transform:rotate(70deg)}}@keyframes hop-fist{0%,100%{transform:rotate(125deg)}50%{transform:rotate(152deg)}}
-.bang{--beat:.6s}.bang .leg{transform:rotate(11deg)}.bang .shin{transform:rotate(-7deg)}.bang .up{animation-name:bang-up}.bang .head{animation-name:bang-head}.bang .r .arm{animation-name:bang-fist}.bang .l .arm{transform:rotate(30deg)}.bang .l .fore{transform:rotate(-65deg)}
+.bang .leg{transform:rotate(11deg)}.bang .shin{transform:rotate(-7deg)}.bang .up{animation-name:bang-up}.bang .head{animation-name:bang-head}.bang .r .arm{animation-name:bang-fist}.bang .l .arm{transform:rotate(30deg)}.bang .l .fore{transform:rotate(-65deg)}
 @keyframes bang-up{0%,100%{transform:translateY(0)}50%{transform:translateY(6px) scaleY(.95)}}
 @keyframes bang-head{0%,100%{transform:translateY(-3px) rotate(-5deg)}50%{transform:translateY(17px) rotate(7deg) scaleY(.86)}}
 @keyframes bang-fist{0%,100%{transform:rotate(152deg)}50%{transform:rotate(126deg)}}
-.sway{--beat:2s}.sway .up{animation-name:sway-up}.sway .head{animation-name:sway-head}.sway .l .leg{animation-name:sway-l}.sway .r .leg{animation-name:sway-r}.sway .l .arm{animation-name:sway-arm}.sway .r .arm{animation-name:sway-arm2}.sway .fore{transform:rotate(-28deg)}
+.sway .up{animation-name:sway-up}.sway .head{animation-name:sway-head}.sway .l .leg{animation-name:sway-l}.sway .r .leg{animation-name:sway-r}.sway .l .arm{animation-name:sway-arm}.sway .r .arm{animation-name:sway-arm2}.sway .fore{transform:rotate(-28deg)}
 @keyframes sway-up{0%,100%{transform:translateX(-7px) rotate(-6deg)}50%{transform:translateX(7px) rotate(6deg)}}
 @keyframes sway-head{0%,100%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
 @keyframes sway-l{0%,100%{transform:translateX(-5px) rotate(-5deg)}50%{transform:translateX(5px) rotate(12deg)}}@keyframes sway-r{0%,100%{transform:translateX(5px) rotate(12deg)}50%{transform:translateX(-5px) rotate(-5deg)}}
 @keyframes sway-arm{0%,100%{transform:rotate(12deg)}50%{transform:rotate(48deg)}}@keyframes sway-arm2{0%,100%{transform:rotate(48deg)}50%{transform:rotate(12deg)}}
-.disco{--beat:1.05s}.disco .up{animation-name:disco-up}.disco .head{animation-name:disco-head}.disco .r .arm{animation-name:disco-point}.disco .l .arm{transform:rotate(58deg)}.disco .l .fore{transform:rotate(-112deg)}.disco .r .leg{animation-name:disco-knee}.disco .r .shin{animation-name:disco-shin}.disco .l .leg{transform:rotate(9deg)}.disco .l .shin{transform:rotate(-6deg)}
+.disco .up{animation-name:disco-up}.disco .head{animation-name:disco-head}.disco .r .arm{animation-name:disco-point}.disco .l .arm{transform:rotate(58deg)}.disco .l .fore{transform:rotate(-112deg)}.disco .r .leg{animation-name:disco-knee}.disco .r .shin{animation-name:disco-shin}.disco .l .leg{transform:rotate(9deg)}.disco .l .shin{transform:rotate(-6deg)}
 @keyframes disco-up{0%,20%,100%{transform:translateX(-5px) rotate(-5deg)}50%,70%{transform:translateX(4px) rotate(5deg)}}
 @keyframes disco-head{0%,20%,100%{transform:rotate(9deg)}50%,70%{transform:rotate(-7deg)}}
 @keyframes disco-point{0%,20%,100%{transform:rotate(138deg)}50%,70%{transform:rotate(-38deg)}}
 @keyframes disco-knee{0%,20%,100%{transform:rotate(14deg)}50%,70%{transform:rotate(26deg)}}@keyframes disco-shin{0%,20%,100%{transform:rotate(-6deg)}50%,70%{transform:rotate(-34deg)}}
-.bounce{--beat:1.2s}.bounce .up{animation-name:bounce-up;animation-duration:.6s}.bounce .head{animation-name:bounce-head}.bounce .leg{animation-name:bounce-leg;animation-duration:.6s}.bounce .shin{animation-name:bounce-shin;animation-duration:.6s}.bounce .l .arm{animation-name:bounce-arm}.bounce .r .arm{animation-name:bounce-arm2}.bounce .fore{transform:rotate(42deg)}
+.bounce .up{animation-name:bounce-up;animation-duration:calc(var(--loop,1s)/2)}.bounce .head{animation-name:bounce-head}.bounce .leg{animation-name:bounce-leg;animation-duration:calc(var(--loop,1s)/2)}.bounce .shin{animation-name:bounce-shin;animation-duration:calc(var(--loop,1s)/2)}.bounce .l .arm{animation-name:bounce-arm}.bounce .r .arm{animation-name:bounce-arm2}.bounce .fore{transform:rotate(42deg)}
 @keyframes bounce-up{0%,100%{transform:translateY(0)}50%{transform:translateY(8px)}}@keyframes bounce-head{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
 @keyframes bounce-leg{0%,100%{transform:rotate(8deg)}50%{transform:rotate(24deg)}}@keyframes bounce-shin{0%,100%{transform:rotate(-6deg)}50%{transform:rotate(-28deg)}}
 @keyframes bounce-arm{0%,100%{transform:rotate(100deg)}50%{transform:rotate(30deg)}}@keyframes bounce-arm2{0%,100%{transform:rotate(30deg)}50%{transform:rotate(100deg)}}
-.step{--beat:1.4s}.step .all{animation-name:step-all}.step .up{animation-name:step-up}.step .l .leg{animation-name:step-l}.step .r .leg{animation-name:step-r}.step .l .arm{animation-name:step-arm}.step .r .arm{animation-name:step-arm2}.step .fore{transform:rotate(-70deg)}
+.step .all{animation-name:step-all}.step .up{animation-name:step-up}.step .l .leg{animation-name:step-l}.step .r .leg{animation-name:step-r}.step .l .arm{animation-name:step-arm}.step .r .arm{animation-name:step-arm2}.step .fore{transform:rotate(-70deg)}
 @keyframes step-all{0%,100%{transform:translateX(-13px)}50%{transform:translateX(13px)}}@keyframes step-up{0%,50%,100%{transform:translateY(0)}25%,75%{transform:translateY(-6px)}}
 @keyframes step-l{0%,100%{transform:rotate(16deg)}50%{transform:rotate(-3deg)}}@keyframes step-r{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(16deg)}}
 @keyframes step-arm{0%,100%{transform:rotate(66deg)}50%{transform:rotate(14deg)}}@keyframes step-arm2{0%,100%{transform:rotate(14deg)}50%{transform:rotate(66deg)}}
-.robot{--beat:2.4s}.robot .l .arm{animation-name:robot-arm}.robot .r .arm{animation-name:robot-arm2}.robot .l .fore{animation-name:robot-fore}.robot .r .fore{animation-name:robot-fore2}.robot .up{animation-name:robot-up}.robot .head{animation-name:robot-head}.robot .leg{transform:rotate(6deg)}
+.robot .l .arm{animation-name:robot-arm}.robot .r .arm{animation-name:robot-arm2}.robot .l .fore{animation-name:robot-fore}.robot .r .fore{animation-name:robot-fore2}.robot .up{animation-name:robot-up}.robot .head{animation-name:robot-head}.robot .leg{transform:rotate(6deg)}
 @keyframes robot-arm{0%,20%,100%{transform:rotate(80deg)}25%,45%{transform:rotate(80deg)}50%,70%{transform:rotate(10deg)}75%,95%{transform:rotate(60deg)}}
 @keyframes robot-arm2{0%,20%,100%{transform:rotate(10deg)}25%,45%{transform:rotate(60deg)}50%,70%{transform:rotate(80deg)}75%,95%{transform:rotate(80deg)}}
 @keyframes robot-fore{0%,20%,100%{transform:rotate(90deg)}25%,45%{transform:rotate(-80deg)}50%,95%{transform:rotate(0)}}
@@ -57,7 +58,7 @@
  50%{translate:calc(var(--wide)*-1) 0;z-index:var(--z)}62.5%{translate:calc(var(--wide)*-.71) calc(var(--tall)*-.71);z-index:calc(var(--z) - 40)}75%{translate:0 calc(var(--tall)*-1);z-index:calc(var(--z) - 60)}87.5%{translate:calc(var(--wide)*.71) calc(var(--tall)*-.71);z-index:calc(var(--z) - 40)}}
 .pit>div{animation:shove .7s ease-in-out var(--lap) infinite;transform-origin:50% 95%}
 @keyframes shove{0%,100%{transform:rotate(-9deg)}35%{transform:translateX(9%) rotate(12deg)}50%{transform:translateX(-4%) rotate(4deg)}75%{transform:translateX(-9%) rotate(-13deg)}}
-.mosh{--beat:.45s}.mosh .all{animation-name:mosh-all}.mosh .leg{animation-name:hop-leg}.mosh .shin{animation-name:hop-shin}.mosh .l .arm{animation-name:mosh-arm}.mosh .r .arm{animation-name:mosh-arm2}.mosh .head{animation-name:mosh-head}.mosh .fore{transform:rotate(-40deg)}
+.mosh .all{animation-name:mosh-all}.mosh .leg{animation-name:hop-leg}.mosh .shin{animation-name:hop-shin}.mosh .l .arm{animation-name:mosh-arm}.mosh .r .arm{animation-name:mosh-arm2}.mosh .head{animation-name:mosh-head}.mosh .fore{transform:rotate(-40deg)}
 @keyframes mosh-all{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}@keyframes mosh-head{0%,100%{transform:rotate(-10deg)}50%{transform:translateY(5px) rotate(10deg)}}
 @keyframes mosh-arm{0%,100%{transform:rotate(60deg)}50%{transform:rotate(125deg)}}@keyframes mosh-arm2{0%,100%{transform:rotate(125deg)}50%{transform:rotate(60deg)}}
 
