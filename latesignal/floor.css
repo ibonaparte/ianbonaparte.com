@@ -1,15 +1,15 @@
 /* The dance floor: one room, shared by every channel, so it has its own look. */
-.floor{grid-column:1/-1;position:relative;height:370px;background:#4b2a8c;border-radius:20px;box-shadow:0 0 0 4px var(--chip);overflow:hidden;user-select:none}
-.lights{position:absolute;left:0;right:0;bottom:0;width:100%;height:51%;display:block;background:#0b0b0d}
+.floor{grid-column:1/-1;--bar:50px;position:relative;height:calc(370px + var(--bar));background:#4b2a8c;border-radius:20px;box-shadow:0 0 0 4px var(--chip);overflow:hidden;user-select:none}
+.lights{position:absolute;left:0;right:0;bottom:var(--bar);width:100%;height:189px;display:block;background:#0b0b0d}
 .lights path{stroke:#0b0b0d;stroke-width:2.5;vector-effect:non-scaling-stroke;transition:fill .25s}
 .ball{position:absolute;left:50%;top:-8px;width:76px;margin-left:-38px}
 .floorbar{position:absolute;z-index:2000;left:0;right:0;top:0;padding:14px 18px;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
 .floorbar h2{margin:0;font:26px/1.05 var(--fat);letter-spacing:-.02em;color:#fff}.floorbar p{margin:3px 0 0;font-size:16px}
-.floorbar button{pointer-events:auto;background:#000;border-radius:99px}.floorbar button:hover{background:#fff;color:#000}
-.stage{position:absolute;inset:0;cursor:pointer}
+.floorbar button{white-space:nowrap;pointer-events:auto;background:#000;border-radius:99px}.floorbar button:hover{background:#fff;color:#000}
+.stage{position:absolute;inset:0 0 var(--bar);cursor:pointer}
 .dancer{position:absolute;width:112px;margin-left:-56px;transform:translateY(-96%) scale(var(--size));transform-origin:50% 96%;transition:left .9s ease-in-out,top .9s ease-in-out;pointer-events:none}
 .dancer svg,.preview svg{display:block;width:100%;overflow:visible}.shade{fill:rgba(0,0,0,.45)}
-.tag{position:absolute;left:50%;bottom:100%;transform:translateX(-50%);background:var(--c);color:#000;font-size:15px;line-height:1.2;padding:2px 8px;white-space:nowrap;text-align:center;pointer-events:auto;cursor:default}
+.dancer .tag{border:0;border-radius:0;position:absolute;left:50%;bottom:100%;transform:translateX(-50%);background:var(--c);color:#000;font-size:15px;line-height:1.2;padding:2px 8px;white-space:nowrap;text-align:center;pointer-events:auto;cursor:pointer}.tag::after{content:"";position:absolute;inset:-7px}.dancer .tag:hover{background:#fff}
 .tag small{display:none;font-size:13px}.dancer:hover .tag small{display:block}.dancer:hover{z-index:1500!important}
 .dancer.me .tag{outline:3px solid #fff}
 
@@ -51,6 +51,36 @@
 @keyframes robot-head{0%,45%,100%{transform:translateX(-4px)}50%,95%{transform:translateX(4px)}}
 .floor.rest g[class]{animation-play-state:paused}        /* scrolled out of view */
 
+/* Mosh pit: dancers circle one spot, passing behind and in front of each other. Distances are parts of a dancer's own size. */
+.dancer.pit{animation:lap 3.5s linear var(--lap) infinite}.floor.rest .pit,.floor.rest .pit>div{animation-play-state:paused}
+@keyframes lap{0%,100%{translate:var(--wide) 0;z-index:var(--z)}12.5%{translate:calc(var(--wide)*.71) calc(var(--tall)*.71);z-index:calc(var(--z) + 40)}25%{translate:0 var(--tall);z-index:calc(var(--z) + 60)}37.5%{translate:calc(var(--wide)*-.71) calc(var(--tall)*.71);z-index:calc(var(--z) + 40)}
+ 50%{translate:calc(var(--wide)*-1) 0;z-index:var(--z)}62.5%{translate:calc(var(--wide)*-.71) calc(var(--tall)*-.71);z-index:calc(var(--z) - 40)}75%{translate:0 calc(var(--tall)*-1);z-index:calc(var(--z) - 60)}87.5%{translate:calc(var(--wide)*.71) calc(var(--tall)*-.71);z-index:calc(var(--z) - 40)}}
+.pit>div{animation:shove .7s ease-in-out var(--lap) infinite;transform-origin:50% 95%}
+@keyframes shove{0%,100%{transform:rotate(-9deg)}35%{transform:translateX(9%) rotate(12deg)}50%{transform:translateX(-4%) rotate(4deg)}75%{transform:translateX(-9%) rotate(-13deg)}}
+.mosh{--beat:.45s}.mosh .all{animation-name:mosh-all}.mosh .leg{animation-name:hop-leg}.mosh .shin{animation-name:hop-shin}.mosh .l .arm{animation-name:mosh-arm}.mosh .r .arm{animation-name:mosh-arm2}.mosh .head{animation-name:mosh-head}.mosh .fore{transform:rotate(-40deg)}
+@keyframes mosh-all{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}@keyframes mosh-head{0%,100%{transform:rotate(-10deg)}50%{transform:translateY(5px) rotate(10deg)}}
+@keyframes mosh-arm{0%,100%{transform:rotate(60deg)}50%{transform:rotate(125deg)}}@keyframes mosh-arm2{0%,100%{transform:rotate(125deg)}50%{transform:rotate(60deg)}}
+
+/* Emotes: about two and a half seconds, on top of whatever the dancer was doing */
+.horns,.lighter{display:none}.do-horns .horns,.do-lighter .r .lighter{display:inline}
+.dancer.do-horns .all .arm{transform:rotate(150deg);animation:horns .4s ease-in-out infinite}.dancer.do-horns .all .fore{transform:rotate(12deg);animation:none}.dancer.do-horns .up .head{animation:bang-head .4s ease-in-out infinite}
+@keyframes horns{0%,100%{transform:rotate(156deg)}50%{transform:rotate(136deg)}}
+.dancer.do-jump svg .all{animation:leap .85s cubic-bezier(.3,0,.5,1) 3}.dancer.do-jump .all .arm{transform:rotate(140deg);animation:none}.dancer.do-jump .all .leg{animation:hop-leg .85s ease-in-out 3}.dancer.do-jump .all .shin{animation:hop-shin .85s ease-in-out 3}
+@keyframes leap{0%,100%{transform:translateY(0)}15%{transform:translateY(5px) scaleY(.97)}50%{transform:translateY(-52px)}}
+.dancer.do-wave .up .r .arm{transform:rotate(128deg);animation:none}.dancer.do-wave .up .r .fore{transform:rotate(10deg);animation:wave .42s ease-in-out infinite}
+@keyframes wave{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(48deg)}}
+.dancer.do-spin svg .all{transform-origin:60px 180px;animation:spin .65s linear 4}.dancer.do-spin .all .arm{transform:rotate(82deg);animation:none}.dancer.do-spin .all .fore{transform:none;animation:none}
+@keyframes spin{0%,100%{transform:scaleX(1)}25%{transform:scaleX(.08)}50%{transform:scaleX(-1)}75%{transform:scaleX(-.08)}}
+.dancer.do-lighter .up .r .arm{transform:rotate(158deg);animation:lighter 1.3s ease-in-out infinite}.dancer.do-lighter .up .r .fore{transform:none;animation:none}
+@keyframes lighter{0%,100%{transform:rotate(148deg)}50%{transform:rotate(168deg)}}
+.emotes{position:absolute;z-index:2000;left:0;right:0;bottom:0;height:var(--bar);background:#0b0b0d;display:flex;justify-content:center;align-items:center;gap:8px;padding:0 10px}
+.emotes button{background:#2a2a2e;border-radius:99px;padding:7px 18px}.emotes button:hover{background:#fff;color:#000}
+
+/* Someone's name was clicked */
+.friend{position:absolute;z-index:2500;top:64px;transform:translateX(-50%);width:280px;max-width:calc(100% - 20px);background:#000;border-top:8px solid var(--c);padding:12px 16px 14px;overflow-wrap:anywhere;user-select:text}
+.friend strong{display:block;font:22px/1.1 var(--fat);letter-spacing:-.02em}.friend p{margin:4px 0 0;color:#dcdce2;font-size:16px;line-height:1.3}
+.friend div{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.friend button{border-radius:0;padding:8px 12px}.friend .join{background:var(--c);color:#000}.friend button:hover{background:#fff;color:#000}
+
 /* Making your dancer */
 #dancerSheet{max-width:560px}#dancerSheet form{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 20px;margin-top:12px}
 .preview{grid-row:1/9;align-self:start;background:#4b2a8c;padding:34px 12px 10px}
@@ -62,12 +92,12 @@
 .pick input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
 #dancerSheet .done{background:#000;color:#fff;padding:9px 22px}#dancerSheet .done:hover{background:#333}
 
-@media(max-width:900px){.floor{height:360px;border-radius:14px}.stage{top:52px}.lights{height:157px}.floorbar{padding:8px 12px;background:#4b2a8c;align-items:center}.floorbar h2{font-size:21px}.dancer{width:92px;margin-left:-46px}.tag{font-size:14px;padding:1px 6px}.ball{display:none}}
+@media(max-width:900px){.floor{height:calc(360px + var(--bar));border-radius:14px}.emotes{gap:5px}.emotes button{padding:8px 11px;font-size:15px}.stage{top:52px}.lights{height:157px}.floorbar{padding:8px 12px;background:#4b2a8c;align-items:center}.floorbar h2{font-size:21px}.dancer{width:92px;margin-left:-46px}.dancer .tag{font-size:14px;padding:1px 6px}.ball{display:none}}
 @media(max-width:520px){#dancerSheet form{grid-template-columns:minmax(0,1fr)}.preview{grid-row:auto;padding:26px 0 6px}.preview svg{width:104px;margin:auto}}
-@media(prefers-reduced-motion:reduce){.dancer,.lights path{transition:none}.dancer g[class],.preview g[class]{animation:none}}
+@media(prefers-reduced-motion:reduce){.dancer,.lights path{transition:none}.dancer g[class],.preview g[class],.dancer[class] svg g g[class],.dancer[class] svg .all{animation:none!important}}
 
 /* TV view: a small floor under the channel list, where there's room */
-.tv .floor{grid-area:2/2;align-self:end;height:150px;border-radius:14px}.tv .floorbar,.tv .ball,.tv.squat .floor{display:none}
-.tv .stage{top:36px}.tv .lights{height:60px}.tv .dancer{width:62px;margin-left:-31px}.tv .tag{font-size:13px;padding:0 5px}
+.tv .floor{--bar:0px;grid-area:2/2;align-self:end;height:150px;border-radius:14px}.tv .floorbar,.tv .emotes,.tv .ball,.tv.squat .floor{display:none}
+.tv .stage{top:36px}.tv .lights{height:60px}.tv .dancer{width:62px;margin-left:-31px}.tv .dancer .tag{font-size:13px;padding:0 5px}
 .tv.dancing aside{justify-content:flex-start}.tv.dancing.squat aside{justify-content:space-between}
 .tv.dancing:not(.squat) nav{grid-template-columns:repeat(3,1fr);gap:4px 10px}.tv.dancing:not(.squat) nav button{font-size:14px;line-height:1.15}.tv.dancing:not(.squat) nav button b{width:28px}.tv.dancing:not(.squat) nav button span{padding:2px 6px;align-self:center}

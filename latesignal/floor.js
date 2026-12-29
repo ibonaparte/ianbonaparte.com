@@ -13,7 +13,10 @@ const pick = (n) => Math.floor(Math.random() * n);
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const COLS = 14, ROWS = 5, TOP = 53, DEEP = 43;          // dancers' feet go from 53% to 96% of the way down
 
-export function setupFloor({ channels, getChannel, now }) {
+const EMOTES = { horns: 'Horns', jump: 'Jump', wave: 'Wave', spin: 'Spin', lighter: 'Lighter' }, EMOTE_MS = 2600;
+const MOSHERS = new Set(['punk', 'metal', 'numetal']), LAP = 3.5;   // three of these standing close start a pit; seconds per lap
+
+export function setupFloor({ channels, getChannel, now, tune, playing }) {
   if (!address) return { follow() {} };
   const root = $('floor'), stage = $('stage'), chips = channels.map((c) => chip(c.id));
   const nameOf = (id) => channels.find((c) => c.id === id)?.name || '';
@@ -31,17 +34,19 @@ export function setupFloor({ channels, getChannel, now }) {
 
   // ---- The room ----
   const people = new Map();                              // id -> { p, box, looks }
-  let line = null, you = 0, retry = 1000, lastPing = 0;
+  let line = null, spot = {}, pitted = 0, you = 0, retry = 1000, lastPing = 0;
   const say = (m) => { if (line?.readyState === 1) line.send(JSON.stringify(m)); };
   function join() {
     line = new WebSocket(address);
-    line.onopen = () => { retry = 1000; say(onCastScreen ? { t: 'hi' } : { t: 'hi', key: me.key, ...mine() }); };
+    line.onopen = () => { retry = 1000; say(onCastScreen ? { t: 'hi' } : { t: 'hi', key: me.key, ...mine(), ...spot }); };
     line.onmessage = (e) => {
       if (e.data === 'pong') return;
       const m = JSON.parse(e.data);
       if (m.t === 'all') { you = m.you; const here = new Set(m.people.map((p) => p.id)); for (const id of [...people.keys()]) if (!here.has(id)) leave(id); m.people.forEach(show); }
       else if (m.t === 'is') show(m.p);
       else if (m.t === 'out') leave(m.id);
+      else if (m.t === 'do') return emote(m.id, m.e);
+      arrange();
       count();
     };
     line.onclose = () => { line = null; count(); setTimeout(join, retry * (0.7 + Math.random() * 0.6)); retry = Math.min(30000, retry * 2); };
@@ -50,25 +55,89 @@ export function setupFloor({ channels, getChannel, now }) {
   const beat = () => `-${(now() % 84).toFixed(2)}s`;       // 84 s is a whole number of loops of every move
   function show(p) {
     let d = people.get(p.id);
-    if (!d) { d = { box: el('div', 'dancer'), art: el('div'), tag: el('div', 'tag') }; d.box.append(d.tag, d.art); stage.append(d.box); people.set(p.id, d); }
+    if (!d) { d = { box: el('div', 'dancer'), art: el('div'), tag: el('button', 'tag') }; d.tag.onclick = () => meet(p.id); d.box.append(d.tag, d.art); stage.append(d.box); people.set(p.id, d); }
+    d.p = p;
+    if (p.id === you) spot = { x: p.x, y: p.y };
     const looks = [p.skin, p.hair, p.dye, p.ch, p.fit].join();
-    if (looks !== d.looks) { d.looks = looks; d.box.style.setProperty('--d', beat()); d.art.innerHTML = draw(p); }
+    if (looks !== d.looks) { d.looks = looks; d.box.style.setProperty('--d', beat()); d.art.innerHTML = draw(p); d.dance = d.art.firstChild.getAttribute('class'); }
     d.tag.replaceChildren(p.name, el('small', '', nameOf(p.ch)));
     d.box.classList.toggle('me', p.id === you);
     d.box.style.setProperty('--c', chip(p.ch));
-    d.box.style.setProperty('--size', 0.74 + p.y * 0.26);
-    d.box.style.left = 50 + (p.x - 0.5) * (64 + p.y * 28) + '%';
-    d.box.style.top = TOP + p.y * DEEP + '%';
-    d.box.style.zIndex = Math.round(p.y * 1000);
   }
-  function leave(id) { people.get(id)?.box.remove(); people.delete(id); }
+  function leave(id) { people.get(id)?.box.remove(); people.delete(id); if (met === id) meet(0); }
+
+  // Every page works out the pits from the same positions, so everyone sees the same ones.
+  function pits() {
+    const left = [...people.values()].map((d) => d.p).filter((p) => MOSHERS.has(p.ch)).sort((a, b) => a.id - b.id), found = [];
+    while (left.length) {
+      const group = [left.shift()];
+      for (const a of group) for (let i = left.length - 1; i >= 0; i--) if (Math.hypot((left[i].x - a.x) * 2.5, (left[i].y - a.y) * 0.6) < 0.35) group.push(...left.splice(i, 1));
+      if (group.length > 2) found.push(group.sort((a, b) => a.id - b.id));
+    }
+    return found;
+  }
+  function arrange() {
+    const at = new Map(), groups = pits();
+    pitted = groups.flat().length;
+    if (!calm.matches) for (const g of groups) {
+      const mean = (k) => g.reduce((s, p) => s + p[k], 0) / g.length, wide = Math.min(1.5, 0.45 + g.length * 0.1);
+      const x = Math.min(0.88, Math.max(0.12, mean('x'))), y = Math.min(0.85, Math.max(0.2, mean('y')));
+      g.forEach((p, i) => at.set(p.id, { x, y, wide, turn: i / g.length }));
+    }
+    for (const [id, d] of people) {
+      const pit = at.get(id), { x, y } = pit || d.p, s = d.box.style, key = pit ? [pit.wide, pit.turn].join() : '';
+      s.setProperty('--size', 0.74 + y * 0.26);
+      s.left = 50 + (x - 0.5) * (64 + y * 28) + '%'; s.top = TOP + y * DEEP + '%';
+      s.zIndex = Math.round(y * 1000); s.setProperty('--z', Math.round(y * 1000));
+      if (key !== d.pit) {
+        d.pit = key; d.box.classList.toggle('pit', !!pit);
+        if (pit) { s.setProperty('--wide', pit.wide * 100 + '%'); s.setProperty('--tall', pit.wide * 20 + '%'); s.setProperty('--lap', `-${(now() % LAP + pit.turn * LAP).toFixed(2)}s`); }
+      }
+      d.art.firstChild.setAttribute('class', pit ? 'mosh' : d.dance);
+    }
+  }
+
+  function emote(id, e) {
+    const d = people.get(id);
+    if (!d || !Object.hasOwn(EMOTES, e)) return;
+    clearTimeout(d.doing); for (const k in EMOTES) d.box.classList.remove('do-' + k);
+    void d.box.offsetWidth;                              // so the same emote twice starts over
+    d.box.classList.add('do-' + e);
+    d.doing = setTimeout(() => d.box.classList.remove('do-' + e), EMOTE_MS);
+  }
+  for (const e in EMOTES) { const b = el('button', '', EMOTES[e]); b.type = 'button'; b.onclick = () => say({ t: 'do', e }); $('emotes').append(b); }
+
+  // ---- Click a name to see what they're watching and join them ----
+  let met = 0;
+  function meet(id) {
+    const d = people.get(id), c = d && channels.find((x) => x.id === d.p.ch), card = $('friend');
+    if (id && id === you) { $('dress').click(); return; }
+    met = c ? id : 0; card.hidden = !met;
+    if (!met) return;
+    const v = playing(c), same = c === getChannel(), join = el('button', 'join', same ? 'Dance with them' : `Join them on ${c.name}`), shut = el('button', '', 'Close');
+    join.onclick = () => {
+      const p = people.get(id)?.p; meet(0);
+      if (!same) tune(c);
+      if (p) say({ t: 'go', x: p.x > 0.5 ? p.x - 0.09 : p.x + 0.09, y: p.y });
+    };
+    shut.onclick = () => meet(0);
+    const row = el('div'); if (you) row.append(join); row.append(shut);
+    card.style.setProperty('--c', chip(c.id));
+    card.replaceChildren(el('strong', '', d.p.name), el('p', '', same ? `Also watching ${c.name}` : `Watching ${c.name}`), el('p', '', `${v.artist}, “${v.title}”`), row);
+    const r = root.getBoundingClientRect(), t = d.tag.getBoundingClientRect(), half = card.offsetWidth / 2 + 10;
+    card.style.left = Math.min(r.width - half, Math.max(half, t.left + t.width / 2 - r.left)) + 'px';
+    (join.isConnected ? join : shut).focus({ preventScroll: true });
+  }
+  root.addEventListener('keydown', (e) => { if (e.key === 'Escape') meet(0); });
   function count() {
     const n = people.size;
-    $('crowd').textContent = !line || line.readyState !== 1 ? 'Connecting…' : n === 1 && you ? 'Just you so far' : n === 1 ? '1 person dancing' : `${n} people dancing`;
+    $('crowd').textContent = !line || line.readyState !== 1 ? 'Connecting…' : n === 1 && you ? 'Just you so far' : n === 1 ? '1 person dancing' : pitted ? `${n} dancing, ${pitted} moshing` : `${n} people dancing`;
   }
 
   stage.onclick = (e) => {
-    if (!you || e.target.closest('.tag')) return;
+    if (e.target.closest('.tag')) return;
+    if (met) return meet(0);
+    if (!you) return;
     const r = stage.getBoundingClientRect(), y = Math.min(1, Math.max(0, ((e.clientY - r.top) / r.height * 100 - TOP) / DEEP));
     say({ t: 'go', x: Math.min(1, Math.max(0, ((e.clientX - r.left) / r.width * 100 - 50) / (64 + y * 28) + 0.5)), y });
   };
@@ -124,7 +193,7 @@ export function setupFloor({ channels, getChannel, now }) {
   form.onsubmit = (e) => { e.preventDefault(); sheet.close(); };
 
   root.hidden = false; document.documentElement.classList.add('dancing');
-  $('dress').hidden = onCastScreen;
+  $('dress').hidden = $('emotes').hidden = onCastScreen;
   lights(); count(); join();
   return { follow() { say({ t: 'look', ...mine() }); if (sheet.open) fill(); } };
 }

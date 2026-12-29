@@ -1,4 +1,5 @@
-:root{--blue:#17308f;--blue-hi:#2a49bd;--blue-lo:#0d1d5c;--yellow:#ffd83d;--ink:#f4f4ef;--red:#e2402f;
+/* The page has its own colours, so ask browsers not to recolour it for dark mode */
+:root{color-scheme:only light;--blue:#17308f;--blue-hi:#2a49bd;--blue-lo:#0d1d5c;--yellow:#ffd83d;--ink:#f4f4ef;--red:#e2402f;
   --wide:"Franklin Gothic Medium","Arial Narrow","Helvetica Neue",Arial,sans-serif;
   --fat:"Arial Black","Archivo Black","Helvetica Neue",Arial,sans-serif;
   /* set per channel by looks.js */ --bg:#ff4fa3;--pop:#29d3e8;--tile:none;--tile-size:120px}

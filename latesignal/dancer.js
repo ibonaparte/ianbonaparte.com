@@ -119,6 +119,9 @@ const HATS = {
 };
 const COVERS = new Set(['bandana', 'beanie', 'cap', 'backcap', 'bucket']);   // hats that hide the top of your hair
 
+// Held in the hand, and hidden until an emote needs them. The arm hangs down here, so these point down.
+const PROPS = `<g class="horns">${line('M30 132l-2 11M40 132l2 11', O, 7)}${line('M30 132l-2 11M40 132l2 11', '#ffd9b8', 3)}</g><g class="lighter">${shape('M30 130h10v13H30z', '#c9d3e6', 3)}<path d="M35 163q-8-9 0-19q8 10 0 19z" fill="#ffb300" stroke="#ff5a1f" stroke-width="2.500"/></g>`;
+
 export function draw(p) {
   const f = fits(p.ch)[p.fit] || fits(p.ch)[0], skin = SKINS[p.skin] || SKINS[0], dye = DYES[p.dye] || DYES[0], hair = HAIR[p.hair] || HAIR[0];
   const open = f.top === 'jacket' || f.top === 'vest', shirt = open ? f.under : f.c;
@@ -129,7 +132,7 @@ export function draw(p) {
     + (f.boots ? shape('M40 158h16v24H32q-1-9 8-11z', f.shoe) : shape('M55 182H31q-1-13 12-14h12z', f.shoe) + line('M34 181h19', '#fff', 2));
   const thigh = limb('M51 122L49 147', f.legs === 'skirt' ? skin : f.p, w) + (f.plaidLegs ? line('M47 128h7M46 137h7', '#1b1b1f', 2.5) : '');
   const leg = `<g class="leg"><g class="shin">${shin}${f.plaidLegs ? line('M45 154h7', '#1b1b1f', 2.5) : ''}</g>${thigh}${f.extra === 'piping' ? line('M46 126L43 146', f.x, 2.5) : ''}</g>`;
-  const arm = `<g class="arm"><g class="fore">${limb('M36 107L35 125', lower, 9)}<circle cx="35" cy="129" r="6.500" fill="${skin}" stroke="${O}" stroke-width="3.500"/></g>${limb('M43 88L36 107', upper, 10)}${f.extra === 'piping' ? line('M40 89L34 106', f.x, 2.5) : ''}</g>`;
+  const arm = `<g class="arm"><g class="fore">${limb('M36 107L35 125', lower, 9)}<circle cx="35" cy="129" r="6.500" fill="${skin}" stroke="${O}" stroke-width="3.500"/>${PROPS.replaceAll('#ffd9b8', skin)}</g>${limb('M43 88L36 107', upper, 10)}${f.extra === 'piping' ? line('M40 89L34 106', f.x, 2.5) : ''}</g>`;
 
   const panel = open ? shape('M42 80q7-4 12-4l1 45H39z', f.c, 3.5) + (f.extra ? EXTRAS[f.extra](f.x) : '') : '';
   const torso = (f.coat ? shape('M41 112h38l8 42H33z', f.c) : '') + shape('M42 80q18-7 36 0l3 41H39z', shirt) + (f.print ? PRINTS[f.print](f.pc) : '')
