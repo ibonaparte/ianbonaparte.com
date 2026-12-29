@@ -1,16 +1,17 @@
 /* The dance floor: one room, shared by every channel, so it has its own look. */
-.floor{grid-column:1/-1;--bar:60px;position:relative;height:calc(370px + var(--bar));background:#4b2a8c;border-radius:20px;box-shadow:0 0 0 4px var(--chip);overflow:hidden;user-select:none}
+.floor{grid-column:1/-1;--bar:60px;position:relative;height:calc(394px + var(--bar));background:#4b2a8c;border-radius:20px;box-shadow:0 0 0 4px var(--chip);overflow:hidden;user-select:none}
 .lights{position:absolute;left:0;right:0;bottom:var(--bar);width:100%;height:189px;display:block;background:#0b0b0d}
 .lights path{stroke:#0b0b0d;stroke-width:2.5;vector-effect:non-scaling-stroke;transition:fill .25s}
 .ball{position:absolute;left:50%;top:-8px;width:76px;margin-left:-38px}
 .floorbar{position:absolute;z-index:2000;left:0;right:0;top:0;padding:14px 18px;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
 .floorbar h2{margin:0;font:26px/1.05 var(--fat);letter-spacing:-.02em;color:#fff}.floorbar p{margin:3px 0 0;font-size:16px}
 .floorbar button{white-space:nowrap;pointer-events:auto}
-.stage{position:absolute;inset:0 0 var(--bar);cursor:pointer}
+.stage{position:absolute;inset:24px 0 var(--bar);cursor:pointer}
 .dancer{position:absolute;width:112px;margin-left:-56px;transform:translateY(-96%) scale(var(--size));transform-origin:50% 96%;transition:left .9s ease-in-out,top .9s ease-in-out;pointer-events:none}
 .dancer svg,.preview svg{display:block;width:100%;overflow:visible}.shade{fill:rgba(0,0,0,.45)}
 .dancer .tag{border:0;border-radius:0;position:absolute;left:50%;bottom:100%;transform:translateX(-50%);background:var(--c);color:#000;font-size:15px;line-height:1.2;padding:2px 8px;white-space:nowrap;text-align:center;pointer-events:auto;cursor:pointer}.tag::after{content:"";position:absolute;inset:-7px}.dancer .tag:hover{background:#fff}
 .tag small{display:none;font-size:13px}.dancer:hover .tag small{display:block}.dancer:hover{z-index:1500!important}
+.loves svg{width:14px;height:13px;display:inline-block;vertical-align:-1px;margin-right:5px}.tv .loves svg{width:12px;height:11px;margin-right:3px}
 .dancer.me .tag{outline:3px solid #fff}
 
 /* Moves. Right-side limbs are mirrored in the drawing, so for both sides a positive turn lifts the limb outwards. */
@@ -74,6 +75,12 @@
 @keyframes spin{0%,100%{transform:scaleX(1)}25%{transform:scaleX(.08)}50%{transform:scaleX(-1)}75%{transform:scaleX(-.08)}}
 .dancer.do-lighter .up .r .arm{transform:rotate(158deg);animation:lighter 1.3s ease-in-out infinite}.dancer.do-lighter .up .r .fore{transform:none;animation:none}
 @keyframes lighter{0%,100%{transform:rotate(148deg)}50%{transform:rotate(168deg)}}
+/* "I love this song!" The bubble leans towards the middle of the floor so it never runs off the side, and stays the same size at the back. */
+.dancer.says{z-index:calc(1000 + var(--z))!important}
+.bubble{--lean:calc(16px + var(--side)*(100% - 32px));position:absolute;left:50%;bottom:calc(100% + 32px);margin:0;width:max-content;max-width:min(300px,62vw);transform:translateX(calc(-1*var(--lean))) scale(calc(1/var(--size)));transform-origin:var(--lean) 100%;background:#fff;color:#000;border:3px solid #0b0b0d;padding:4px 10px 6px;font-size:16px;line-height:1.25;animation:say .25s ease-out}
+.bubble::after{content:"";position:absolute;top:100%;left:calc(var(--lean) - 3px);width:14px;height:14px;margin:-6px 0 0 -7px;background:#fff;border:solid #0b0b0d;border-width:0 3px 3px 0;transform:rotate(45deg)}
+.song{display:block;position:relative;z-index:1;background:var(--c);margin-top:3px;padding:1px 7px;font-size:15px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+@keyframes say{from{opacity:0;scale:.6}}
 /* The emote buttons and Dress your dancer are made like the channel buttons: black, with a block of their own colour, and they tip over and fill in while the move plays */
 .emotes{position:absolute;z-index:2000;left:0;right:0;bottom:0;height:var(--bar);background:#4b2a8c;border-top:4px solid #0b0b0d;display:flex;justify-content:center;align-items:center;gap:10px;padding:0 12px}
 .chunk{display:flex;align-items:stretch;background:#000;color:#fff;border-radius:0;padding:0;line-height:1.35;transition:transform .12s}
@@ -99,16 +106,17 @@
 .pick input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
 #dancerSheet .done{background:#000;color:#fff;padding:9px 22px}#dancerSheet .done:hover{background:#333}
 
-@media(max-width:900px){.floor{height:calc(360px + var(--bar));border-radius:14px}.stage{top:52px}.lights{height:157px}.floorbar{padding:8px 12px;background:#4b2a8c;align-items:center}.floorbar h2{font-size:21px}.dancer{width:92px;margin-left:-46px}.dancer .tag{font-size:14px;padding:1px 6px}.ball{display:none}}
+@media(max-width:900px){.floor{height:calc(396px + var(--bar));border-radius:14px}.stage{top:88px}.lights{height:157px}.floorbar{padding:8px 12px;background:#4b2a8c;align-items:center}.floorbar h2{font-size:21px}.dancer{width:92px;margin-left:-46px}.dancer .tag{font-size:14px;padding:1px 6px}.ball{display:none}}
 /* On a phone the colour block sits on top, so all five fit in one row */
 @media(max-width:640px){.floor{--bar:72px}.emotes{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:0 8px}.emotes button{flex-direction:column;font-size:14px;text-align:center}.emotes b{width:auto;padding:4px 0}.emotes span{padding:3px 0 4px}#dress{font-size:14px}#dress b{width:32px}#dress span{padding:7px 9px 7px 8px}}
 @media(hover:none){.chunk:not(.on):hover{transform:none}}
-@media(prefers-reduced-motion:reduce){.chunk{transition:none}}
+@media(prefers-reduced-motion:reduce){.chunk{transition:none}.bubble{animation:none}}
 @media(max-width:520px){#dancerSheet form{grid-template-columns:minmax(0,1fr)}.preview{grid-row:auto;padding:26px 0 6px}.preview svg{width:104px;margin:auto}}
 @media(prefers-reduced-motion:reduce){.dancer,.lights path{transition:none}.dancer g[class],.preview g[class],.dancer[class] svg g g[class],.dancer[class] svg .all{animation:none!important}}
 
 /* TV view: a small floor under the channel list, where there's room */
 .tv .floor{--bar:0px;grid-area:2/2;align-self:end;height:150px;border-radius:14px}.tv .floorbar,.tv .emotes,.tv .ball,.tv.squat .floor{display:none}
+.tv .bubble{bottom:calc(100% + 2px - (1000 - var(--z))*.022px);font-size:13px;line-height:1.15;border-width:2px;padding:1px 6px 3px}.tv .song{font-size:13px;margin-top:1px}.tv .bubble::after{display:none}
 .tv .stage{top:36px}.tv .lights{height:60px}.tv .dancer{width:62px;margin-left:-31px}.tv .dancer .tag{font-size:13px;padding:0 5px}
 .tv.dancing aside{justify-content:flex-start}.tv.dancing.squat aside{justify-content:space-between}
 .tv.dancing:not(.squat) nav{grid-template-columns:repeat(3,1fr);gap:4px 10px}.tv.dancing:not(.squat) nav button{font-size:14px;line-height:1.15}.tv.dancing:not(.squat) nav button b{width:28px}.tv.dancing:not(.squat) nav button span{padding:2px 6px;align-self:center}

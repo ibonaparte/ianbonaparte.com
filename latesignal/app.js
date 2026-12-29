@@ -34,6 +34,7 @@ const fromHash = () => channels.find((c) => c.id === location.hash.slice(1));
 let saved = null; try { saved = localStorage.getItem('channel'); } catch {}
 let channel = fromHash() || channels.find((c) => c.id === saved) || channels[0];
 let player = null, ready = false, on = false, loaded = null, cued = null, failed = null, paused = false;
+let floor = null;                                        // set up at the end, once everything it needs is ready
 let lastSeek = 0, seekWait = 8, guideKey = '';
 
 function tune(c) {
@@ -49,10 +50,12 @@ function resync() { loaded = cued = failed = null; paused = false; guideKey = ''
 // ---- The broadcast loop ----
 function tick() {
   const t = now();
+  if (comingUp(t)) return;                               // it changed channel, which ran all of this again
   $('clock').textContent = new Date(t * 1000).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit', second: '2-digit' });
   const [slot, next] = slots(channel, seed, t);
   drawCredit(slot, next, t);
   drawGuide(t);
+  if (floor) cheer(slot, t);
   if (!on || !ready) return;
 
   const slotKey = slot.start + slot.video.id;
@@ -113,16 +116,81 @@ let muted = false;
 function setMute(m) { muted = m; $('mute').setAttribute('aria-pressed', m); $('mute').title = m ? 'Unmute' : 'Mute'; $('vol').classList.toggle('muted', m); if (ready) m ? player.mute() : player.unMute(); }
 
 // ---- Credits, channel buttons, guide ----
-let creditKey = '';
+let creditKey = '', credited = null;
 function drawCredit(slot, next, t) {
   const between = t >= slot.end, v = between ? next.video : slot.video, key = channel.id + v.id + between;
   if (key === creditKey) return;
   if (creditKey) riffle(channel.id);                     // the logo changes with every song
-  creditKey = key;
+  creditKey = key; credited = v; drawHeart();
   const link = el('a', '', 'Watch on YouTube');
   link.href = `https://www.youtube.com/watch?v=${v.id}`; link.target = '_blank'; link.rel = 'noopener';
   $('credit').replaceChildren(el('p', '', between ? 'Coming up' : 'Now playing'), el('p', 'artist', v.artist), el('p', 'title', `“${v.title}”`), el('p', '', v.year), link);
 }
+
+// ---- Songs you love, remembered on this device ----
+// Your dancer says so when you press the heart, and again each time you're watching when one comes on.
+let loved = new Set(); try { loved = new Set(JSON.parse(localStorage.getItem('loved'))); } catch {}
+let cheered = '', justLoved = null;                      // the showing already cheered for, and a song whose heart was just pressed
+function drawHeart() {
+  const is = loved.has(credited.id);
+  $('heart').setAttribute('aria-pressed', is); $('heartLabel').textContent = is ? 'You love this song' : 'Love this song';
+}
+$('heart').onclick = () => toggleLove(credited.id);
+function toggleLove(id) {                                // from the heart button or the guide
+  if (loved.delete(id)) { if (justLoved === id) justLoved = null; floor.unlove(id); }
+  else { loved.add(id); if (id === credited.id) { justLoved = id; cheered = ''; } }
+  try { localStorage.setItem('loved', JSON.stringify([...loved])); } catch {}
+  drawHeart(); for (const b of $('guide').querySelectorAll('.slot')) b.setAttribute('aria-pressed', loved.has(b.dataset.id));
+  tick();
+}
+function cheer(slot, t) {
+  const { id } = slot.video, showing = channel.id + slot.start + id;
+  if (t >= slot.end || showing === cheered || !loved.has(id)) return;
+  const watching = on && ready && !paused && failed === null;
+  if ((watching || justLoved === id) && floor.love(id)) { cheered = showing; justLoved = null; }
+}
+
+// ---- A song you love is about to start: say so, and offer to change channel when it does ----
+const HEADS_UP = 60;                                     // seconds of warning
+let offer = null;                                        // { key, c, slot, yes }: one at a time, soonest first
+const declined = new Set();
+function comingUp(t) {
+  if (offer && t >= offer.slot.start) {
+    const { c, slot, yes } = offer;
+    declined.add(offer.key); offer = null;
+    if (yes && c !== channel && t < slot.end) { drawOffer(t); tune(c); return true; }
+  }
+  if (offer && !loved.has(offer.slot.video.id)) offer = null;
+  if (!offer && on && !onCastScreen && loved.size) {
+    for (const c of channels) {
+      const slot = slots(c, seed, t)[1], key = c.id + slot.start;
+      if (slot.start - t <= HEADS_UP && loved.has(slot.video.id) && !declined.has(key) && !(offer?.slot.start <= slot.start)) offer = { key, c, slot, yes: false };
+    }
+  }
+  drawOffer(t);
+}
+let offerKey = '';
+function drawOffer(t) {
+  const box = $('soon'), here = offer?.c === channel, key = offer ? [offer.key, offer.yes, here].join() : '';
+  if (offer) {
+    const left = Math.max(0, Math.ceil(offer.slot.start - t)), time = `${Math.floor(left / 60)}:${String(left % 60).padStart(2, '0')}`;
+    $('soonTime').textContent = here ? `Starts here in ${time}` : offer.yes ? `Switching to ${offer.c.name} in ${time}` : `Starts on ${offer.c.name} in ${time}`;
+  }
+  if (key === offerKey) return;
+  offerKey = key;
+  if (!offer) { box.hidden = true; box.hidePopover?.(); return; }
+  if (box.hidden) { box.hidden = false; box.showPopover?.(); }
+  const v = offer.slot.video;
+  box.style.setProperty('--c', chip(offer.c.id));
+  $('soonWhat').textContent = 'A song you love is coming up';
+  $('soonTitle').textContent = `“${v.title}”`; $('soonArtist').textContent = v.artist;
+  $('soonYes').textContent = 'Switch when it starts'; $('soonYes').hidden = here || offer.yes;
+  $('soonNo').textContent = here ? 'OK' : offer.yes ? 'Cancel' : 'No thanks';
+}
+$('soonYes').onclick = () => { if (offer) offer.yes = true; drawOffer(now()); $('soonNo').focus({ preventScroll: true }); };
+$('soonNo').onclick = () => { if (offer) declined.add(offer.key); offer = null; tick(); };
+// Full screen covers anything opened before it, so open the box again on top
+document.addEventListener('fullscreenchange', () => { const box = $('soon'); if (!box.hidden) { box.hidePopover?.(); box.showPopover?.(); } });
 
 const buttons = channels.map((c, i) => {
   const b = el('button'); b.append(el('b', '', i + 1), el('span', '', c.name)); b.style.setProperty('--c', chip(c.id)); b.onclick = () => tune(c); $('channels').append(b); return b;
@@ -135,6 +203,8 @@ const guideRows = [null, ...channels].map((c) => {
   row.append(name, el('div', 'track')); $('guide').append(row); return row;
 });
 
+$('guide').append(el('p', 'hint', 'Press any song to love it. You\'ll get a heads-up before it starts.'));
+
 function drawGuide(t) {
   const span = innerWidth < 900 && !inTvView() ? 10 * 60 : 24 * 60;
   const step = 300;                                      // time labels every five minutes
@@ -144,6 +214,7 @@ function drawGuide(t) {
   const key = [from, span, spin, inTvView(), channel.id, ...rows.map((r) => r[0].start)].join();
   if (key === guideKey) return;
   guideKey = key;
+  const focused = document.activeElement?.dataset.slot;  // redrawing replaces the songs, so put keyboard focus back after
   buttons.forEach((b, i) => b.setAttribute('aria-current', channels[i] === channel));
   const pos = (x) => Math.max(0, (x - from) / span * 100);
   const place = (e, a, b) => { e.style.left = pos(a) + '%'; e.style.width = pos(b) - pos(a) + '%'; return e; };
@@ -160,12 +231,16 @@ function drawGuide(t) {
     const place3 = at ? ((at - 1 - spin) % others + others) % others + 1 : 0;   // yours stays on top, the rest take turns
     row.hidden = inTvView() && place3 > 2; row.style.order = inTvView() ? place3 + 1 : '';
     for (const s of r) {
-      const b = place(el('div', 'slot'), s.start, s.next);
+      const b = place(el('button', 'slot'), s.start, s.next), { id } = s.video, heart = el('i');
       b.title = `${hhmm(s.start)}  ${s.video.artist}: ${s.video.title} (${s.video.year})`;
-      b.append(el('span', '', s.video.artist), el('span', 't', s.video.title)); tr.append(b);
+      b.setAttribute('aria-label', `Love ${s.video.title} by ${s.video.artist}, ${hhmm(s.start)}`); b.setAttribute('aria-pressed', loved.has(id));
+      b.dataset.id = id; b.dataset.slot = channels[i].id + s.start; b.onclick = () => toggleLove(id);
+      heart.innerHTML = '<svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 20.500Q1 12.500 2 7q1.200-5 5.500-5Q10.500 2 12 5.500 13.500 2 16.500 2 20.800 2 22 7q1 5.500-10 13.500z" stroke="currentColor" stroke-width="2.600" stroke-linejoin="round"/></svg>';
+      b.append(el('span', '', s.video.artist), el('span', 't', s.video.title), heart); tr.append(b);
     }
     row.lastChild.replaceWith(tr);
   });
+  if (focused) $('guide').querySelector(`[data-slot="${focused}"]`)?.focus({ preventScroll: true });
 }
 
 function noise() {
@@ -203,7 +278,8 @@ setup({
   getChannel: () => channel, tuneTo: (id) => { const c = channels.find((x) => x.id === id); if (c) tune(c); },
   onRedraw: () => { guideKey = ''; tick(); }, hush: setMute, powerOn,
 });
-const floor = setupFloor({ channels, getChannel: () => channel, now, tune, playing: (c) => slots(c, seed, now())[0] });
+floor = setupFloor({ channels, getChannel: () => channel, now, tune, playing: (c) => slots(c, seed, now())[0] });
+$('heart').hidden = onCastScreen;                          // nobody can press it there
 $('full').hidden = !$('screen').requestFullscreen;         // iPhones don't offer it
 noise();
 tick();

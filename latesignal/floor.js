@@ -14,7 +14,7 @@ const pick = (n) => Math.floor(Math.random() * n);
 const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const COLS = 14, ROWS = 5, TOP = 53, DEEP = 43;          // dancers' feet go from 53% to 96% of the way down
 
-const EMOTES = { horns: 'Horns', jump: 'Jump', wave: 'Wave', spin: 'Spin', lighter: 'Lighter' }, EMOTE_MS = 2600;
+const EMOTES = { horns: 'Horns', jump: 'Jump', wave: 'Wave', spin: 'Spin', lighter: 'Lighter' }, EMOTE_MS = 2600, LOVE_MS = 9000;
 // Drawn on a 24 by 24 grid, in black on each button's own colour
 const ICONS = {
   horns: ['#ff4d3d', '<g stroke-linecap="round"><path d="M6 14V3.500M18 14V3.500" stroke-width="3.800"/><path d="M10 12.500V10.500M14 12.500V10.500" stroke-width="3.200"/></g><path d="M4.100 13.800h15.800v2.700q-1 6-7.900 6t-7.900-6z" fill="currentColor" stroke="none"/>'],
@@ -26,8 +26,9 @@ const ICONS = {
 const MOSHERS = new Set(['poppunk', 'punk', 'metal', 'numetal']), LAP = 3.5;   // three of these standing close start a pit; seconds per lap
 
 export function setupFloor({ channels, getChannel, now, tune, playing }) {
-  if (!address) return { follow() {} };
+  if (!address) return { follow() {}, love: () => false, unlove() {} };
   const root = $('floor'), stage = $('stage'), chips = channels.map((c) => chip(c.id));
+  const videos = new Map(channels.flatMap((c) => c.videos.map((v) => [v.id, v])));
   const nameOf = (id) => channels.find((c) => c.id === id)?.name || '';
 
   // ---- You, remembered on this device ----
@@ -43,11 +44,11 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
 
   // ---- The room ----
   const people = new Map();                              // id -> { p, box, looks }
-  let line = null, spot = {}, pitted = 0, you = 0, retry = 1000, lastPing = 0;
+  let line = null, spot = {}, loving, pitted = 0, you = 0, retry = 1000, lastPing = 0;
   const say = (m) => { if (line?.readyState === 1) line.send(JSON.stringify(m)); };
   function join() {
     line = new WebSocket(address);
-    line.onopen = () => { retry = 1000; say(onCastScreen ? { t: 'hi' } : { t: 'hi', key: me.key, ...mine(), ...spot }); };
+    line.onopen = () => { retry = 1000; say(onCastScreen ? { t: 'hi' } : { t: 'hi', key: me.key, ...mine(), ...spot, love: loving }); };
     line.onmessage = (e) => {
       if (e.data === 'pong') return;
       const m = JSON.parse(e.data);
@@ -55,6 +56,7 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
       else if (m.t === 'is') show(m.p);
       else if (m.t === 'out') leave(m.id);
       else if (m.t === 'do') return emote(m.id, m.e);
+      else if (m.t === 'love') return love(m.id, m.v);
       arrange();
       count();
     };
@@ -78,16 +80,31 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
     d.box.style.setProperty('--d', `-${(into % (loop * 2)).toFixed(3)}s`);
   }
   function nextSongs() {
-    for (const d of people.values()) { const s = songOn(d.p.ch); if (s.start + s.video.id !== d.song) redraw(d); }
+    for (const d of people.values()) { const s = songOn(d.p.ch); if (s.start + s.video.id !== d.song) redraw(d); hearts(d); }
+  }
+  // A heart on the name tag for as long as the song they love is on
+  const lovesThis = (p) => { const s = songOn(p.ch); return !!p.love && p.love === s.video.id && now() < s.end; };
+  function hearts(d) {
+    const is = lovesThis(d.p);
+    if (is !== d.heart.hidden) return;
+    d.heart.hidden = !is;
+    if (!is && d.peek) hush(d);
   }
   function show(p) {
     let d = people.get(p.id);
-    if (!d) { d = { box: el('div', 'dancer'), art: el('div'), tag: el('button', 'tag') }; d.tag.onclick = () => meet(p.id); d.box.append(d.tag, d.art); stage.append(d.box); people.set(p.id, d); }
+    if (!d) { d = { box: el('div', 'dancer'), art: el('div'), tag: el('button', 'tag'), heart: el('span', 'loves') };
+      d.heart.hidden = true; d.heart.setAttribute('role', 'img'); d.heart.setAttribute('aria-label', 'Loves this song');
+      d.heart.innerHTML = '<svg viewBox="0 0 24 22" aria-hidden="true"><path d="M12 21.500Q0 13 1 7q1.200-6 6.500-6Q10.500 1 12 4.500 13.500 1 16.500 1 21.800 1 23 7q1 6-11 14.500z" fill="currentColor"/></svg>';
+      d.tag.onclick = () => meet(p.id);
+      // Pointing at the tag brings the bubble back
+      d.tag.onpointerenter = () => { if (!d.bubble && lovesThis(d.p)) { love(p.id, d.p.love); d.peek = true; } };
+      d.tag.onpointerleave = (e) => { if (d.peek && e.pointerType === 'mouse') hush(d); };
+      d.box.append(d.tag, d.art); stage.append(d.box); people.set(p.id, d); }
     d.p = p;
     if (p.id === you) spot = { x: p.x, y: p.y };
     const looks = [p.skin, p.hair, p.dye, p.ch, p.fit].join();
     if (looks !== d.looks) { d.looks = looks; redraw(d); }
-    d.tag.replaceChildren(p.name, el('small', '', nameOf(p.ch)));
+    hearts(d); d.tag.replaceChildren(d.heart, p.name, el('small', '', nameOf(p.ch)));
     d.box.classList.toggle('me', p.id === you);
     d.box.style.setProperty('--c', chip(p.ch));
   }
@@ -113,7 +130,7 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
     }
     for (const [id, d] of people) {
       const pit = at.get(id), { x, y } = pit || d.p, s = d.box.style, key = pit ? [pit.wide, pit.turn].join() : '';
-      s.setProperty('--size', 0.74 + y * 0.26);
+      s.setProperty('--size', 0.74 + y * 0.26); s.setProperty('--side', Math.min(1, Math.max(0, 0.5 + (x - 0.5) * 1.4)));
       s.left = 50 + (x - 0.5) * (64 + y * 28) + '%'; s.top = TOP + y * DEEP + '%';
       s.zIndex = Math.round(y * 1000); s.setProperty('--z', Math.round(y * 1000));
       if (key !== d.pit) {
@@ -133,6 +150,23 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
     if (mine) for (const k in EMOTES) buttons[k].classList.toggle('on', k === e);
     d.doing = setTimeout(() => { d.box.classList.remove('do-' + e); if (mine) buttons[e].classList.remove('on'); }, EMOTE_MS);
   }
+  // A chat bubble with the song attached
+  function love(id, video) {
+    const d = people.get(id), v = videos.get(video);
+    if (!d) return;
+    d.p.love = video; hearts(d);
+    if (!v) return hush(d);                              // they took it back
+    if (d.bubble && d.loves === video) {                 // two tabs can both say it
+      if (d.peek) { d.peek = false; clearTimeout(d.quiet); d.quiet = setTimeout(hush, LOVE_MS, d); }
+      return;
+    }
+    hush(d);
+    const song = el('span', 'song'); song.append(el('b', '', `“${v.title}”`), ` ${v.artist}`);
+    d.loves = video; d.bubble = el('p', 'bubble', 'I love this song!'); d.bubble.append(song);
+    d.box.append(d.bubble); d.box.classList.add('says');
+    d.quiet = setTimeout(hush, LOVE_MS, d);
+  }
+  function hush(d) { clearTimeout(d.quiet); d.bubble?.remove(); d.bubble = null; d.peek = false; d.box.classList.remove('says'); }
   const buttons = {};
   for (const e in EMOTES) {
     const b = buttons[e] = el('button', 'chunk'), icon = el('b'), [colour, art] = ICONS[e];
@@ -157,7 +191,7 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
     shut.onclick = () => meet(0);
     const row = el('div'); if (you) row.append(join); row.append(shut);
     card.style.setProperty('--c', chip(c.id));
-    card.replaceChildren(el('strong', '', d.p.name), el('p', '', same ? `Also watching ${c.name}` : `Watching ${c.name}`), el('p', '', `${v.artist}, “${v.title}”`), row);
+    card.replaceChildren(el('strong', '', d.p.name), el('p', '', same ? `Also watching ${c.name}` : `Watching ${c.name}`), el('p', '', `${v.artist}, “${v.title}”`), ...(lovesThis(d.p) ? [el('p', '', 'They love this song')] : []), row);
     const r = root.getBoundingClientRect(), t = d.tag.getBoundingClientRect(), half = card.offsetWidth / 2 + 10;
     card.style.left = Math.min(r.width - half, Math.max(half, t.left + t.width / 2 - r.left)) + 'px';
     (join.isConnected ? join : shut).focus({ preventScroll: true });
@@ -229,5 +263,8 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
   root.hidden = false; document.documentElement.classList.add('dancing');
   $('dress').hidden = $('emotes').hidden = onCastScreen;
   lights(); count(); join();
-  return { follow() { say({ t: 'look', ...mine() }); if (sheet.open) fill(); } };
+  return { follow() { say({ t: 'look', ...mine() }); if (sheet.open) fill(); },
+    unlove(id) { if (loving === id || people.get(you)?.p.love === id) this.love(''); },
+    // Says whether it was sent, so the caller can try again once connected.
+    love(v) { loving = v; if (!you || line?.readyState !== 1) return false; say({ t: 'love', v }); return true; } };
 }
