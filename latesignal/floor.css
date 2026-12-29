@@ -1,11 +1,11 @@
 /* The dance floor: one room, shared by every channel, so it has its own look. */
-.floor{grid-column:1/-1;--bar:50px;position:relative;height:calc(370px + var(--bar));background:#4b2a8c;border-radius:20px;box-shadow:0 0 0 4px var(--chip);overflow:hidden;user-select:none}
+.floor{grid-column:1/-1;--bar:60px;position:relative;height:calc(370px + var(--bar));background:#4b2a8c;border-radius:20px;box-shadow:0 0 0 4px var(--chip);overflow:hidden;user-select:none}
 .lights{position:absolute;left:0;right:0;bottom:var(--bar);width:100%;height:189px;display:block;background:#0b0b0d}
 .lights path{stroke:#0b0b0d;stroke-width:2.5;vector-effect:non-scaling-stroke;transition:fill .25s}
 .ball{position:absolute;left:50%;top:-8px;width:76px;margin-left:-38px}
 .floorbar{position:absolute;z-index:2000;left:0;right:0;top:0;padding:14px 18px;display:flex;justify-content:space-between;align-items:flex-start;pointer-events:none}
 .floorbar h2{margin:0;font:26px/1.05 var(--fat);letter-spacing:-.02em;color:#fff}.floorbar p{margin:3px 0 0;font-size:16px}
-.floorbar button{white-space:nowrap;pointer-events:auto;background:#000;border-radius:99px}.floorbar button:hover{background:#fff;color:#000}
+.floorbar button{white-space:nowrap;pointer-events:auto}
 .stage{position:absolute;inset:0 0 var(--bar);cursor:pointer}
 .dancer{position:absolute;width:112px;margin-left:-56px;transform:translateY(-96%) scale(var(--size));transform-origin:50% 96%;transition:left .9s ease-in-out,top .9s ease-in-out;pointer-events:none}
 .dancer svg,.preview svg{display:block;width:100%;overflow:visible}.shade{fill:rgba(0,0,0,.45)}
@@ -74,8 +74,14 @@
 @keyframes spin{0%,100%{transform:scaleX(1)}25%{transform:scaleX(.08)}50%{transform:scaleX(-1)}75%{transform:scaleX(-.08)}}
 .dancer.do-lighter .up .r .arm{transform:rotate(158deg);animation:lighter 1.3s ease-in-out infinite}.dancer.do-lighter .up .r .fore{transform:none;animation:none}
 @keyframes lighter{0%,100%{transform:rotate(148deg)}50%{transform:rotate(168deg)}}
-.emotes{position:absolute;z-index:2000;left:0;right:0;bottom:0;height:var(--bar);background:#0b0b0d;display:flex;justify-content:center;align-items:center;gap:8px;padding:0 10px}
-.emotes button{background:#2a2a2e;border-radius:99px;padding:7px 18px}.emotes button:hover{background:#fff;color:#000}
+/* The emote buttons and Dress your dancer are made like the channel buttons: black, with a block of their own colour, and they tip over and fill in while the move plays */
+.emotes{position:absolute;z-index:2000;left:0;right:0;bottom:0;height:var(--bar);background:#4b2a8c;border-top:4px solid #0b0b0d;display:flex;justify-content:center;align-items:center;gap:10px;padding:0 12px}
+.chunk{display:flex;align-items:stretch;background:#000;color:#fff;border-radius:0;padding:0;line-height:1.35;transition:transform .12s}
+.chunk b{display:grid;place-items:center;width:40px;flex:none;background:var(--e);color:#000}.chunk svg{width:22px;height:22px;display:block}
+.chunk span{padding:7px 14px 7px 12px}
+.chunk:hover{background:#000;transform:translateY(-3px)}.chunk:active{transform:translateY(1px)}
+.chunk.on{background:var(--e);color:#000;transform:rotate(-2.5deg) scale(1.06);outline:3px solid #000}.chunk.on b{background:#000;color:var(--e)}
+.chunk:focus-visible{outline:3px solid var(--yellow)}
 
 /* Someone's name was clicked */
 .friend{position:absolute;z-index:2500;top:64px;transform:translateX(-50%);width:280px;max-width:calc(100% - 20px);background:#000;border-top:8px solid var(--c);padding:12px 16px 14px;overflow-wrap:anywhere;user-select:text}
@@ -93,7 +99,11 @@
 .pick input:focus-visible+span{outline:3px solid #fff;outline-offset:2px}
 #dancerSheet .done{background:#000;color:#fff;padding:9px 22px}#dancerSheet .done:hover{background:#333}
 
-@media(max-width:900px){.floor{height:calc(360px + var(--bar));border-radius:14px}.emotes{gap:5px}.emotes button{padding:8px 11px;font-size:15px}.stage{top:52px}.lights{height:157px}.floorbar{padding:8px 12px;background:#4b2a8c;align-items:center}.floorbar h2{font-size:21px}.dancer{width:92px;margin-left:-46px}.dancer .tag{font-size:14px;padding:1px 6px}.ball{display:none}}
+@media(max-width:900px){.floor{height:calc(360px + var(--bar));border-radius:14px}.stage{top:52px}.lights{height:157px}.floorbar{padding:8px 12px;background:#4b2a8c;align-items:center}.floorbar h2{font-size:21px}.dancer{width:92px;margin-left:-46px}.dancer .tag{font-size:14px;padding:1px 6px}.ball{display:none}}
+/* On a phone the colour block sits on top, so all five fit in one row */
+@media(max-width:640px){.floor{--bar:72px}.emotes{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;padding:0 8px}.emotes button{flex-direction:column;font-size:14px;text-align:center}.emotes b{width:auto;padding:4px 0}.emotes span{padding:3px 0 4px}#dress{font-size:14px}#dress b{width:32px}#dress span{padding:7px 9px 7px 8px}}
+@media(hover:none){.chunk:not(.on):hover{transform:none}}
+@media(prefers-reduced-motion:reduce){.chunk{transition:none}}
 @media(max-width:520px){#dancerSheet form{grid-template-columns:minmax(0,1fr)}.preview{grid-row:auto;padding:26px 0 6px}.preview svg{width:104px;margin:auto}}
 @media(prefers-reduced-motion:reduce){.dancer,.lights path{transition:none}.dancer g[class],.preview g[class],.dancer[class] svg g g[class],.dancer[class] svg .all{animation:none!important}}
 

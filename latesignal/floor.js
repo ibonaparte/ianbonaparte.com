@@ -15,6 +15,14 @@ const calm = matchMedia('(prefers-reduced-motion: reduce)');
 const COLS = 14, ROWS = 5, TOP = 53, DEEP = 43;          // dancers' feet go from 53% to 96% of the way down
 
 const EMOTES = { horns: 'Horns', jump: 'Jump', wave: 'Wave', spin: 'Spin', lighter: 'Lighter' }, EMOTE_MS = 2600;
+// Drawn on a 24 by 24 grid, in black on each button's own colour
+const ICONS = {
+  horns: ['#ff4d3d', '<g stroke-linecap="round"><path d="M6 14V3.500M18 14V3.500" stroke-width="3.800"/><path d="M10 12.500V10.500M14 12.500V10.500" stroke-width="3.200"/></g><path d="M4.100 13.800h15.800v2.700q-1 6-7.900 6t-7.900-6z" fill="currentColor" stroke="none"/>'],
+  jump: ['#ffd800', '<path d="M12 16V4M5.500 10L12 3.500l6.500 6.500M4 21h16" stroke-width="3.600"/>'],
+  wave: ['#29d3e8', '<path d="M7 13V7M10.600 11V4M14.200 11V4.500M17.800 13V7.500M7 15l-3.500-3" stroke-width="2.900"/><path d="M5.600 12h13.600v4q-1 6-6.800 6T5.600 16z" fill="currentColor" stroke="none"/>'],
+  spin: ['#b4f22b', '<path d="M19.500 13.500A7.800 7.800 0 1 1 17 6.500" stroke-width="3.400"/><path d="M20.500 1.500v8.500H12z" fill="currentColor" stroke="none"/>'],
+  lighter: ['#ff9a1f', '<path d="M12 .8q6 5.700 2.600 9.700h-5.200Q6 6.500 12 .8zM6 12.500h12V23H6z" fill="currentColor" stroke="none"/>'],
+};
 const MOSHERS = new Set(['punk', 'metal', 'numetal']), LAP = 3.5;   // three of these standing close start a pit; seconds per lap
 
 export function setupFloor({ channels, getChannel, now, tune, playing }) {
@@ -121,9 +129,17 @@ export function setupFloor({ channels, getChannel, now, tune, playing }) {
     clearTimeout(d.doing); for (const k in EMOTES) d.box.classList.remove('do-' + k);
     void d.box.offsetWidth;                              // so the same emote twice starts over
     d.box.classList.add('do-' + e);
-    d.doing = setTimeout(() => d.box.classList.remove('do-' + e), EMOTE_MS);
+    const mine = d.box.classList.contains('me');         // your own button stays lit for as long as the move lasts
+    if (mine) for (const k in EMOTES) buttons[k].classList.toggle('on', k === e);
+    d.doing = setTimeout(() => { d.box.classList.remove('do-' + e); if (mine) buttons[e].classList.remove('on'); }, EMOTE_MS);
   }
-  for (const e in EMOTES) { const b = el('button', '', EMOTES[e]); b.type = 'button'; b.onclick = () => say({ t: 'do', e }); $('emotes').append(b); }
+  const buttons = {};
+  for (const e in EMOTES) {
+    const b = buttons[e] = el('button', 'chunk'), icon = el('b'), [colour, art] = ICONS[e];
+    b.type = 'button'; b.style.setProperty('--e', colour); b.onclick = () => say({ t: 'do', e });
+    icon.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor">${art}</svg>`;
+    b.append(icon, el('span', '', EMOTES[e])); $('emotes').append(b);
+  }
 
   // ---- Click a name to see what they're watching and join them ----
   let met = 0;
