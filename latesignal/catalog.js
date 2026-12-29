@@ -13,11 +13,67 @@ export const channels = [
     "dur": 295
    },
    {
+    "id": "0u8teXR8VE4",
+    "artist": "Ratt",
+    "title": "Round and Round",
+    "year": 1984,
+    "dur": 265
+   },
+   {
+    "id": "129kuDCQtHs",
+    "artist": "Bruce Springsteen",
+    "title": "Dancing in the Dark",
+    "year": 1984,
+    "dur": 238
+   },
+   {
     "id": "1w7OgIMMRc4",
     "artist": "Guns N' Roses",
     "title": "Sweet Child o' Mine",
     "year": 1988,
     "dur": 302
+   },
+   {
+    "id": "387ZDGSKVSg",
+    "artist": "Tone Lōc",
+    "title": "Wild Thing",
+    "year": 1988,
+    "dur": 260
+   },
+   {
+    "id": "3GwjfUFyY6M",
+    "artist": "Kool & the Gang",
+    "title": "Celebration",
+    "year": 1980,
+    "dur": 257
+   },
+   {
+    "id": "3dOx510kyOs",
+    "artist": "The Cars",
+    "title": "You Might Think",
+    "year": 1984,
+    "dur": 186
+   },
+   {
+    "id": "4B_UYYPb-Gk",
+    "artist": "Run-DMC",
+    "title": "Walk This Way",
+    "year": 1986,
+    "dur": 243
+   },
+   {
+    "id": "4N1iwQxiHrs",
+    "artist": "The Outfield",
+    "title": "Your Love",
+    "year": 1986,
+    "dur": 252
+   },
+   {
+    "id": "4T1t5OFOYDU",
+    "artist": "Debbie Gibson",
+    "title": "Only in My Dreams",
+    "year": 1987,
+    "dur": 228
    },
    {
     "id": "4xmckWVPRaI",
@@ -34,6 +90,27 @@ export const channels = [
     "dur": 224
    },
    {
+    "id": "6M4_Ommfvv0",
+    "artist": "Van Halen",
+    "title": "Hot for Teacher",
+    "year": 1984,
+    "dur": 334
+   },
+   {
+    "id": "6RUIeX6UCT8",
+    "artist": "Don Henley",
+    "title": "The Boys of Summer",
+    "year": 1984,
+    "dur": 285
+   },
+   {
+    "id": "6dOwHzCHfgA",
+    "artist": "Cutting Crew",
+    "title": "(I Just) Died in Your Arms",
+    "year": 1986,
+    "dur": 271
+   },
+   {
     "id": "6p-lDYPR2P8",
     "artist": "Madonna",
     "title": "Material Girl",
@@ -48,11 +125,39 @@ export const channels = [
     "dur": 337
    },
    {
+    "id": "7YvAYIJSSZY",
+    "artist": "Rockwell",
+    "title": "Somebody's Watching Me",
+    "year": 1984,
+    "dur": 215
+   },
+   {
     "id": "7wRHBLwpASw",
     "artist": "ZZ Top",
     "title": "Sharp Dressed Man",
     "year": 1983,
     "dur": 253
+   },
+   {
+    "id": "7xxgRUyzgs0",
+    "artist": "Living Colour",
+    "title": "Cult of Personality",
+    "year": 1988,
+    "dur": 292
+   },
+   {
+    "id": "9GMjH1nR0ds",
+    "artist": "New Order",
+    "title": "Blue Monday",
+    "year": 1988,
+    "dur": 247
+   },
+   {
+    "id": "9f06QZCVUHg",
+    "artist": "Bryan Adams",
+    "title": "Summer of '69",
+    "year": 1985,
+    "dur": 207
    },
    {
     "id": "9jK-NcRmVcw",
@@ -69,11 +174,32 @@ export const channels = [
     "dur": 211
    },
    {
+    "id": "AR8D2yqgQ1U",
+    "artist": "Spandau Ballet",
+    "title": "True",
+    "year": 1983,
+    "dur": 317
+   },
+   {
     "id": "BjvfIJstWeg",
     "artist": "The Cure",
     "title": "Close to Me",
     "year": 1985,
     "dur": 226
+   },
+   {
+    "id": "BoXu6QmxpJE",
+    "artist": "Wang Chung",
+    "title": "Everybody Have Fun Tonight",
+    "year": 1986,
+    "dur": 255
+   },
+   {
+    "id": "Bx51eegLTY8",
+    "artist": "Berlin",
+    "title": "Take My Breath Away",
+    "year": 1986,
+    "dur": 251
    },
    {
     "id": "CdqoNKCCt7A",
@@ -90,6 +216,27 @@ export const channels = [
     "dur": 202
    },
    {
+    "id": "D4dHr8evt6k",
+    "artist": "Def Leppard",
+    "title": "Photograph",
+    "year": 1983,
+    "dur": 245
+   },
+   {
+    "id": "DSlSaGcc0QM",
+    "artist": "Whitesnake",
+    "title": "Here I Go Again",
+    "year": 1987,
+    "dur": 304
+   },
+   {
+    "id": "EPhWR4d3FJQ",
+    "artist": "Bruce Springsteen",
+    "title": "Born in the U.S.A.",
+    "year": 1984,
+    "dur": 283
+   },
+   {
     "id": "El1kgCqD7Xk",
     "artist": "Paula Abdul",
     "title": "Straight Up",
@@ -102,6 +249,13 @@ export const channels = [
     "title": "Africa",
     "year": 1982,
     "dur": 271
+   },
+   {
+    "id": "Fe93CLbHjxQ",
+    "artist": "Ray Parker Jr.",
+    "title": "Ghostbusters",
+    "year": 1984,
+    "dur": 245
    },
    {
     "id": "Fpu5a0Bl8eY",
@@ -118,6 +272,13 @@ export const channels = [
     "dur": 317
    },
    {
+    "id": "GzZWSrr5wFI",
+    "artist": "U2",
+    "title": "Where the Streets Have No Name",
+    "year": 1987,
+    "dur": 433
+   },
+   {
     "id": "H9tEvfIsDyo",
     "artist": "Prince",
     "title": "Kiss",
@@ -125,11 +286,32 @@ export const channels = [
     "dur": 235
    },
    {
+    "id": "IDI2WQJyE7I",
+    "artist": "Starship",
+    "title": "We Built This City",
+    "year": 1985,
+    "dur": 297
+   },
+   {
     "id": "IGVZOLV9SPo",
     "artist": "Pat Benatar",
     "title": "Love Is a Battlefield",
     "year": 1983,
     "dur": 317
+   },
+   {
+    "id": "ILWSp0m9G2U",
+    "artist": "Irene Cara",
+    "title": "Flashdance... What a Feeling",
+    "year": 1983,
+    "dur": 199
+   },
+   {
+    "id": "JWsRz3TJDEY",
+    "artist": "Neneh Cherry",
+    "title": "Buffalo Stance",
+    "year": 1988,
+    "dur": 250
    },
    {
     "id": "JmcA9LIIXWw",
@@ -146,11 +328,39 @@ export const channels = [
     "dur": 230
    },
    {
+    "id": "KwIe_sjKeAY",
+    "artist": "Madness",
+    "title": "Our House",
+    "year": 1982,
+    "dur": 226
+   },
+   {
+    "id": "LWz0JC7afNQ",
+    "artist": "Echo & the Bunnymen",
+    "title": "The Killing Moon",
+    "year": 1984,
+    "dur": 294
+   },
+   {
     "id": "LatorN4P9aA",
     "artist": "Journey",
     "title": "Separate Ways (Worlds Apart)",
     "year": 1983,
     "dur": 265
+   },
+   {
+    "id": "N6uEMOeDZsA",
+    "artist": "Huey Lewis and the News",
+    "title": "I Want a New Drug",
+    "year": 1984,
+    "dur": 213
+   },
+   {
+    "id": "NOGEyBeoBGM",
+    "artist": "Belinda Carlisle",
+    "title": "Heaven Is a Place on Earth",
+    "year": 1987,
+    "dur": 243
    },
    {
     "id": "OAwaNWGLM0c",
@@ -188,11 +398,60 @@ export const channels = [
     "dur": 266
    },
    {
+    "id": "RP0_8J7uxhs",
+    "artist": "Laura Branigan",
+    "title": "Self Control",
+    "year": 1984,
+    "dur": 307
+   },
+   {
+    "id": "RqQn2ADZE1A",
+    "artist": "Aerosmith",
+    "title": "Janie's Got a Gun",
+    "year": 1989,
+    "dur": 327
+   },
+   {
     "id": "SwYN7mTi6HM",
     "artist": "Van Halen",
     "title": "Jump",
     "year": 1984,
     "dur": 242
+   },
+   {
+    "id": "TvzVTRK1nOY",
+    "artist": "Thompson Twins",
+    "title": "Hold Me Now",
+    "year": 1983,
+    "dur": 283
+   },
+   {
+    "id": "U7-q1WRaKNg",
+    "artist": "Bronski Beat",
+    "title": "Smalltown Boy",
+    "year": 1984,
+    "dur": 297
+   },
+   {
+    "id": "UG3VcCAlUgE",
+    "artist": "Prince",
+    "title": "When Doves Cry",
+    "year": 1984,
+    "dur": 224
+   },
+   {
+    "id": "UbxUSsFXYo4",
+    "artist": "Dolly Parton",
+    "title": "9 to 5",
+    "year": 1980,
+    "dur": 153
+   },
+   {
+    "id": "UtvmTu4zAMg",
+    "artist": "Fine Young Cannibals",
+    "title": "She Drives Me Crazy",
+    "year": 1988,
+    "dur": 218
    },
    {
     "id": "VbD_kBJc_gI",
@@ -221,6 +480,13 @@ export const channels = [
     "title": "Video Killed the Radio Star",
     "year": 1979,
     "dur": 201
+   },
+   {
+    "id": "X2LTL8KgKv8",
+    "artist": "Corey Hart",
+    "title": "Sunglasses at Night",
+    "year": 1984,
+    "dur": 233
    },
    {
     "id": "XZVpR3Pk-r8",
@@ -258,11 +524,39 @@ export const channels = [
     "dur": 283
    },
    {
+    "id": "ZHwVBirqD2s",
+    "artist": "Elton John",
+    "title": "I'm Still Standing",
+    "year": 1983,
+    "dur": 182
+   },
+   {
     "id": "Zi_XLOBDo_Y",
     "artist": "Michael Jackson",
     "title": "Billie Jean",
     "year": 1983,
     "dur": 295
+   },
+   {
+    "id": "_6FBfAQ-NDE",
+    "artist": "Depeche Mode",
+    "title": "Just Can't Get Enough",
+    "year": 1981,
+    "dur": 218
+   },
+   {
+    "id": "_88L-CU7PD4",
+    "artist": "Poison",
+    "title": "Nothin' but a Good Time",
+    "year": 1988,
+    "dur": 278
+   },
+   {
+    "id": "_sQGwDeambg",
+    "artist": "Yazoo",
+    "title": "Don't Go",
+    "year": 1982,
+    "dur": 165
    },
    {
     "id": "aGCdLKXNF3w",
@@ -272,11 +566,32 @@ export const channels = [
     "dur": 290
    },
    {
+    "id": "azfG5H-pCVg",
+    "artist": "INXS",
+    "title": "New Sensation",
+    "year": 1987,
+    "dur": 250
+   },
+   {
+    "id": "bJ9r8LMU9bQ",
+    "artist": "The Clash",
+    "title": "Rock the Casbah",
+    "year": 1982,
+    "dur": 220
+   },
+   {
     "id": "btPJPFnesV4",
     "artist": "Survivor",
     "title": "Eye of the Tiger",
     "year": 1982,
     "dur": 244
+   },
+   {
+    "id": "d2XdmyBtCRQ",
+    "artist": "Mötley Crüe",
+    "title": "Girls, Girls, Girls",
+    "year": 1987,
+    "dur": 274
    },
    {
     "id": "d4-1ASpdT1Y",
@@ -307,11 +622,25 @@ export const channels = [
     "dur": 240
    },
    {
+    "id": "eFTLKWw542g",
+    "artist": "Billy Joel",
+    "title": "We Didn't Start the Fire",
+    "year": 1989,
+    "dur": 248
+   },
+   {
     "id": "eH3giaIzONA",
     "artist": "Whitney Houston",
     "title": "I Wanna Dance with Somebody (Who Loves Me)",
     "year": 1987,
     "dur": 314
+   },
+   {
+    "id": "eyCEexG9xjw",
+    "artist": "Wall of Voodoo",
+    "title": "Mexican Radio",
+    "year": 1983,
+    "dur": 235
    },
    {
     "id": "f4Mc-NYPHaQ",
@@ -321,11 +650,46 @@ export const channels = [
     "dur": 271
    },
    {
+    "id": "h04CH9YZcpI",
+    "artist": "John Mellencamp",
+    "title": "Jack & Diane",
+    "year": 1982,
+    "dur": 258
+   },
+   {
+    "id": "h0JvF9vpqx8",
+    "artist": "Tom Petty and the Heartbreakers",
+    "title": "Don't Come Around Here No More",
+    "year": 1985,
+    "dur": 275
+   },
+   {
+    "id": "hCuMWrfXG4E",
+    "artist": "Billy Joel",
+    "title": "Uptown Girl",
+    "year": 1983,
+    "dur": 202
+   },
+   {
+    "id": "hnpILIIo9ek",
+    "artist": "The Smiths",
+    "title": "How Soon Is Now?",
+    "year": 1985,
+    "dur": 215
+   },
+   {
     "id": "iIpfWORQWhU",
     "artist": "A Flock of Seagulls",
     "title": "I Ran (So Far Away)",
     "year": 1982,
     "dur": 237
+   },
+   {
+    "id": "j2r2nDhTzO4",
+    "artist": "Poison",
+    "title": "Every Rose Has Its Thorn",
+    "year": 1988,
+    "dur": 284
    },
    {
     "id": "j_QLzthSkfM",
@@ -349,6 +713,13 @@ export const channels = [
     "dur": 333
    },
    {
+    "id": "ltrMfT4Qz5Y",
+    "artist": "Kenny Loggins",
+    "title": "Footloose",
+    "year": 1984,
+    "dur": 175
+   },
+   {
     "id": "m3-hY-hlhBg",
     "artist": "Whitney Houston",
     "title": "How Will I Know",
@@ -363,11 +734,39 @@ export const channels = [
     "dur": 326
    },
    {
+    "id": "n3nPiBai66M",
+    "artist": "The Cure",
+    "title": "Just Like Heaven",
+    "year": 1987,
+    "dur": 206
+   },
+   {
+    "id": "nCBASt507WA",
+    "artist": "Bryan Adams",
+    "title": "Run to You",
+    "year": 1984,
+    "dur": 225
+   },
+   {
+    "id": "nKhN1t_7PEY",
+    "artist": "Mr. Mister",
+    "title": "Broken Wings",
+    "year": 1985,
+    "dur": 288
+   },
+   {
     "id": "o1tj2zJ2Wvg",
     "artist": "Guns N' Roses",
     "title": "Welcome to the Jungle",
     "year": 1987,
     "dur": 279
+   },
+   {
+    "id": "o41A91X5pns",
+    "artist": "Adam Ant",
+    "title": "Goody Two Shoes",
+    "year": 1982,
+    "dur": 201
    },
    {
     "id": "oGpFcHTxjZs",
@@ -398,11 +797,25 @@ export const channels = [
     "dur": 234
    },
    {
+    "id": "pHCdS7O248g",
+    "artist": "Blondie",
+    "title": "Rapture",
+    "year": 1981,
+    "dur": 297
+   },
+   {
     "id": "pIgZ7gMze7A",
     "artist": "Wham!",
     "title": "Wake Me Up Before You Go-Go",
     "year": 1984,
     "dur": 233
+   },
+   {
+    "id": "pllRW9wETzw",
+    "artist": "Kate Bush",
+    "title": "Cloudbusting",
+    "year": 1985,
+    "dur": 416
    },
    {
     "id": "qeMFqkcPYcg",
@@ -412,11 +825,25 @@ export const channels = [
     "dur": 214
    },
    {
+    "id": "r3kQlzOi27M",
+    "artist": "The Go-Go's",
+    "title": "Our Lips Are Sealed",
+    "year": 1981,
+    "dur": 164
+   },
+   {
     "id": "sOnqjkJTMaA",
     "artist": "Michael Jackson",
     "title": "Thriller",
     "year": 1983,
     "dur": 821
+   },
+   {
+    "id": "siwpn14IE7E",
+    "artist": "Kenny Loggins",
+    "title": "Danger Zone",
+    "year": 1986,
+    "dur": 225
    },
    {
     "id": "tkOr12AQpnU",
@@ -440,6 +867,41 @@ export const channels = [
     "dur": 206
    },
    {
+    "id": "uq-gYOrU8bA",
+    "artist": "Paul Simon",
+    "title": "You Can Call Me Al",
+    "year": 1986,
+    "dur": 275
+   },
+   {
+    "id": "vCadcBR95oU",
+    "artist": "Salt-N-Pepa",
+    "title": "Push It",
+    "year": 1987,
+    "dur": 264
+   },
+   {
+    "id": "w6Q3mHyzn78",
+    "artist": "Tiffany",
+    "title": "I Think We're Alone Now",
+    "year": 1987,
+    "dur": 265
+   },
+   {
+    "id": "wBl2QGAIx1s",
+    "artist": "Huey Lewis and the News",
+    "title": "The Power of Love",
+    "year": 1985,
+    "dur": 378
+   },
+   {
+    "id": "wMsazR6Tnf8",
+    "artist": "Joan Jett and the Blackhearts",
+    "title": "I Love Rock 'n' Roll",
+    "year": 1981,
+    "dur": 220
+   },
+   {
     "id": "wTP2RUD_cL0",
     "artist": "Dire Straits",
     "title": "Money for Nothing",
@@ -452,6 +914,27 @@ export const channels = [
     "title": "Running Up That Hill",
     "year": 1985,
     "dur": 295
+   },
+   {
+    "id": "x34icYC8zA0",
+    "artist": "Erasure",
+    "title": "A Little Respect",
+    "year": 1988,
+    "dur": 211
+   },
+   {
+    "id": "xJeWySiuq1I",
+    "artist": "Ultravox",
+    "title": "Vienna",
+    "year": 1981,
+    "dur": 297
+   },
+   {
+    "id": "xuZA6qiJVfU",
+    "artist": "The Cars",
+    "title": "Drive",
+    "year": 1984,
+    "dur": 240
    }
   ]
  },
@@ -460,11 +943,25 @@ export const channels = [
   "name": "90s Alt & Grunge",
   "videos": [
    {
+    "id": "-KT-r2vHeMM",
+    "artist": "Marcy Playground",
+    "title": "Sex and Candy",
+    "year": 1997,
+    "dur": 176
+   },
+   {
     "id": "-oqAU5VxFWs",
     "artist": "Counting Crows",
     "title": "Mr. Jones",
     "year": 1993,
     "dur": 269
+   },
+   {
+    "id": "0Uc3ZrmhDN4",
+    "artist": "Sublime",
+    "title": "What I Got",
+    "year": 1996,
+    "dur": 170
    },
    {
     "id": "1VQ_3sBZEm0",
@@ -502,6 +999,13 @@ export const channels = [
     "dur": 233
    },
    {
+    "id": "3cqU1pFRqYE",
+    "artist": "Sugar Ray",
+    "title": "Every Morning",
+    "year": 1999,
+    "dur": 254
+   },
+   {
     "id": "3mbBbFH9fAg",
     "artist": "Soundgarden",
     "title": "Black Hole Sun",
@@ -521,6 +1025,13 @@ export const channels = [
     "title": "1979",
     "year": 1996,
     "dur": 261
+   },
+   {
+    "id": "5LuH0ywYVQc",
+    "artist": "Gin Blossoms",
+    "title": "Follow You Down",
+    "year": 1996,
+    "dur": 223
    },
    {
     "id": "5WPbqYoz9HA",
@@ -544,6 +1055,20 @@ export const channels = [
     "dur": 307
    },
    {
+    "id": "6ZktNItwexo",
+    "artist": "No Doubt",
+    "title": "Spiderwebs",
+    "year": 1995,
+    "dur": 243
+   },
+   {
+    "id": "6oqXVx3sBOk",
+    "artist": "Blur",
+    "title": "Coffee & TV",
+    "year": 1999,
+    "dur": 370
+   },
+   {
     "id": "8-r-V0uK4u0",
     "artist": "The Smashing Pumpkins",
     "title": "Bullet with Butterfly Wings",
@@ -551,11 +1076,67 @@ export const channels = [
     "dur": 257
    },
    {
+    "id": "8CBBtorFg2I",
+    "artist": "Our Lady Peace",
+    "title": "Superman's Dead",
+    "year": 1997,
+    "dur": 228
+   },
+   {
+    "id": "8JGBNkLM9_8",
+    "artist": "Sonic Youth",
+    "title": "Bull in the Heather",
+    "year": 1994,
+    "dur": 182
+   },
+   {
+    "id": "8LhCd1W2V0Q",
+    "artist": "Lenny Kravitz",
+    "title": "Are You Gonna Go My Way",
+    "year": 1993,
+    "dur": 215
+   },
+   {
+    "id": "953PkxFNiko",
+    "artist": "Primus",
+    "title": "My Name Is Mud",
+    "year": 1993,
+    "dur": 283
+   },
+   {
+    "id": "AEYN5w4T_aM",
+    "artist": "Sublime",
+    "title": "Santeria",
+    "year": 1997,
+    "dur": 195
+   },
+   {
+    "id": "C-Naa1HXeDQ",
+    "artist": "Matchbox Twenty",
+    "title": "3AM",
+    "year": 1997,
+    "dur": 227
+   },
+   {
     "id": "CxKWTzr-k6s",
     "artist": "Pearl Jam",
     "title": "Even Flow",
     "year": 1992,
     "dur": 325
+   },
+   {
+    "id": "E0E0ynyIUsg",
+    "artist": "White Zombie",
+    "title": "More Human than Human",
+    "year": 1995,
+    "dur": 254
+   },
+   {
+    "id": "E2Oe5YKhzCE",
+    "artist": "Local H",
+    "title": "Bound for the Floor",
+    "year": 1996,
+    "dur": 223
    },
    {
     "id": "ENXvZ9YRjbo",
@@ -570,6 +1151,20 @@ export const channels = [
     "title": "Where It's At",
     "year": 1996,
     "dur": 209
+   },
+   {
+    "id": "EkwD5rQ-_d4",
+    "artist": "Toadies",
+    "title": "Possum Kingdom",
+    "year": 1994,
+    "dur": 307
+   },
+   {
+    "id": "FFOzayDpWoI",
+    "artist": "Fiona Apple",
+    "title": "Criminal",
+    "year": 1997,
+    "dur": 263
    },
    {
     "id": "F_HoMkkRHv8",
@@ -607,11 +1202,32 @@ export const channels = [
     "dur": 241
    },
    {
+    "id": "HAkHqYlqops",
+    "artist": "Matchbox Twenty",
+    "title": "Push",
+    "year": 1997,
+    "dur": 245
+   },
+   {
+    "id": "HBsECCEdnoc",
+    "artist": "Soul Coughing",
+    "title": "Super Bon Bon",
+    "year": 1996,
+    "dur": 213
+   },
+   {
     "id": "I7rCNiiNPxA",
     "artist": "Foo Fighters",
     "title": "Monkey Wrench",
     "year": 1997,
     "dur": 272
+   },
+   {
+    "id": "J16lInLZRms",
+    "artist": "Creed",
+    "title": "Higher",
+    "year": 1999,
+    "dur": 282
    },
    {
     "id": "JXkN3nJyWEA",
@@ -621,6 +1237,13 @@ export const channels = [
     "dur": 278
    },
    {
+    "id": "JjTjtJDZomw",
+    "artist": "311",
+    "title": "All Mixed Up",
+    "year": 1996,
+    "dur": 181
+   },
+   {
     "id": "Jne9t8sHpUc",
     "artist": "Alanis Morissette",
     "title": "Ironic",
@@ -628,11 +1251,39 @@ export const channels = [
     "dur": 246
    },
    {
+    "id": "KRXty8lDUW0",
+    "artist": "Butthole Surfers",
+    "title": "Pepper",
+    "year": 1996,
+    "dur": 249
+   },
+   {
+    "id": "L65NNh6vJ_Q",
+    "artist": "Sponge",
+    "title": "Plowed",
+    "year": 1994,
+    "dur": 193
+   },
+   {
+    "id": "LBQ2305fLeA",
+    "artist": "Primus",
+    "title": "Jerry Was a Race Car Driver",
+    "year": 1991,
+    "dur": 217
+   },
+   {
     "id": "LHQqqM5sr7g",
     "artist": "Weezer",
     "title": "Undone – The Sweater Song",
     "year": 1994,
     "dur": 254
+   },
+   {
+    "id": "LQj--Kjn0z8",
+    "artist": "Smash Mouth",
+    "title": "Walkin' on the Sun",
+    "year": 1997,
+    "dur": 205
    },
    {
     "id": "MW6E_TNgCsY",
@@ -647,6 +1298,13 @@ export const channels = [
     "title": "Give It Away",
     "year": 1991,
     "dur": 272
+   },
+   {
+    "id": "N3gN9Up6hmc",
+    "artist": "Sonic Youth",
+    "title": "100%",
+    "year": 1992,
+    "dur": 154
    },
    {
     "id": "NOG3eus4ZSo",
@@ -677,11 +1335,39 @@ export const channels = [
     "dur": 207
    },
    {
+    "id": "NdYWuo9OFAw",
+    "artist": "Goo Goo Dolls",
+    "title": "Iris",
+    "year": 1998,
+    "dur": 215
+   },
+   {
+    "id": "NjNn4bbbgSw",
+    "artist": "Seven Mary Three",
+    "title": "Cumbersome",
+    "year": 1995,
+    "dur": 239
+   },
+   {
     "id": "O3dWBLoU--E",
     "artist": "Hole",
     "title": "Celebrity Skin",
     "year": 1998,
     "dur": 163
+   },
+   {
+    "id": "OMaycNcPsHI",
+    "artist": "Placebo",
+    "title": "Every You Every Me",
+    "year": 1999,
+    "dur": 215
+   },
+   {
+    "id": "PE5f561Y1x4",
+    "artist": "Screaming Trees",
+    "title": "Nearly Lost You",
+    "year": 1992,
+    "dur": 246
    },
    {
     "id": "PTFwQP86BRs",
@@ -705,6 +1391,13 @@ export const channels = [
     "dur": 210
    },
    {
+    "id": "RQJjUbMrt8w",
+    "artist": "Belly",
+    "title": "Feed the Tree",
+    "year": 1993,
+    "dur": 221
+   },
+   {
     "id": "RZD982yrmx4",
     "artist": "Silverchair",
     "title": "Tomorrow",
@@ -712,11 +1405,32 @@ export const channels = [
     "dur": 268
    },
    {
+    "id": "S5gsq4SOuK8",
+    "artist": "Mudhoney",
+    "title": "Suck You Dry",
+    "year": 1992,
+    "dur": 163
+   },
+   {
+    "id": "SDTSUwIZdMk",
+    "artist": "Sonic Youth",
+    "title": "Kool Thing",
+    "year": 1990,
+    "dur": 247
+   },
+   {
     "id": "SSbBvKaM6sk",
     "artist": "Blur",
     "title": "Song 2",
     "year": 1997,
     "dur": 122
+   },
+   {
+    "id": "Sfg6-4mBs6Y",
+    "artist": "Tonic",
+    "title": "If You Could Only See",
+    "year": 1997,
+    "dur": 262
    },
    {
     "id": "T0_zzCLLRvE",
@@ -740,6 +1454,20 @@ export const channels = [
     "dur": 284
    },
    {
+    "id": "TR3Vdo5etCQ",
+    "artist": "No Doubt",
+    "title": "Don't Speak",
+    "year": 1996,
+    "dur": 300
+   },
+   {
+    "id": "V2yy141q8HQ",
+    "artist": "Eels",
+    "title": "Novocaine for the Soul",
+    "year": 1996,
+    "dur": 223
+   },
+   {
     "id": "V5UOC0C0x8Q",
     "artist": "Stone Temple Pilots",
     "title": "Plush",
@@ -752,6 +1480,34 @@ export const channels = [
     "title": "Hunger Strike",
     "year": 1992,
     "dur": 243
+   },
+   {
+    "id": "VvcohzJvviQ",
+    "artist": "The Presidents of the United States of America",
+    "title": "Peaches",
+    "year": 1996,
+    "dur": 190
+   },
+   {
+    "id": "WDswiT87oo8",
+    "artist": "Blur",
+    "title": "Girls & Boys",
+    "year": 1994,
+    "dur": 253
+   },
+   {
+    "id": "Wg-HZd4Lb2Q",
+    "artist": "Days of the New",
+    "title": "Touch, Peel and Stand",
+    "year": 1997,
+    "dur": 258
+   },
+   {
+    "id": "Wt5EHAqhR1c",
+    "artist": "Ben Folds Five",
+    "title": "Brick",
+    "year": 1997,
+    "dur": 270
    },
    {
     "id": "XFkzRNyygfk",
@@ -775,11 +1531,32 @@ export const channels = [
     "dur": 265
    },
    {
+    "id": "Zhs0JD6XJyQ",
+    "artist": "Better Than Ezra",
+    "title": "Good",
+    "year": 1995,
+    "dur": 190
+   },
+   {
+    "id": "Zzyfcys1aLM",
+    "artist": "The Wallflowers",
+    "title": "One Headlight",
+    "year": 1997,
+    "dur": 278
+   },
+   {
     "id": "_m0bI82Rz_k",
     "artist": "Collective Soul",
     "title": "Shine",
     "year": 1994,
     "dur": 279
+   },
+   {
+    "id": "_nGsT_qFMBs",
+    "artist": "Mudhoney",
+    "title": "Touch Me I'm Sick",
+    "year": 1988,
+    "dur": 158
    },
    {
     "id": "aDaOgu2CQtI",
@@ -810,6 +1587,13 @@ export const channels = [
     "dur": 313
    },
    {
+    "id": "beINamVRGy4",
+    "artist": "Third Eye Blind",
+    "title": "Semi-Charmed Life",
+    "year": 1997,
+    "dur": 241
+   },
+   {
     "id": "bx1Bh8ZvH84",
     "artist": "Oasis",
     "title": "Wonderwall",
@@ -824,11 +1608,39 @@ export const channels = [
     "dur": 209
    },
    {
+    "id": "cvfxKbpoxRE",
+    "artist": "The Flaming Lips",
+    "title": "She Don't Use Jelly",
+    "year": 1993,
+    "dur": 227
+   },
+   {
+    "id": "dyihQtBes1I",
+    "artist": "Sheryl Crow",
+    "title": "If It Makes You Happy",
+    "year": 1996,
+    "dur": 274
+   },
+   {
     "id": "eBG7P-K-r1Y",
     "artist": "Foo Fighters",
     "title": "Everlong",
     "year": 1997,
     "dur": 291
+   },
+   {
+    "id": "eu3EuWg2qNI",
+    "artist": "Candlebox",
+    "title": "Far Behind",
+    "year": 1993,
+    "dur": 322
+   },
+   {
+    "id": "fC_q9KPczAg",
+    "artist": "Barenaked Ladies",
+    "title": "One Week",
+    "year": 1998,
+    "dur": 174
    },
    {
     "id": "fHiGbolFFGw",
@@ -845,6 +1657,27 @@ export const channels = [
     "dur": 223
    },
    {
+    "id": "gRYZijLZR-Q",
+    "artist": "Third Eye Blind",
+    "title": "Jumper",
+    "year": 1998,
+    "dur": 273
+   },
+   {
+    "id": "gYdlqjiQPAc",
+    "artist": "Cracker",
+    "title": "Low",
+    "year": 1993,
+    "dur": 288
+   },
+   {
+    "id": "hAFuD-S-e_E",
+    "artist": "Nada Surf",
+    "title": "Popular",
+    "year": 1996,
+    "dur": 218
+   },
+   {
     "id": "hOllF3TgAsM",
     "artist": "Bush",
     "title": "Glycerine",
@@ -859,11 +1692,88 @@ export const channels = [
     "dur": 278
    },
    {
+    "id": "i7mEB2wnDLQ",
+    "artist": "Suede",
+    "title": "Animal Nitrate",
+    "year": 1993,
+    "dur": 207
+   },
+   {
+    "id": "i8dh9gDzmz8",
+    "artist": "Green Day",
+    "title": "When I Come Around",
+    "year": 1995,
+    "dur": 179
+   },
+   {
+    "id": "iBBqjGd3fHQ",
+    "artist": "Creed",
+    "title": "My Own Prison",
+    "year": 1997,
+    "dur": 255
+   },
+   {
+    "id": "i_2mWhfOhGU",
+    "artist": "Oasis",
+    "title": "Live Forever",
+    "year": 1994,
+    "dur": 279
+   },
+   {
+    "id": "jBfygUiS50g",
+    "artist": "Helmet",
+    "title": "Unsung",
+    "year": 1992,
+    "dur": 235
+   },
+   {
+    "id": "jC9AUR-iTo0",
+    "artist": "Veruca Salt",
+    "title": "Seether",
+    "year": 1994,
+    "dur": 216
+   },
+   {
+    "id": "jPeheoBa2_Y",
+    "artist": "Björk",
+    "title": "Army of Me",
+    "year": 1995,
+    "dur": 266
+   },
+   {
+    "id": "jrwjiO1MCVs",
+    "artist": "Jane's Addiction",
+    "title": "Been Caught Stealing",
+    "year": 1990,
+    "dur": 217
+   },
+   {
+    "id": "k9ozOt1Y9M4",
+    "artist": "Sponge",
+    "title": "Molly (16 Candles)",
+    "year": 1995,
+    "dur": 215
+   },
+   {
     "id": "kemivUKb4f4",
     "artist": "Weezer",
     "title": "Buddy Holly",
     "year": 1994,
     "dur": 241
+   },
+   {
+    "id": "lYBIRHi5-o8",
+    "artist": "311",
+    "title": "Down",
+    "year": 1996,
+    "dur": 171
+   },
+   {
+    "id": "lbq4G1TjKYg",
+    "artist": "PJ Harvey",
+    "title": "Down by the Water",
+    "year": 1995,
+    "dur": 189
    },
    {
     "id": "mzJj5-lubeM",
@@ -878,6 +1788,34 @@ export const channels = [
     "title": "Heart-Shaped Box",
     "year": 1993,
     "dur": 282
+   },
+   {
+    "id": "nspxAG12Cpc",
+    "artist": "Tool",
+    "title": "Sober",
+    "year": 1993,
+    "dur": 305
+   },
+   {
+    "id": "o9mJ82x_l-E",
+    "artist": "Filter",
+    "title": "Hey Man Nice Shot",
+    "year": 1995,
+    "dur": 262
+   },
+   {
+    "id": "p0mRIhK9seg",
+    "artist": "Björk",
+    "title": "Human Behaviour",
+    "year": 1993,
+    "dur": 255
+   },
+   {
+    "id": "pBZs_Py-1_0",
+    "artist": "Soundgarden",
+    "title": "Rusty Cage",
+    "year": 1992,
+    "dur": 233
    },
    {
     "id": "pLdJQFTnZfA",
@@ -901,6 +1839,13 @@ export const channels = [
     "dur": 299
    },
    {
+    "id": "qJS3xnD7Mus",
+    "artist": "Pulp",
+    "title": "Disco 2000",
+    "year": 1995,
+    "dur": 294
+   },
+   {
     "id": "qM0zINtulhM",
     "artist": "Pearl Jam",
     "title": "Alive",
@@ -908,11 +1853,32 @@ export const channels = [
     "dur": 295
    },
    {
+    "id": "qUE4oDunYkc",
+    "artist": "Supergrass",
+    "title": "Alright",
+    "year": 1995,
+    "dur": 199
+   },
+   {
+    "id": "qyVSKydUxKk",
+    "artist": "Veruca Salt",
+    "title": "Volcano Girls",
+    "year": 1997,
+    "dur": 210
+   },
+   {
     "id": "r80HF68KM8g",
     "artist": "Alice in Chains",
     "title": "No Excuses",
     "year": 1994,
     "dur": 253
+   },
+   {
+    "id": "r8OipmKFDeM",
+    "artist": "Oasis",
+    "title": "Don't Look Back in Anger",
+    "year": 1996,
+    "dur": 287
    },
    {
     "id": "rZwSqX6J5hs",
@@ -929,6 +1895,20 @@ export const channels = [
     "dur": 249
    },
    {
+    "id": "tI-5uv4wryI",
+    "artist": "Oasis",
+    "title": "Champagne Supernova",
+    "year": 1996,
+    "dur": 448
+   },
+   {
+    "id": "tM60GAPIXTY",
+    "artist": "Liz Phair",
+    "title": "Supernova",
+    "year": 1994,
+    "dur": 168
+   },
+   {
     "id": "tPgf_btTFlc",
     "artist": "Pixies",
     "title": "Here Comes Your Man",
@@ -943,11 +1923,25 @@ export const channels = [
     "dur": 424
    },
    {
+    "id": "uLifSFBs_Lk",
+    "artist": "Sublime",
+    "title": "Wrong Way",
+    "year": 1997,
+    "dur": 153
+   },
+   {
     "id": "vabnZ9-ex7o",
     "artist": "Nirvana",
     "title": "Come as You Are",
     "year": 1992,
     "dur": 224
+   },
+   {
+    "id": "w_HA5Czhtx4",
+    "artist": "Tori Amos",
+    "title": "Cornflake Girl",
+    "year": 1994,
+    "dur": 235
    },
    {
     "id": "wsdy_rct6uo",
@@ -957,11 +1951,25 @@ export const channels = [
     "dur": 259
    },
    {
+    "id": "xjwkXYB4nHs",
+    "artist": "The Presidents of the United States of America",
+    "title": "Lump",
+    "year": 1995,
+    "dur": 140
+   },
+   {
     "id": "xmUZ6nCFNoU",
     "artist": "The Smashing Pumpkins",
     "title": "Today",
     "year": 1993,
     "dur": 240
+   },
+   {
+    "id": "xp2P6JKc1QE",
+    "artist": "Our Lady Peace",
+    "title": "Clumsy",
+    "year": 1997,
+    "dur": 269
    },
    {
     "id": "xsJ4O-nSveg",
@@ -971,11 +1979,32 @@ export const channels = [
     "dur": 323
    },
    {
+    "id": "xueyyFHX2HI",
+    "artist": "Candlebox",
+    "title": "You",
+    "year": 1993,
+    "dur": 257
+   },
+   {
     "id": "xwtdhWltSIg",
     "artist": "R.E.M.",
     "title": "Losing My Religion",
     "year": 1991,
     "dur": 293
+   },
+   {
+    "id": "yP4qdefD2To",
+    "artist": "Goo Goo Dolls",
+    "title": "Slide",
+    "year": 1998,
+    "dur": 213
+   },
+   {
+    "id": "yQOBUrRaPU0",
+    "artist": "Goo Goo Dolls",
+    "title": "Name",
+    "year": 1995,
+    "dur": 241
    },
    {
     "id": "ySzrJ4GRF7s",
@@ -992,11 +2021,25 @@ export const channels = [
     "dur": 229
    },
    {
+    "id": "yuTMWgOduFM",
+    "artist": "Pulp",
+    "title": "Common People",
+    "year": 1995,
+    "dur": 244
+   },
+   {
     "id": "zTuD8k3JvxQ",
     "artist": "Alice in Chains",
     "title": "Them Bones",
     "year": 1992,
     "dur": 153
+   },
+   {
+    "id": "zUtnwcv-quE",
+    "artist": "Sugar Ray",
+    "title": "Fly",
+    "year": 1997,
+    "dur": 252
    }
   ]
  },
@@ -1004,6 +2047,48 @@ export const channels = [
   "id": "poppunk",
   "name": "90s/00s Pop Punk",
   "videos": [
+   {
+    "id": "-8NSiHBIvg4",
+    "artist": "Waterparks",
+    "title": "Blonde",
+    "year": 2017,
+    "dur": 207
+   },
+   {
+    "id": "0FfG_5JBVBQ",
+    "artist": "5 Seconds of Summer",
+    "title": "Good Girls",
+    "year": 2014,
+    "dur": 252
+   },
+   {
+    "id": "0dEh54UB1XA",
+    "artist": "Forever the Sickest Kids",
+    "title": "She's a Lady",
+    "year": 2008,
+    "dur": 268
+   },
+   {
+    "id": "0mEprjhSxyQ",
+    "artist": "Seaway",
+    "title": "London",
+    "year": 2017,
+    "dur": 210
+   },
+   {
+    "id": "12icuCZU6bk",
+    "artist": "Bowling for Soup",
+    "title": "High School Never Ends",
+    "year": 2006,
+    "dur": 208
+   },
+   {
+    "id": "1Yzu-4kJg6g",
+    "artist": "AFI",
+    "title": "Girl's Not Grey",
+    "year": 2003,
+    "dur": 192
+   },
    {
     "id": "1jOk8dk-qaU",
     "artist": "The Offspring",
@@ -1019,11 +2104,46 @@ export const channels = [
     "dur": 219
    },
    {
+    "id": "1m0LhDiMj8Q",
+    "artist": "Ashlee Simpson",
+    "title": "La La",
+    "year": 2004,
+    "dur": 220
+   },
+   {
     "id": "2MRdtXWcgIw",
     "artist": "Blink-182",
     "title": "Adam's Song",
     "year": 2000,
     "dur": 253
+   },
+   {
+    "id": "2iCGJoEFxdY",
+    "artist": "Something Corporate",
+    "title": "I Woke Up in a Car",
+    "year": 2002,
+    "dur": 231
+   },
+   {
+    "id": "2lHoWL2wrj8",
+    "artist": "The Story So Far",
+    "title": "Nerve",
+    "year": 2015,
+    "dur": 187
+   },
+   {
+    "id": "2nWv2Hz_GXs",
+    "artist": "+44",
+    "title": "When Your Heart Stops Beating",
+    "year": 2006,
+    "dur": 189
+   },
+   {
+    "id": "39hSkZw-SGg",
+    "artist": "Hedley",
+    "title": "On My Own",
+    "year": 2005,
+    "dur": 212
    },
    {
     "id": "3FTS2tdmyYM",
@@ -1033,11 +2153,39 @@ export const channels = [
     "dur": 181
    },
    {
+    "id": "3M6ZvNmwGxs",
+    "artist": "The Academy Is...",
+    "title": "About a Girl",
+    "year": 2008,
+    "dur": 214
+   },
+   {
+    "id": "3ZsqnG0L86M",
+    "artist": "Zebrahead",
+    "title": "Playmate of the Year",
+    "year": 2000,
+    "dur": 216
+   },
+   {
+    "id": "3l-rY1MByy0",
+    "artist": "Knuckle Puck",
+    "title": "No Good",
+    "year": 2014,
+    "dur": 207
+   },
+   {
     "id": "4kMZ23T9VHE",
     "artist": "Blink-182",
     "title": "Feeling This",
     "year": 2003,
     "dur": 188
+   },
+   {
+    "id": "5CUyWJ7UINM",
+    "artist": "We the Kings",
+    "title": "Check Yes Juliet",
+    "year": 2007,
+    "dur": 212
    },
    {
     "id": "5NPBIwQyPWE",
@@ -1047,6 +2195,76 @@ export const channels = [
     "dur": 253
    },
    {
+    "id": "5_6QOoaVOnM",
+    "artist": "Stellar Kart",
+    "title": "Me and Jesus",
+    "year": 2006,
+    "dur": 212
+   },
+   {
+    "id": "5aXAxkpopbo",
+    "artist": "Allister",
+    "title": "Somewhere on Fullerton",
+    "year": 2002,
+    "dur": 176
+   },
+   {
+    "id": "5fwGZohSJ9g",
+    "artist": "AFI",
+    "title": "The Leaving Song Pt. II",
+    "year": 2003,
+    "dur": 209
+   },
+   {
+    "id": "5ia4BRuOmrw",
+    "artist": "Meet Me @ the Altar",
+    "title": "Now or Never",
+    "year": 2021,
+    "dur": 291
+   },
+   {
+    "id": "6-KQ1tp_qOQ",
+    "artist": "Hellogoodbye",
+    "title": "Here (In Your Arms)",
+    "year": 2006,
+    "dur": 230
+   },
+   {
+    "id": "6M0IO4fyRoc",
+    "artist": "Willow",
+    "title": "Transparent Soul",
+    "year": 2021,
+    "dur": 176
+   },
+   {
+    "id": "7fcg6KeQjNI",
+    "artist": "Treble Charger",
+    "title": "Brand New Low",
+    "year": 2000,
+    "dur": 209
+   },
+   {
+    "id": "902M4J1yS9w",
+    "artist": "Neck Deep",
+    "title": "STFU",
+    "year": 2022,
+    "dur": 170
+   },
+   {
+    "id": "97im4naZU9I",
+    "artist": "Hedley",
+    "title": "321",
+    "year": 2006,
+    "dur": 273
+   },
+   {
+    "id": "9FrfC6ka6Qg",
+    "artist": "Gob",
+    "title": "Give Up the Grudge",
+    "year": 2003,
+    "dur": 184
+   },
+   {
     "id": "9Ht5RZpzPqw",
     "artist": "Blink-182",
     "title": "All the Small Things",
@@ -1054,11 +2272,60 @@ export const channels = [
     "dur": 170
    },
    {
+    "id": "9NxMlG3M40k",
+    "artist": "The Mighty Mighty Bosstones",
+    "title": "The Rascal King",
+    "year": 1997,
+    "dur": 197
+   },
+   {
     "id": "A1OqtIqzScI",
     "artist": "Green Day",
     "title": "Holiday",
     "year": 2005,
     "dur": 281
+   },
+   {
+    "id": "A1wMyKQ6jUg",
+    "artist": "Cobra Starship",
+    "title": "Snakes on a Plane (Bring It)",
+    "year": 2006,
+    "dur": 200
+   },
+   {
+    "id": "A4Ee8OWpmqA",
+    "artist": "Millencolin",
+    "title": "Penguins & Polarbears",
+    "year": 2000,
+    "dur": 174
+   },
+   {
+    "id": "A8lDqJajOlY",
+    "artist": "Mest",
+    "title": "Jaded (These Years)",
+    "year": 2003,
+    "dur": 196
+   },
+   {
+    "id": "AEKbFMvkLIc",
+    "artist": "Reel Big Fish",
+    "title": "Sell Out",
+    "year": 1997,
+    "dur": 267
+   },
+   {
+    "id": "AKrndtqKtWE",
+    "artist": "The Maine",
+    "title": "Into Your Arms",
+    "year": 2009,
+    "dur": 250
+   },
+   {
+    "id": "An0B0vvqcmY",
+    "artist": "Mod Sun",
+    "title": "Flames",
+    "year": 2021,
+    "dur": 165
    },
    {
     "id": "Bg59q4puhmg",
@@ -1089,11 +2356,32 @@ export const channels = [
     "dur": 212
    },
    {
+    "id": "CMJUy_HN-00",
+    "artist": "Sugarcult",
+    "title": "Bouncing Off the Walls",
+    "year": 2001,
+    "dur": 140
+   },
+   {
     "id": "CMX2lPum_pg",
     "artist": "Sum 41",
     "title": "Fat Lip",
     "year": 2001,
     "dur": 199
+   },
+   {
+    "id": "DPPX6dZT0Vw",
+    "artist": "Something Corporate",
+    "title": "If You C Jordan",
+    "year": 2002,
+    "dur": 242
+   },
+   {
+    "id": "Dv6DQliiHT8",
+    "artist": "Belmont",
+    "title": "By My Side",
+    "year": 2019,
+    "dur": 178
    },
    {
     "id": "Ee_uujKuJMI",
@@ -1110,11 +2398,25 @@ export const channels = [
     "dur": 246
    },
    {
+    "id": "FU0fQIezoK0",
+    "artist": "Hey Monday",
+    "title": "Homecoming",
+    "year": 2008,
+    "dur": 241
+   },
+   {
     "id": "GNm5drtAQXs",
     "artist": "Fall Out Boy",
     "title": "This Ain't a Scene, It's an Arms Race",
     "year": 2007,
     "dur": 246
+   },
+   {
+    "id": "GUqdJJ1hsXw",
+    "artist": "Relient K",
+    "title": "Be My Escape",
+    "year": 2005,
+    "dur": 189
    },
    {
     "id": "GcNiKCmWdYE",
@@ -1124,11 +2426,74 @@ export const channels = [
     "dur": 185
    },
    {
+    "id": "H9fZSD3tNv0",
+    "artist": "Stand Atlantic",
+    "title": "Hate Me (Sometimes)",
+    "year": 2019,
+    "dur": 232
+   },
+   {
+    "id": "HL_WvOly7mY",
+    "artist": "Weezer",
+    "title": "Beverly Hills",
+    "year": 2005,
+    "dur": 242
+   },
+   {
+    "id": "HpyZEzrDf4c",
+    "artist": "Cobra Starship",
+    "title": "You Make Me Feel...",
+    "year": 2011,
+    "dur": 214
+   },
+   {
+    "id": "If9fC9aJd-U",
+    "artist": "Bloodhound Gang",
+    "title": "The Ballad of Chasey Lain",
+    "year": 2000,
+    "dur": 177
+   },
+   {
+    "id": "Ix5z1bRz4Sc",
+    "artist": "Cobra Starship",
+    "title": "Good Girls Go Bad",
+    "year": 2009,
+    "dur": 218
+   },
+   {
     "id": "JGPgxoIPY6Q",
     "artist": "Boys Like Girls",
     "title": "The Great Escape",
     "year": 2006,
     "dur": 207
+   },
+   {
+    "id": "JMl8cQjBfqk",
+    "artist": "Angels & Airwaves",
+    "title": "The Adventure",
+    "year": 2006,
+    "dur": 281
+   },
+   {
+    "id": "JZqCwEgOv1k",
+    "artist": "Treble Charger",
+    "title": "American Psycho",
+    "year": 2000,
+    "dur": 225
+   },
+   {
+    "id": "J_n01uvyhI8",
+    "artist": "Machine Gun Kelly",
+    "title": "My Ex's Best Friend",
+    "year": 2020,
+    "dur": 151
+   },
+   {
+    "id": "JiyF3K7hFqM",
+    "artist": "McFly",
+    "title": "Obviously",
+    "year": 2004,
+    "dur": 202
    },
    {
     "id": "K38xNqZvBJI",
@@ -1145,11 +2510,88 @@ export const channels = [
     "dur": 146
    },
    {
+    "id": "KJamzD0KntE",
+    "artist": "MxPx",
+    "title": "Responsibility",
+    "year": 2000,
+    "dur": 180
+   },
+   {
     "id": "KtypSRcwIhA",
     "artist": "The All-American Rejects",
     "title": "Swing, Swing",
     "year": 2002,
     "dur": 207
+   },
+   {
+    "id": "LFR9vqxNPB0",
+    "artist": "Unwritten Law",
+    "title": "Seein' Red",
+    "year": 2002,
+    "dur": 227
+   },
+   {
+    "id": "LPz_4hHNqS0",
+    "artist": "WSTR",
+    "title": "Lonely Smiles",
+    "year": 2016,
+    "dur": 187
+   },
+   {
+    "id": "LQj--Kjn0z8",
+    "artist": "Smash Mouth",
+    "title": "Walkin' on the Sun",
+    "year": 1997,
+    "dur": 205
+   },
+   {
+    "id": "L_jWHffIx5E",
+    "artist": "Smash Mouth",
+    "title": "All Star",
+    "year": 1999,
+    "dur": 236
+   },
+   {
+    "id": "Lpds3V90VbM",
+    "artist": "Simple Plan",
+    "title": "Shut Up!",
+    "year": 2005,
+    "dur": 210
+   },
+   {
+    "id": "Ls_RQiP71pY",
+    "artist": "Stand Atlantic",
+    "title": "Coffee at Midnight",
+    "year": 2017,
+    "dur": 237
+   },
+   {
+    "id": "MUfgAbFY4CA",
+    "artist": "Everclear",
+    "title": "Wonderful",
+    "year": 2000,
+    "dur": 270
+   },
+   {
+    "id": "MVRdnjibIpI",
+    "artist": "The Ready Set",
+    "title": "Love Like Woe",
+    "year": 2010,
+    "dur": 219
+   },
+   {
+    "id": "N5R_xvUb3r4",
+    "artist": "Relient K",
+    "title": "Who I Am Hates Who I've Been",
+    "year": 2005,
+    "dur": 237
+   },
+   {
+    "id": "NIGMUAMevH0",
+    "artist": "The Mighty Mighty Bosstones",
+    "title": "The Impression That I Get",
+    "year": 1997,
+    "dur": 193
    },
    {
     "id": "NUTGr5t3MoY",
@@ -1159,11 +2601,74 @@ export const channels = [
     "dur": 194
    },
    {
+    "id": "OGUy2UmRxJ0",
+    "artist": "Olivia Rodrigo",
+    "title": "Brutal",
+    "year": 2021,
+    "dur": 173
+   },
+   {
+    "id": "OH9A6tn_P6g",
+    "artist": "Paramore",
+    "title": "Ignorance",
+    "year": 2009,
+    "dur": 219
+   },
+   {
+    "id": "OJITRDBEbp4",
+    "artist": "Goldfinger",
+    "title": "Here in Your Bedroom",
+    "year": 1996,
+    "dur": 197
+   },
+   {
+    "id": "OeJ9Nvzp8VY",
+    "artist": "Fefe Dobson",
+    "title": "Take Me Away",
+    "year": 2003,
+    "dur": 214
+   },
+   {
     "id": "PHzOOQfhPFg",
     "artist": "No Doubt",
     "title": "Just a Girl",
     "year": 1995,
     "dur": 207
+   },
+   {
+    "id": "PedACuLiMxU",
+    "artist": "Movements",
+    "title": "Daylily",
+    "year": 2017,
+    "dur": 209
+   },
+   {
+    "id": "PiIom4rkjbk",
+    "artist": "Waterparks",
+    "title": "Crave",
+    "year": 2016,
+    "dur": 216
+   },
+   {
+    "id": "QHpU0ZfXZ_g",
+    "artist": "Reel Big Fish",
+    "title": "Take On Me",
+    "year": 1999,
+    "dur": 180
+   },
+   {
+    "id": "QfcLcDBII78",
+    "artist": "New Found Glory",
+    "title": "My Friends Over You",
+    "year": 2002,
+    "dur": 219
+   },
+   {
+    "id": "Qt6Lkgs0kiU",
+    "artist": "The Ataris",
+    "title": "The Boys of Summer",
+    "year": 2003,
+    "dur": 242
    },
    {
     "id": "QtTR-_Klcq8",
@@ -1187,11 +2692,53 @@ export const channels = [
     "dur": 238
    },
    {
+    "id": "RPzf_4dcL28",
+    "artist": "Neck Deep",
+    "title": "In Bloom",
+    "year": 2017,
+    "dur": 218
+   },
+   {
     "id": "RRKJiM9Njr8",
     "artist": "My Chemical Romance",
     "title": "Welcome to the Black Parade",
     "year": 2006,
     "dur": 314
+   },
+   {
+    "id": "RUi54JTgL5s",
+    "artist": "Simple Plan",
+    "title": "Perfect",
+    "year": 2003,
+    "dur": 274
+   },
+   {
+    "id": "SPcDyl6tCV8",
+    "artist": "MxPx",
+    "title": "Chick Magnet",
+    "year": 1996,
+    "dur": 196
+   },
+   {
+    "id": "SSFWTNbuteQ",
+    "artist": "Meet Me @ the Altar",
+    "title": "Garden",
+    "year": 2020,
+    "dur": 224
+   },
+   {
+    "id": "SWlWgFkQEUY",
+    "artist": "Fefe Dobson",
+    "title": "Bye Bye Boyfriend",
+    "year": 2003,
+    "dur": 255
+   },
+   {
+    "id": "SY-c-_sZ8LI",
+    "artist": "Motion City Soundtrack",
+    "title": "Everything Is Alright",
+    "year": 2005,
+    "dur": 220
    },
    {
     "id": "Soa3gO7tL-c",
@@ -1201,6 +2748,13 @@ export const channels = [
     "dur": 287
    },
    {
+    "id": "T8Xb_7YDroQ",
+    "artist": "Eve 6",
+    "title": "Inside Out",
+    "year": 1998,
+    "dur": 222
+   },
+   {
     "id": "TIy3n2b7V9k",
     "artist": "Avril Lavigne",
     "title": "Sk8er Boi",
@@ -1208,11 +2762,88 @@ export const channels = [
     "dur": 218
    },
    {
+    "id": "TcYakSym-0A",
+    "artist": "Mayday Parade",
+    "title": "When I Get Home, You're So Dead",
+    "year": 2007,
+    "dur": 203
+   },
+   {
+    "id": "UAQcNo9yWbM",
+    "artist": "Cute Is What We Aim For",
+    "title": "The Curse of Curves",
+    "year": 2006,
+    "dur": 201
+   },
+   {
     "id": "UCCyoocDxBA",
     "artist": "My Chemical Romance",
     "title": "Helena",
     "year": 2005,
     "dur": 209
+   },
+   {
+    "id": "US46cHVj0-M",
+    "artist": "A Rocket to the Moon",
+    "title": "Like We Used To",
+    "year": 2010,
+    "dur": 206
+   },
+   {
+    "id": "Ug3d4KkHmI4",
+    "artist": "SR-71",
+    "title": "Right Now",
+    "year": 2000,
+    "dur": 174
+   },
+   {
+    "id": "VOyYwzkQB98",
+    "artist": "Neck Deep",
+    "title": "A Part of Me",
+    "year": 2013,
+    "dur": 191
+   },
+   {
+    "id": "Vqx3f18MuFc",
+    "artist": "Stand Atlantic",
+    "title": "Skinny Dipping",
+    "year": 2018,
+    "dur": 183
+   },
+   {
+    "id": "WFz1gCZSmdE",
+    "artist": "5 Seconds of Summer",
+    "title": "She's Kinda Hot",
+    "year": 2015,
+    "dur": 245
+   },
+   {
+    "id": "WG_5gTJNbVA",
+    "artist": "Waterparks",
+    "title": "New Wave",
+    "year": 2014,
+    "dur": 249
+   },
+   {
+    "id": "WJCsyLUCSXI",
+    "artist": "Ashlee Simpson",
+    "title": "Pieces of Me",
+    "year": 2004,
+    "dur": 191
+   },
+   {
+    "id": "X2BYmmTI04I",
+    "artist": "5 Seconds of Summer",
+    "title": "She Looks So Perfect",
+    "year": 2014,
+    "dur": 218
+   },
+   {
+    "id": "X5DOGsoiW6c",
+    "artist": "Eve 6",
+    "title": "Here's to the Night",
+    "year": 2001,
+    "dur": 242
    },
    {
     "id": "X9fLbfzCqWw",
@@ -1229,11 +2860,39 @@ export const channels = [
     "dur": 241
    },
    {
+    "id": "XyBV4yoEZ6A",
+    "artist": "As It Is",
+    "title": "Dial Tones",
+    "year": 2015,
+    "dur": 197
+   },
+   {
+    "id": "ZVOD5D4IArw",
+    "artist": "Harvey Danger",
+    "title": "Flagpole Sitta",
+    "year": 1997,
+    "dur": 225
+   },
+   {
+    "id": "_F-ipYpd53I",
+    "artist": "Less Than Jake",
+    "title": "All My Best Friends Are Metalheads",
+    "year": 1998,
+    "dur": 208
+   },
+   {
     "id": "_GOR5gvQwDI",
     "artist": "Simple Plan",
     "title": "I'm Just a Kid",
     "year": 2002,
     "dur": 191
+   },
+   {
+    "id": "_ZgfzUd7gNs",
+    "artist": "Cartel",
+    "title": "Honestly",
+    "year": 2006,
+    "dur": 214
    },
    {
     "id": "_g19fCJotPc",
@@ -1257,11 +2916,144 @@ export const channels = [
     "dur": 199
    },
    {
+    "id": "aUultIb2pPc",
+    "artist": "Sum 41",
+    "title": "We're All to Blame",
+    "year": 2004,
+    "dur": 232
+   },
+   {
+    "id": "aegq_wrMXws",
+    "artist": "Sugarcult",
+    "title": "Memory",
+    "year": 2004,
+    "dur": 224
+   },
+   {
+    "id": "azbzkeTHXKQ",
+    "artist": "Unwritten Law",
+    "title": "Up All Night",
+    "year": 2002,
+    "dur": 182
+   },
+   {
+    "id": "ba2okkUpL5I",
+    "artist": "Waterparks",
+    "title": "Funeral Grey",
+    "year": 2022,
+    "dur": 190
+   },
+   {
+    "id": "beINamVRGy4",
+    "artist": "Third Eye Blind",
+    "title": "Semi-Charmed Life",
+    "year": 1997,
+    "dur": 241
+   },
+   {
+    "id": "boFQwaWgJsY",
+    "artist": "Hawk Nelson",
+    "title": "California",
+    "year": 2004,
+    "dur": 178
+   },
+   {
+    "id": "bqpA5Acc8-c",
+    "artist": "Aly & AJ",
+    "title": "Potential Breakup Song",
+    "year": 2007,
+    "dur": 224
+   },
+   {
+    "id": "c4LJLOUyTwQ",
+    "artist": "Tonight Alive",
+    "title": "Starlight",
+    "year": 2011,
+    "dur": 206
+   },
+   {
+    "id": "cDBlqu6KF4k",
+    "artist": "Green Day",
+    "title": "Minority",
+    "year": 2000,
+    "dur": 170
+   },
+   {
+    "id": "ciqUEV9F0OY",
+    "artist": "Avril Lavigne",
+    "title": "Bite Me",
+    "year": 2021,
+    "dur": 194
+   },
+   {
+    "id": "d6uIsM7s6pY",
+    "artist": "Neck Deep",
+    "title": "Can't Kick Up the Roots",
+    "year": 2015,
+    "dur": 170
+   },
+   {
+    "id": "dHipk64P8SM",
+    "artist": "The Cab",
+    "title": "Bounce",
+    "year": 2008,
+    "dur": 212
+   },
+   {
+    "id": "dWYPtCCYDas",
+    "artist": "Gym Class Heroes",
+    "title": "The Queen and I",
+    "year": 2006,
+    "dur": 201
+   },
+   {
+    "id": "dZLfasMPOU4",
+    "artist": "Fountains of Wayne",
+    "title": "Stacy's Mom",
+    "year": 2003,
+    "dur": 196
+   },
+   {
+    "id": "desJKYvdq9A",
+    "artist": "Good Charlotte",
+    "title": "The Anthem",
+    "year": 2003,
+    "dur": 173
+   },
+   {
     "id": "dhZTNgAs4Fc",
     "artist": "My Chemical Romance",
     "title": "I'm Not Okay (I Promise)",
     "year": 2004,
     "dur": 205
+   },
+   {
+    "id": "diAkJIXOfeo",
+    "artist": "Four Year Strong",
+    "title": "Talking Myself in Circles",
+    "year": 2020,
+    "dur": 233
+   },
+   {
+    "id": "eAI1Onf2-Co",
+    "artist": "Busted",
+    "title": "What I Go to School For",
+    "year": 2002,
+    "dur": 207
+   },
+   {
+    "id": "eD_w9l-Unsw",
+    "artist": "Lillix",
+    "title": "It's About Time",
+    "year": 2003,
+    "dur": 222
+   },
+   {
+    "id": "eiiU-Fky18s",
+    "artist": "Gym Class Heroes",
+    "title": "Cupid's Chokehold",
+    "year": 2006,
+    "dur": 268
    },
    {
     "id": "emGri7i8Y2Y",
@@ -1271,11 +3063,95 @@ export const channels = [
     "dur": 220
    },
    {
+    "id": "erG5rgNYSdk",
+    "artist": "Weezer",
+    "title": "Island in the Sun",
+    "year": 2001,
+    "dur": 200
+   },
+   {
+    "id": "gNi_6U5Pm_o",
+    "artist": "Olivia Rodrigo",
+    "title": "Good 4 U",
+    "year": 2021,
+    "dur": 198
+   },
+   {
     "id": "gPDcwjJ8pLg",
     "artist": "The All-American Rejects",
     "title": "Dirty Little Secret",
     "year": 2005,
     "dur": 193
+   },
+   {
+    "id": "gWi3KOKWJIM",
+    "artist": "All Time Low",
+    "title": "Lost in Stereo",
+    "year": 2009,
+    "dur": 233
+   },
+   {
+    "id": "gl-JGJp-_CM",
+    "artist": "Third Eye Blind",
+    "title": "Never Let You Go",
+    "year": 2000,
+    "dur": 241
+   },
+   {
+    "id": "gs_7y0ToBcU",
+    "artist": "Trophy Eyes",
+    "title": "You Can Count on Me",
+    "year": 2018,
+    "dur": 191
+   },
+   {
+    "id": "hA7OI3jW94s",
+    "artist": "Four Year Strong",
+    "title": "Go Down in History",
+    "year": 2014,
+    "dur": 211
+   },
+   {
+    "id": "h_m-BjrxmgI",
+    "artist": "Plain White T's",
+    "title": "Hey There Delilah",
+    "year": 2006,
+    "dur": 242
+   },
+   {
+    "id": "i8dh9gDzmz8",
+    "artist": "Green Day",
+    "title": "When I Come Around",
+    "year": 1995,
+    "dur": 179
+   },
+   {
+    "id": "i_reH8k80j8",
+    "artist": "The Living End",
+    "title": "Prisoner of Society",
+    "year": 1998,
+    "dur": 238
+   },
+   {
+    "id": "j93GdxP0Uck",
+    "artist": "Magnolia Park",
+    "title": "Don't Be Racist",
+    "year": 2022,
+    "dur": 143
+   },
+   {
+    "id": "jIkBH5k03Ug",
+    "artist": "Never Shout Never",
+    "title": "Can't Stand It",
+    "year": 2010,
+    "dur": 184
+   },
+   {
+    "id": "jQg9pZal5_8",
+    "artist": "The Story So Far",
+    "title": "Empty Space",
+    "year": 2013,
+    "dur": 149
    },
    {
     "id": "k4t5qqdP7As",
@@ -1292,11 +3168,102 @@ export const channels = [
     "dur": 171
    },
    {
+    "id": "kRDVXnACx7Y",
+    "artist": "Tonight Alive",
+    "title": "The Edge",
+    "year": 2014,
+    "dur": 185
+   },
+   {
+    "id": "kRTq_6jY_KM",
+    "artist": "All Time Low",
+    "title": "Damned If I Do Ya (Damned If I Don't)",
+    "year": 2009,
+    "dur": 250
+   },
+   {
+    "id": "kkcbxjWG9Mc",
+    "artist": "Everclear",
+    "title": "Father of Mine",
+    "year": 1998,
+    "dur": 231
+   },
+   {
+    "id": "krXG307d4k8",
+    "artist": "Less Than Jake",
+    "title": "The Science of Selling Yourself Short",
+    "year": 2003,
+    "dur": 182
+   },
+   {
+    "id": "lEbaT5gvrP8",
+    "artist": "Broadside",
+    "title": "Coffee Talk",
+    "year": 2015,
+    "dur": 175
+   },
+   {
+    "id": "lHPxIe7SUJU",
+    "artist": "Marianas Trench",
+    "title": "Cross My Heart",
+    "year": 2009,
+    "dur": 169
+   },
+   {
+    "id": "mHu8mTamkwk",
+    "artist": "Marianas Trench",
+    "title": "Shake Tramp",
+    "year": 2006,
+    "dur": 212
+   },
+   {
+    "id": "mLyV1m2QF5g",
+    "artist": "Seaway",
+    "title": "Apartment",
+    "year": 2017,
+    "dur": 180
+   },
+   {
+    "id": "mdB3Oyd5HtU",
+    "artist": "3OH!3",
+    "title": "Don't Trust Me",
+    "year": 2008,
+    "dur": 219
+   },
+   {
+    "id": "mgIszdutx3k",
+    "artist": "Faber Drive",
+    "title": "Tongue Tied",
+    "year": 2007,
+    "dur": 208
+   },
+   {
+    "id": "o0c-kC8xZ-I",
+    "artist": "Boys Like Girls",
+    "title": "Love Drunk",
+    "year": 2009,
+    "dur": 226
+   },
+   {
+    "id": "o5mZsDLFyv4",
+    "artist": "Feeder",
+    "title": "Just a Day",
+    "year": 2001,
+    "dur": 249
+   },
+   {
     "id": "oKsxPW6i3pM",
     "artist": "Jimmy Eat World",
     "title": "The Middle",
     "year": 2001,
     "dur": 172
+   },
+   {
+    "id": "oOWBsmgjmPo",
+    "artist": "Yungblud",
+    "title": "Parents",
+    "year": 2019,
+    "dur": 174
    },
    {
     "id": "onPaBhiJxEE",
@@ -1313,11 +3280,39 @@ export const channels = [
     "dur": 253
    },
    {
+    "id": "p-qfzH0vnOs",
+    "artist": "Goldfinger",
+    "title": "99 Red Balloons",
+    "year": 2000,
+    "dur": 218
+   },
+   {
+    "id": "pVY0G-uJCBo",
+    "artist": "State Champs",
+    "title": "Secrets",
+    "year": 2015,
+    "dur": 225
+   },
+   {
     "id": "qO-mSLxih-c",
     "artist": "Sum 41",
     "title": "Still Waiting",
     "year": 2002,
     "dur": 224
+   },
+   {
+    "id": "qYoWZgY2HAk",
+    "artist": "New Found Glory",
+    "title": "Hit or Miss",
+    "year": 2000,
+    "dur": 203
+   },
+   {
+    "id": "ql9-82oV2JE",
+    "artist": "The Offspring",
+    "title": "You're Gonna Go Far, Kid",
+    "year": 2008,
+    "dur": 196
    },
    {
     "id": "r0U0AlLVqpk",
@@ -1334,11 +3329,25 @@ export const channels = [
     "dur": 196
    },
    {
+    "id": "retINhAO-3g",
+    "artist": "With Confidence",
+    "title": "Voldemort",
+    "year": 2016,
+    "dur": 174
+   },
+   {
     "id": "s1tAYmMjLdY",
     "artist": "Blink-182",
     "title": "I Miss You",
     "year": 2003,
     "dur": 229
+   },
+   {
+    "id": "sF5O0qH4LLQ",
+    "artist": "Eve 6",
+    "title": "Promise",
+    "year": 2000,
+    "dur": 172
    },
    {
     "id": "sPEGbxL9AoQ",
@@ -1362,6 +3371,27 @@ export const channels = [
     "dur": 191
    },
    {
+    "id": "sfkW_cneoQs",
+    "artist": "Set Your Goals",
+    "title": "Mutiny!",
+    "year": 2006,
+    "dur": 247
+   },
+   {
+    "id": "tQmEd_UeeIk",
+    "artist": "Avril Lavigne",
+    "title": "What the Hell",
+    "year": 2011,
+    "dur": 225
+   },
+   {
+    "id": "tblaWLrpcdA",
+    "artist": "New Found Glory",
+    "title": "Head on Collision",
+    "year": 2002,
+    "dur": 243
+   },
+   {
     "id": "uAmINmjpQxw",
     "artist": "American Hi-Fi",
     "title": "Flavor of the Weak",
@@ -1369,11 +3399,39 @@ export const channels = [
     "dur": 231
    },
    {
+    "id": "uEqwwzMfJe8",
+    "artist": "With Confidence",
+    "title": "Keeper",
+    "year": 2016,
+    "dur": 161
+   },
+   {
+    "id": "uQ6iaHt9DN8",
+    "artist": "Neck Deep",
+    "title": "December",
+    "year": 2015,
+    "dur": 236
+   },
+   {
+    "id": "uQBu5whSgC4",
+    "artist": "The Click Five",
+    "title": "Just the Girl",
+    "year": 2005,
+    "dur": 264
+   },
+   {
     "id": "uXFqT-O9hbg",
     "artist": "Sum 41",
     "title": "Motivation",
     "year": 2001,
     "dur": 180
+   },
+   {
+    "id": "uYJKQHd7MhA",
+    "artist": "State Champs",
+    "title": "Everybody but You",
+    "year": 2022,
+    "dur": 259
    },
    {
     "id": "uaP6KgwbOvo",
@@ -1411,6 +3469,34 @@ export const channels = [
     "dur": 185
    },
    {
+    "id": "wOcRH5GbqTQ",
+    "artist": "Knuckle Puck",
+    "title": "Gone",
+    "year": 2017,
+    "dur": 186
+   },
+   {
+    "id": "wSdT-SArM2Q",
+    "artist": "Machine Gun Kelly",
+    "title": "Bloody Valentine",
+    "year": 2020,
+    "dur": 212
+   },
+   {
+    "id": "xGUopH-_c8g",
+    "artist": "Bowling for Soup",
+    "title": "Almost",
+    "year": 2005,
+    "dur": 218
+   },
+   {
+    "id": "xaXKiyKwaOU",
+    "artist": "The Living End",
+    "title": "Second Solution",
+    "year": 1998,
+    "dur": 195
+   },
+   {
     "id": "y-MaaxgdUT4",
     "artist": "Paramore",
     "title": "Pressure",
@@ -1425,11 +3511,878 @@ export const channels = [
     "dur": 201
    },
    {
+    "id": "yVm8PjWCvLg",
+    "artist": "Good Charlotte",
+    "title": "The River",
+    "year": 2007,
+    "dur": 195
+   },
+   {
+    "id": "ye5ivNkEcwo",
+    "artist": "You Me at Six",
+    "title": "Stay with Me",
+    "year": 2010,
+    "dur": 195
+   },
+   {
+    "id": "ykW4rtW2eu0",
+    "artist": "The Veronicas",
+    "title": "Untouched",
+    "year": 2007,
+    "dur": 223
+   },
+   {
+    "id": "yrkfkwzChoM",
+    "artist": "Tonight Alive",
+    "title": "Lonely Girl",
+    "year": 2013,
+    "dur": 196
+   },
+   {
+    "id": "ytLzxl4-mLw",
+    "artist": "Boys Like Girls",
+    "title": "Thunder",
+    "year": 2008,
+    "dur": 237
+   },
+   {
     "id": "z7hhDINyBP0",
     "artist": "Blink-182",
     "title": "The Rock Show",
     "year": 2001,
     "dur": 187
+   },
+   {
+    "id": "zcvHZBTiG5k",
+    "artist": "Set Your Goals",
+    "title": "Summer Jam",
+    "year": 2009,
+    "dur": 189
+   }
+  ]
+ },
+ {
+  "id": "punk",
+  "name": "Punk",
+  "videos": [
+   {
+    "id": "-03q9VE0sOk",
+    "artist": "Teenage Bottlerocket",
+    "title": "Skate or Die",
+    "year": 2009,
+    "dur": 129
+   },
+   {
+    "id": "-BWBrcF7sWQ",
+    "artist": "Rancid",
+    "title": "Fall Back Down",
+    "year": 2003,
+    "dur": 217
+   },
+   {
+    "id": "12kcpP-8jfM",
+    "artist": "Bad Religion",
+    "title": "American Jesus",
+    "year": 1993,
+    "dur": 198
+   },
+   {
+    "id": "1D2zZbpsYjg",
+    "artist": "Against Me!",
+    "title": "Don't Lose Touch",
+    "year": 2005,
+    "dur": 170
+   },
+   {
+    "id": "2EC5kqUlFLc",
+    "artist": "AFI",
+    "title": "Totalimmortal",
+    "year": 1999,
+    "dur": 165
+   },
+   {
+    "id": "2KJeERXpVH8",
+    "artist": "The Distillers",
+    "title": "The Hunger",
+    "year": 2004,
+    "dur": 237
+   },
+   {
+    "id": "2Ss5YOf5KJU",
+    "artist": "Millencolin",
+    "title": "Nothing",
+    "year": 2020,
+    "dur": 182
+   },
+   {
+    "id": "3iVrOOCYD80",
+    "artist": "PUP",
+    "title": "Kids",
+    "year": 2019,
+    "dur": 279
+   },
+   {
+    "id": "4qO5KJ4L-HQ",
+    "artist": "The Bouncing Souls",
+    "title": "United",
+    "year": 2025,
+    "dur": 142
+   },
+   {
+    "id": "50qJGs3iE5s",
+    "artist": "Teenage Bottlerocket",
+    "title": "Headbanger",
+    "year": 2012,
+    "dur": 125
+   },
+   {
+    "id": "568XMDeSk9k",
+    "artist": "Anti-Flag",
+    "title": "When the Wall Falls",
+    "year": 2017,
+    "dur": 164
+   },
+   {
+    "id": "6ejrM1wR6Ow",
+    "artist": "Strike Anywhere",
+    "title": "I'm Your Opposite Number",
+    "year": 2009,
+    "dur": 153
+   },
+   {
+    "id": "7pdix9ZZdmw",
+    "artist": "Strung Out",
+    "title": "Calling",
+    "year": 2007,
+    "dur": 260
+   },
+   {
+    "id": "7trRQX0XP9k",
+    "artist": "Alkaline Trio",
+    "title": "I Wanna Be a Warhol",
+    "year": 2013,
+    "dur": 206
+   },
+   {
+    "id": "8E4AgmQbjjw",
+    "artist": "Hot Water Music",
+    "title": "Habitual",
+    "year": 2022,
+    "dur": 248
+   },
+   {
+    "id": "8IM472k0Md8",
+    "artist": "PUP",
+    "title": "If This Tour Doesn't Kill You, I Will",
+    "year": 2016,
+    "dur": 150
+   },
+   {
+    "id": "9HT5V5vsx94",
+    "artist": "Teenage Bottlerocket",
+    "title": "Necrocomicon",
+    "year": 2012,
+    "dur": 104
+   },
+   {
+    "id": "9ID5iwSQ4wU",
+    "artist": "No Use for a Name",
+    "title": "Dumb Reminders",
+    "year": 2003,
+    "dur": 183
+   },
+   {
+    "id": "9d8SzG4FPyM",
+    "artist": "Dropkick Murphys",
+    "title": "Rose Tattoo",
+    "year": 2013,
+    "dur": 326
+   },
+   {
+    "id": "A4Ee8OWpmqA",
+    "artist": "Millencolin",
+    "title": "Penguins & Polarbears",
+    "year": 2000,
+    "dur": 174
+   },
+   {
+    "id": "AJ_X3jbFL1s",
+    "artist": "Frank Carter & the Rattlesnakes",
+    "title": "Juggernaut",
+    "year": 2015,
+    "dur": 217
+   },
+   {
+    "id": "BGUWla4OVrY",
+    "artist": "Misfits",
+    "title": "Scream!",
+    "year": 1999,
+    "dur": 176
+   },
+   {
+    "id": "BVF8cXsMPaU",
+    "artist": "Face to Face",
+    "title": "Disconnected",
+    "year": 1995,
+    "dur": 210
+   },
+   {
+    "id": "BmNJrc3choQ",
+    "artist": "Alkaline Trio",
+    "title": "Time to Waste",
+    "year": 2005,
+    "dur": 265
+   },
+   {
+    "id": "BxoD9zWY9Rg",
+    "artist": "Bad Religion",
+    "title": "Los Angeles Is Burning",
+    "year": 2004,
+    "dur": 205
+   },
+   {
+    "id": "C5_QkWHzOa0",
+    "artist": "Turnstile",
+    "title": "Mystery",
+    "year": 2021,
+    "dur": 165
+   },
+   {
+    "id": "CEC8OjtrdJQ",
+    "artist": "A Wilhelm Scream",
+    "title": "GIMMETHESHAKES",
+    "year": 2022,
+    "dur": 172
+   },
+   {
+    "id": "DdSmmTQ2_Lc",
+    "artist": "The Bouncing Souls",
+    "title": "Up to Us",
+    "year": 2019,
+    "dur": 221
+   },
+   {
+    "id": "DmxY0iAvrC0",
+    "artist": "NOFX",
+    "title": "Leave It Alone",
+    "year": 1994,
+    "dur": 139
+   },
+   {
+    "id": "EE1PPzauVKg",
+    "artist": "Millencolin",
+    "title": "True Brew",
+    "year": 2015,
+    "dur": 201
+   },
+   {
+    "id": "EfK-WX2pa8c",
+    "artist": "The Clash",
+    "title": "London Calling",
+    "year": 1979,
+    "dur": 201
+   },
+   {
+    "id": "F6uW7q8mFOs",
+    "artist": "The Distillers",
+    "title": "Beat Your Heart Out",
+    "year": 2004,
+    "dur": 194
+   },
+   {
+    "id": "FljNILAozts",
+    "artist": "Alkaline Trio",
+    "title": "Mercy Me",
+    "year": 2005,
+    "dur": 170
+   },
+   {
+    "id": "FmM4B5VSkMo",
+    "artist": "Joyce Manor",
+    "title": "Constant Headache",
+    "year": 2011,
+    "dur": 186
+   },
+   {
+    "id": "FmRpWhC7_bw",
+    "artist": "Hot Water Music",
+    "title": "Menace",
+    "year": 2024,
+    "dur": 205
+   },
+   {
+    "id": "Fwd-gwrAiVE",
+    "artist": "PUP",
+    "title": "Mabu",
+    "year": 2013,
+    "dur": 245
+   },
+   {
+    "id": "G1lq40tR72Q",
+    "artist": "The Gaslight Anthem",
+    "title": "The '59 Sound",
+    "year": 2008,
+    "dur": 211
+   },
+   {
+    "id": "GUJjsFAL0nY",
+    "artist": "Suicidal Tendencies",
+    "title": "Possessed to Skate",
+    "year": 1987,
+    "dur": 297
+   },
+   {
+    "id": "GeFr4_CADp4",
+    "artist": "Rancid",
+    "title": "Ruby Soho",
+    "year": 1995,
+    "dur": 171
+   },
+   {
+    "id": "GvIBOlyAViU",
+    "artist": "Rancid",
+    "title": "Time Bomb",
+    "year": 1995,
+    "dur": 155
+   },
+   {
+    "id": "H2QRr1g8wEI",
+    "artist": "Pennywise",
+    "title": "Fuck Authority",
+    "year": 2001,
+    "dur": 198
+   },
+   {
+    "id": "HFSUNhlE7gU",
+    "artist": "The Menzingers",
+    "title": "Some of It Was True",
+    "year": 2023,
+    "dur": 160
+   },
+   {
+    "id": "HHF3CcN-ga4",
+    "artist": "Zebrahead",
+    "title": "Get Back",
+    "year": 1998,
+    "dur": 210
+   },
+   {
+    "id": "IvG3is7Bm1w",
+    "artist": "The Clash",
+    "title": "White Riot",
+    "year": 1977,
+    "dur": 112
+   },
+   {
+    "id": "JZKjxxciTVk",
+    "artist": "Flogging Molly",
+    "title": "Float",
+    "year": 2008,
+    "dur": 260
+   },
+   {
+    "id": "LI-Gjg_vi3A",
+    "artist": "NOFX",
+    "title": "Seeing Double at the Triple Rock",
+    "year": 2006,
+    "dur": 130
+   },
+   {
+    "id": "LRKzIwIkGgk",
+    "artist": "The Bouncing Souls",
+    "title": "Crucial Moments",
+    "year": 2019,
+    "dur": 170
+   },
+   {
+    "id": "LYWpFs8Na9k",
+    "artist": "Bad Cop/Bad Cop",
+    "title": "Womanarchist",
+    "year": 2017,
+    "dur": 168
+   },
+   {
+    "id": "Ldf7T6TlV-o",
+    "artist": "Dropkick Murphys",
+    "title": "I'm Shipping Up to Boston",
+    "year": 2005,
+    "dur": 157
+   },
+   {
+    "id": "LoF_a0-7xVQ",
+    "artist": "Suicidal Tendencies",
+    "title": "Institutionalized",
+    "year": 1983,
+    "dur": 256
+   },
+   {
+    "id": "MTCufwwHi2k",
+    "artist": "Sum 41",
+    "title": "Makes No Difference",
+    "year": 2000,
+    "dur": 219
+   },
+   {
+    "id": "MavzT_FUiuM",
+    "artist": "Sick of It All",
+    "title": "Step Down",
+    "year": 1994,
+    "dur": 174
+   },
+   {
+    "id": "NRUe4NbHWgA",
+    "artist": "No Use for a Name",
+    "title": "The Biggest Lie",
+    "year": 2008,
+    "dur": 130
+   },
+   {
+    "id": "NkAe30aEG5c",
+    "artist": "Refused",
+    "title": "New Noise",
+    "year": 1998,
+    "dur": 313
+   },
+   {
+    "id": "Ny0BJfwXEcc",
+    "artist": "Joyce Manor",
+    "title": "Last You Heard of Me",
+    "year": 2016,
+    "dur": 209
+   },
+   {
+    "id": "O9EnwkQ1fw0",
+    "artist": "Strung Out",
+    "title": "Analog",
+    "year": 2004,
+    "dur": 158
+   },
+   {
+    "id": "OUDNskH4vkY",
+    "artist": "Strike Anywhere",
+    "title": "Infrared",
+    "year": 2003,
+    "dur": 209
+   },
+   {
+    "id": "PinCg7IGqHg",
+    "artist": "The Undertones",
+    "title": "Teenage Kicks",
+    "year": 1978,
+    "dur": 146
+   },
+   {
+    "id": "QVcNfiRWS6U",
+    "artist": "Dead Kennedys",
+    "title": "California Über Alles",
+    "year": 1979,
+    "dur": 220
+   },
+   {
+    "id": "QkF_G-RF66M",
+    "artist": "Idles",
+    "title": "Danny Nedelko",
+    "year": 2018,
+    "dur": 219
+   },
+   {
+    "id": "SEzw9B1cwP4",
+    "artist": "No Use for a Name",
+    "title": "Soulmate",
+    "year": 1995,
+    "dur": 185
+   },
+   {
+    "id": "TuWuoOX0yis",
+    "artist": "Transplants",
+    "title": "Diamonds and Guns",
+    "year": 2003,
+    "dur": 271
+   },
+   {
+    "id": "U6HH0tRgeD0",
+    "artist": "The Bouncing Souls",
+    "title": "Gone",
+    "year": 2001,
+    "dur": 235
+   },
+   {
+    "id": "UfNBpNWWhak",
+    "artist": "Transplants",
+    "title": "Gangsters and Thugs",
+    "year": 2005,
+    "dur": 212
+   },
+   {
+    "id": "VUCtZn-INGo",
+    "artist": "Big D and the Kids Table",
+    "title": "Shining On",
+    "year": 2007,
+    "dur": 194
+   },
+   {
+    "id": "XN2FrUUq-zI",
+    "artist": "Rise Against",
+    "title": "Ready to Fall",
+    "year": 2006,
+    "dur": 230
+   },
+   {
+    "id": "XffZRb2Dh0E",
+    "artist": "The Menzingers",
+    "title": "Bad Catholics",
+    "year": 2017,
+    "dur": 173
+   },
+   {
+    "id": "ZSb3nG4oTNQ",
+    "artist": "NOFX",
+    "title": "Franco Un-American",
+    "year": 2003,
+    "dur": 146
+   },
+   {
+    "id": "Zxr4V7TnWmk",
+    "artist": "Descendents",
+    "title": "When I Get Old",
+    "year": 1996,
+    "dur": 150
+   },
+   {
+    "id": "_aaFgLqrzyo",
+    "artist": "A Wilhelm Scream",
+    "title": "Famous Friends and Fashion Drunks",
+    "year": 2004,
+    "dur": 148
+   },
+   {
+    "id": "aa3Afg3fzAQ",
+    "artist": "PUP",
+    "title": "Sleep in the Heat",
+    "year": 2016,
+    "dur": 220
+   },
+   {
+    "id": "arj0SAD1xEA",
+    "artist": "Transplants",
+    "title": "DJ DJ",
+    "year": 2003,
+    "dur": 260
+   },
+   {
+    "id": "avCteSZK-Ec",
+    "artist": "The Offspring",
+    "title": "The Meaning of Life",
+    "year": 1997,
+    "dur": 178
+   },
+   {
+    "id": "bFHEuKkTa5k",
+    "artist": "The Clash",
+    "title": "Tommy Gun",
+    "year": 1978,
+    "dur": 193
+   },
+   {
+    "id": "bm51ihfi1p4",
+    "artist": "Ramones",
+    "title": "I Wanna Be Sedated",
+    "year": 1988,
+    "dur": 151
+   },
+   {
+    "id": "c5EMAdnQafc",
+    "artist": "The Interrupters",
+    "title": "Babylon",
+    "year": 2015,
+    "dur": 377
+   },
+   {
+    "id": "c7RUeMCZL3Q",
+    "artist": "Against Me!",
+    "title": "I Was a Teenage Anarchist",
+    "year": 2010,
+    "dur": 196
+   },
+   {
+    "id": "dEe4i2osF5A",
+    "artist": "Idles",
+    "title": "Never Fight a Man with a Perm",
+    "year": 2018,
+    "dur": 228
+   },
+   {
+    "id": "dTwZmC6_jEk",
+    "artist": "Good Riddance",
+    "title": "No More System to Believe In",
+    "year": 2024,
+    "dur": 231
+   },
+   {
+    "id": "dhldbymXK-8",
+    "artist": "Rise Against",
+    "title": "Give It All",
+    "year": 2004,
+    "dur": 171
+   },
+   {
+    "id": "dsE7UYYWzYo",
+    "artist": "Face to Face",
+    "title": "Say What You Want",
+    "year": 2021,
+    "dur": 173
+   },
+   {
+    "id": "e5Wxn37Tt1Y",
+    "artist": "Anti-Flag",
+    "title": "The Press Corpse",
+    "year": 2006,
+    "dur": 209
+   },
+   {
+    "id": "e7f2LZK3zsY",
+    "artist": "Ramones",
+    "title": "Pet Sematary",
+    "year": 1989,
+    "dur": 201
+   },
+   {
+    "id": "egRmpFeXafw",
+    "artist": "Guttermouth",
+    "title": "End on 9",
+    "year": 1996,
+    "dur": 133
+   },
+   {
+    "id": "fDVdoeRBCTE",
+    "artist": "Strike Anywhere",
+    "title": "Instinct",
+    "year": 2006,
+    "dur": 163
+   },
+   {
+    "id": "gcVjCBk7oYs",
+    "artist": "Pennywise",
+    "title": "Bro Hymn",
+    "year": 1997,
+    "dur": 348
+   },
+   {
+    "id": "ghTYSXQnqbg",
+    "artist": "The Menzingers",
+    "title": "After the Party",
+    "year": 2017,
+    "dur": 220
+   },
+   {
+    "id": "h0aPtcIuzoU",
+    "artist": "Mad Caddies",
+    "title": "Let It Go",
+    "year": 2020,
+    "dur": 190
+   },
+   {
+    "id": "iHCV6tUFPbI",
+    "artist": "Bad Religion",
+    "title": "Infected",
+    "year": 1994,
+    "dur": 280
+   },
+   {
+    "id": "iJy8VgB83OQ",
+    "artist": "Fidlar",
+    "title": "40oz. on Repeat",
+    "year": 2015,
+    "dur": 228
+   },
+   {
+    "id": "iMXR7w76VZU",
+    "artist": "Buzzcocks",
+    "title": "What Do I Get?",
+    "year": 1978,
+    "dur": 174
+   },
+   {
+    "id": "ietY8t_YyX0",
+    "artist": "Descendents",
+    "title": "Victim of Me",
+    "year": 2016,
+    "dur": 97
+   },
+   {
+    "id": "jR4tTQVjHUI",
+    "artist": "Dropkick Murphys",
+    "title": "Tessie",
+    "year": 2004,
+    "dur": 341
+   },
+   {
+    "id": "jXewhl5jlPs",
+    "artist": "Lagwagon",
+    "title": "Surviving California",
+    "year": 2019,
+    "dur": 203
+   },
+   {
+    "id": "kCKBVJv4ZZM",
+    "artist": "Against Me!",
+    "title": "From Her Lips to God's Ears (The Energizer)",
+    "year": 2006,
+    "dur": 160
+   },
+   {
+    "id": "kwhGHSIGKTQ",
+    "artist": "Bad Cop/Bad Cop",
+    "title": "Shattered",
+    "year": 2022,
+    "dur": 197
+   },
+   {
+    "id": "lblN4I0rzNU",
+    "artist": "Sick of It All",
+    "title": "Take the Night Off",
+    "year": 2006,
+    "dur": 175
+   },
+   {
+    "id": "lgSLz5FeXUg",
+    "artist": "Misfits",
+    "title": "Dig Up Her Bones",
+    "year": 1997,
+    "dur": 177
+   },
+   {
+    "id": "n64VxxFfCgo",
+    "artist": "Millencolin",
+    "title": "SOS",
+    "year": 2018,
+    "dur": 204
+   },
+   {
+    "id": "oh8zcbC_Dcw",
+    "artist": "Social Distortion",
+    "title": "Story of My Life",
+    "year": 1990,
+    "dur": 285
+   },
+   {
+    "id": "oz7KYUkdlvE",
+    "artist": "Ramones",
+    "title": "Rock 'n' Roll High School",
+    "year": 1979,
+    "dur": 156
+   },
+   {
+    "id": "q7Ol-YDS4Jc",
+    "artist": "The Interrupters",
+    "title": "Take Back the Power",
+    "year": 2014,
+    "dur": 200
+   },
+   {
+    "id": "qNS-mbJoqmE",
+    "artist": "The Vandals",
+    "title": "I Have a Date",
+    "year": 1998,
+    "dur": 147
+   },
+   {
+    "id": "qnVD7WuarSo",
+    "artist": "Anti-Flag",
+    "title": "This Is the End (For You My Friend)",
+    "year": 2006,
+    "dur": 190
+   },
+   {
+    "id": "r7Hb4bxF12E",
+    "artist": "Bad Religion",
+    "title": "Sorrow",
+    "year": 2002,
+    "dur": 201
+   },
+   {
+    "id": "sDwcHUeG6Nc",
+    "artist": "Circle Jerks",
+    "title": "Wild in the Streets",
+    "year": 1982,
+    "dur": 161
+   },
+   {
+    "id": "sUli-Y0gZOs",
+    "artist": "Bad Religion",
+    "title": "Punk Rock Song",
+    "year": 1996,
+    "dur": 147
+   },
+   {
+    "id": "u04b4TQ6Fnk",
+    "artist": "The Distillers",
+    "title": "Drain the Blood",
+    "year": 2003,
+    "dur": 199
+   },
+   {
+    "id": "us8OhI-OTHg",
+    "artist": "The Offspring",
+    "title": "All I Want",
+    "year": 1997,
+    "dur": 115
+   },
+   {
+    "id": "v-D-fn-Z04w",
+    "artist": "Bad Religion",
+    "title": "21st Century (Digital Boy)",
+    "year": 1994,
+    "dur": 186
+   },
+   {
+    "id": "vg28WzVr9Vo",
+    "artist": "The Vandals",
+    "title": "It's a Fact",
+    "year": 1995,
+    "dur": 131
+   },
+   {
+    "id": "w008c1-fHIk",
+    "artist": "Anti-Flag",
+    "title": "American Attraction",
+    "year": 2017,
+    "dur": 175
+   },
+   {
+    "id": "wHKakv1xyn8",
+    "artist": "The Distillers",
+    "title": "City of Angels",
+    "year": 2002,
+    "dur": 222
+   },
+   {
+    "id": "xEyjB4Kfblc",
+    "artist": "Pennywise",
+    "title": "Alien",
+    "year": 1999,
+    "dur": 249
+   },
+   {
+    "id": "xeznqVexdI4",
+    "artist": "The Bouncing Souls",
+    "title": "Infidel",
+    "year": 2001,
+    "dur": 116
+   },
+   {
+    "id": "yOfvPNaNEMA",
+    "artist": "Descendents",
+    "title": "I'm the One",
+    "year": 1996,
+    "dur": 141
+   },
+   {
+    "id": "zb5Ja6V4OeY",
+    "artist": "Amyl and the Sniffers",
+    "title": "Hertz",
+    "year": 2021,
+    "dur": 173
    }
   ]
  },
@@ -1473,6 +4426,13 @@ export const channels = [
     "dur": 300
    },
    {
+    "id": "0xyxtzD54rM",
+    "artist": "Linkin Park",
+    "title": "Given Up",
+    "year": 2008,
+    "dur": 191
+   },
+   {
     "id": "1OeC9CGtWcM",
     "artist": "Metallica",
     "title": "72 Seasons",
@@ -1485,6 +4445,13 @@ export const channels = [
     "title": "Army of the Night",
     "year": 2015,
     "dur": 224
+   },
+   {
+    "id": "2-V8kYT1pvE",
+    "artist": "Pantera",
+    "title": "I'm Broken",
+    "year": 1994,
+    "dur": 270
    },
    {
     "id": "3YxaaGgTQYM",
@@ -1501,11 +4468,25 @@ export const channels = [
     "dur": 348
    },
    {
+    "id": "4sCkAvh50Vs",
+    "artist": "Within Temptation",
+    "title": "Stand My Ground",
+    "year": 2004,
+    "dur": 235
+   },
+   {
     "id": "4tdKl-gTpZg",
     "artist": "Metallica",
     "title": "Moth into Flame",
     "year": 2016,
     "dur": 368
+   },
+   {
+    "id": "5ItHNdrPEh0",
+    "artist": "Parkway Drive",
+    "title": "Vice Grip",
+    "year": 2015,
+    "dur": 263
    },
    {
     "id": "5abamRO41fE",
@@ -1515,6 +4496,27 @@ export const channels = [
     "dur": 302
    },
    {
+    "id": "5g8ykQLYnX0",
+    "artist": "Nightwish",
+    "title": "Storytime",
+    "year": 2011,
+    "dur": 244
+   },
+   {
+    "id": "6ODNxy3YOPU",
+    "artist": "Sepultura",
+    "title": "Refuse/Resist",
+    "year": 1994,
+    "dur": 199
+   },
+   {
+    "id": "6RBP8_QSg-c",
+    "artist": "Machine Head",
+    "title": "Aesthetics of Hate",
+    "year": 2007,
+    "dur": 329
+   },
+   {
     "id": "6fVE8kSM43I",
     "artist": "Slipknot",
     "title": "Duality",
@@ -1522,11 +4524,25 @@ export const channels = [
     "dur": 214
    },
    {
+    "id": "75Mw8r5gW8E",
+    "artist": "Electric Callboy",
+    "title": "Hypa Hypa",
+    "year": 2020,
+    "dur": 211
+   },
+   {
     "id": "7Gr63DiEUxw",
     "artist": "Ghost",
     "title": "Dance Macabre",
     "year": 2018,
     "dur": 318
+   },
+   {
+    "id": "7bDg7n-chhU",
+    "artist": "Avenged Sevenfold",
+    "title": "Beast and the Harlot",
+    "year": 2006,
+    "dur": 249
    },
    {
     "id": "94bGzWyHbu0",
@@ -1543,11 +4559,25 @@ export const channels = [
     "dur": 174
    },
    {
+    "id": "9m4685liWb0",
+    "artist": "Parkway Drive",
+    "title": "Crushed",
+    "year": 2015,
+    "dur": 276
+   },
+   {
     "id": "9sTQ0QdkN3Q",
     "artist": "Bullet for My Valentine",
     "title": "Tears Don't Fall",
     "year": 2006,
     "dur": 277
+   },
+   {
+    "id": "AkFqg5wAuFk",
+    "artist": "Pantera",
+    "title": "Walk",
+    "year": 1993,
+    "dur": 315
    },
    {
     "id": "B1zCN0YhW1s",
@@ -1557,6 +4587,27 @@ export const channels = [
     "dur": 167
    },
    {
+    "id": "B3faYe5V4Sk",
+    "artist": "Motionless in White",
+    "title": "Voices",
+    "year": 2017,
+    "dur": 222
+   },
+   {
+    "id": "B4CcX720DW4",
+    "artist": "Gojira",
+    "title": "Amazonia",
+    "year": 2021,
+    "dur": 328
+   },
+   {
+    "id": "B7iIS91fMAc",
+    "artist": "In Flames",
+    "title": "Cloud Connected",
+    "year": 2002,
+    "dur": 223
+   },
+   {
     "id": "CSvFpBOe8eY",
     "artist": "System of a Down",
     "title": "Chop Suey!",
@@ -1564,11 +4615,25 @@ export const channels = [
     "dur": 208
    },
    {
+    "id": "C_ijc7A5oAc",
+    "artist": "Ghost",
+    "title": "Rats",
+    "year": 2018,
+    "dur": 264
+   },
+   {
     "id": "CdhqVtpR2ts",
     "artist": "Evanescence",
     "title": "Going Under",
     "year": 2003,
     "dur": 218
+   },
+   {
+    "id": "D1NdGBldg3w",
+    "artist": "Electric Callboy",
+    "title": "We Got the Moves",
+    "year": 2021,
+    "dur": 216
    },
    {
     "id": "D1jQKpse7Yw",
@@ -1592,6 +4657,13 @@ export const channels = [
     "dur": 313
    },
    {
+    "id": "DyOSx62c2Ic",
+    "artist": "Suicide Silence",
+    "title": "Wake Up",
+    "year": 2009,
+    "dur": 212
+   },
+   {
     "id": "EOnSh3QlpbQ",
     "artist": "Rammstein",
     "title": "Ich will",
@@ -1606,11 +4678,46 @@ export const channels = [
     "dur": 272
    },
    {
+    "id": "FOWf8uqGf8A",
+    "artist": "Power Trip",
+    "title": "Executioner's Tax (Swing of the Axe)",
+    "year": 2017,
+    "dur": 232
+   },
+   {
+    "id": "F_6IjeprfEs",
+    "artist": "Sepultura",
+    "title": "Roots Bloody Roots",
+    "year": 1996,
+    "dur": 225
+   },
+   {
     "id": "FhBnW7bZHEE",
     "artist": "Iron Maiden",
     "title": "The Writing on the Wall",
     "year": 2021,
     "dur": 444
+   },
+   {
+    "id": "FmkHqUwa4zg",
+    "artist": "Halestorm",
+    "title": "Love Bites (So Do I)",
+    "year": 2012,
+    "dur": 198
+   },
+   {
+    "id": "Fwr1Z7uyXz4",
+    "artist": "Trivium",
+    "title": "The Heart from Your Hate",
+    "year": 2017,
+    "dur": 240
+   },
+   {
+    "id": "GIzDsGyxsQM",
+    "artist": "Stone Sour",
+    "title": "Through Glass",
+    "year": 2006,
+    "dur": 249
    },
    {
     "id": "GLRFl26Q92s",
@@ -1620,11 +4727,39 @@ export const channels = [
     "dur": 238
    },
    {
+    "id": "GTN2oKj4kmM",
+    "artist": "Machine Head",
+    "title": "Halo",
+    "year": 2007,
+    "dur": 310
+   },
+   {
+    "id": "GVP5gJBmRtA",
+    "artist": "Killswitch Engage",
+    "title": "The End of Heartache",
+    "year": 2004,
+    "dur": 244
+   },
+   {
+    "id": "GdZn7k5rZLQ",
+    "artist": "Nightwish",
+    "title": "Amaranth",
+    "year": 2007,
+    "dur": 233
+   },
+   {
     "id": "Gsy5sJy5_34",
     "artist": "Bloodywood",
     "title": "Machi Bhasad",
     "year": 2021,
     "dur": 316
+   },
+   {
+    "id": "GurkREc-q4I",
+    "artist": "In This Moment",
+    "title": "Whore",
+    "year": 2013,
+    "dur": 307
    },
    {
     "id": "GvD3CHA48pA",
@@ -1641,11 +4776,32 @@ export const channels = [
     "dur": 309
    },
    {
+    "id": "HL9kaJZw8iw",
+    "artist": "Lamb of God",
+    "title": "Laid to Rest",
+    "year": 2004,
+    "dur": 234
+   },
+   {
+    "id": "I0WzT0OJ-E0",
+    "artist": "Spiritbox",
+    "title": "Circle with Me",
+    "year": 2021,
+    "dur": 233
+   },
+   {
     "id": "IHS3qJdxefY",
     "artist": "Avenged Sevenfold",
     "title": "Bat Country",
     "year": 2005,
     "dur": 250
+   },
+   {
+    "id": "IIvSXocE6YY",
+    "artist": "Trivium",
+    "title": "Strife",
+    "year": 2013,
+    "dur": 276
    },
    {
     "id": "InRMwptcgAo",
@@ -1683,11 +4839,25 @@ export const channels = [
     "dur": 446
    },
    {
+    "id": "NR7dG_m3MsI",
+    "artist": "Killswitch Engage",
+    "title": "Holy Diver",
+    "year": 2007,
+    "dur": 256
+   },
+   {
     "id": "NeQM1c-XCDc",
     "artist": "Rammstein",
     "title": "Deutschland",
     "year": 2019,
     "dur": 562
+   },
+   {
+    "id": "OnzkhQsmSag",
+    "artist": "Electric Callboy",
+    "title": "Pump It",
+    "year": 2021,
+    "dur": 181
    },
    {
     "id": "OyYA8FlfBd0",
@@ -1704,11 +4874,39 @@ export const channels = [
     "dur": 274
    },
    {
+    "id": "Pj2miRJ6bZs",
+    "artist": "Motionless in White",
+    "title": "Another Life",
+    "year": 2019,
+    "dur": 206
+   },
+   {
     "id": "QJJYpsA5tv8",
     "artist": "Bring Me the Horizon",
     "title": "Can You Feel My Heart",
     "year": 2013,
     "dur": 228
+   },
+   {
+    "id": "Q_WHGV5bejk",
+    "artist": "Sepultura",
+    "title": "Territory",
+    "year": 1993,
+    "dur": 292
+   },
+   {
+    "id": "RAuuVY__KQ0",
+    "artist": "Knocked Loose",
+    "title": "Suffocate",
+    "year": 2024,
+    "dur": 168
+   },
+   {
+    "id": "RVMvART9kb8",
+    "artist": "Pantera",
+    "title": "Cemetery Gates",
+    "year": 1990,
+    "dur": 345
    },
    {
     "id": "Rr8ljRgcJNM",
@@ -1718,11 +4916,39 @@ export const channels = [
     "dur": 257
    },
    {
+    "id": "RvWbcK3YQ_o",
+    "artist": "Architects",
+    "title": "Doomsday",
+    "year": 2017,
+    "dur": 301
+   },
+   {
     "id": "StZcUAPRRac",
     "artist": "Rammstein",
     "title": "Sonne",
     "year": 2001,
     "dur": 252
+   },
+   {
+    "id": "TsdIO8RHMTc",
+    "artist": "Mastodon",
+    "title": "Blood and Thunder",
+    "year": 2004,
+    "dur": 260
+   },
+   {
+    "id": "UjrRTY2UDjw",
+    "artist": "Avenged Sevenfold",
+    "title": "Nobody",
+    "year": 2023,
+    "dur": 362
+   },
+   {
+    "id": "VQo9bwQ2rQc",
+    "artist": "Mastodon",
+    "title": "Colony of Birchmen",
+    "year": 2006,
+    "dur": 257
    },
    {
     "id": "VpATBBRajP8",
@@ -1739,11 +4965,32 @@ export const channels = [
     "dur": 243
    },
    {
+    "id": "WbsDPbr8qoM",
+    "artist": "Shinedown",
+    "title": "Second Chance",
+    "year": 2008,
+    "dur": 224
+   },
+   {
     "id": "XEEasR7hVhA",
     "artist": "Slipknot",
     "title": "The Devil in I",
     "year": 2014,
     "dur": 354
+   },
+   {
+    "id": "YuG4-lewUTs",
+    "artist": "Parkway Drive",
+    "title": "Wild Eyes",
+    "year": 2012,
+    "dur": 290
+   },
+   {
+    "id": "ZWSPItDCOkI",
+    "artist": "Anthrax",
+    "title": "Only",
+    "year": 1993,
+    "dur": 301
    },
    {
     "id": "_u-7rWKnVVo",
@@ -1753,11 +5000,53 @@ export const channels = [
     "dur": 210
    },
    {
+    "id": "aOnKCcjP8Qs",
+    "artist": "Megadeth",
+    "title": "Sweating Bullets",
+    "year": 1993,
+    "dur": 260
+   },
+   {
     "id": "aWxBrI0g1kE",
     "artist": "Disturbed",
     "title": "Indestructible",
     "year": 2008,
     "dur": 271
+   },
+   {
+    "id": "boanuwUMNNQ",
+    "artist": "Metallica",
+    "title": "Whiskey in the Jar",
+    "year": 1999,
+    "dur": 284
+   },
+   {
+    "id": "eEn-nTkbEM0",
+    "artist": "Stone Sour",
+    "title": "Say You'll Haunt Me",
+    "year": 2010,
+    "dur": 279
+   },
+   {
+    "id": "gFDCHdKbKBY",
+    "artist": "Black Veil Brides",
+    "title": "Knives and Pens",
+    "year": 2009,
+    "dur": 263
+   },
+   {
+    "id": "gUGda7GdZPQ",
+    "artist": "Mastodon",
+    "title": "Show Yourself",
+    "year": 2017,
+    "dur": 190
+   },
+   {
+    "id": "i97OkCXwotE",
+    "artist": "Pantera",
+    "title": "Cowboys from Hell",
+    "year": 1990,
+    "dur": 249
    },
    {
     "id": "iPW9AbRMwFU",
@@ -1802,11 +5091,67 @@ export const channels = [
     "dur": 224
    },
    {
+    "id": "jWFWazj7Ud8",
+    "artist": "Mastodon",
+    "title": "The Motherload",
+    "year": 2014,
+    "dur": 301
+   },
+   {
     "id": "jdWhJcrrjQs",
     "artist": "Architects",
     "title": "Animals",
     "year": 2020,
     "dur": 244
+   },
+   {
+    "id": "kIBdpFJyFkc",
+    "artist": "Nightwish",
+    "title": "Nemo",
+    "year": 2004,
+    "dur": 244
+   },
+   {
+    "id": "kPVm-QkWbBQ",
+    "artist": "Sabaton",
+    "title": "Primo Victoria",
+    "year": 2005,
+    "dur": 239
+   },
+   {
+    "id": "lAihDAJX8Ow",
+    "artist": "Mastodon",
+    "title": "Curl of the Burl",
+    "year": 2011,
+    "dur": 210
+   },
+   {
+    "id": "lWNOLqs1IPQ",
+    "artist": "Within Temptation",
+    "title": "Ice Queen",
+    "year": 2001,
+    "dur": 263
+   },
+   {
+    "id": "mipc-JxrhRk",
+    "artist": "Dream Theater",
+    "title": "Pull Me Under",
+    "year": 1992,
+    "dur": 289
+   },
+   {
+    "id": "nM__lPTWThU",
+    "artist": "Judas Priest",
+    "title": "Painkiller",
+    "year": 1990,
+    "dur": 368
+   },
+   {
+    "id": "o_l4Ab5FRwM",
+    "artist": "Five Finger Death Punch",
+    "title": "Wrong Side of Heaven",
+    "year": 2014,
+    "dur": 432
    },
    {
     "id": "oqdZpxkzNvc",
@@ -1823,11 +5168,39 @@ export const channels = [
     "dur": 254
    },
    {
+    "id": "qGdzgcDllYE",
+    "artist": "Within Temptation",
+    "title": "Faster",
+    "year": 2011,
+    "dur": 528
+   },
+   {
+    "id": "qc98u-eGzlc",
+    "artist": "Meshuggah",
+    "title": "Bleed",
+    "year": 2008,
+    "dur": 300
+   },
+   {
     "id": "qw2LU1yS7aw",
     "artist": "Slipknot",
     "title": "Before I Forget",
     "year": 2005,
     "dur": 243
+   },
+   {
+    "id": "rSmtHBMjXLU",
+    "artist": "Volbeat",
+    "title": "A Warrior's Call",
+    "year": 2010,
+    "dur": 262
+   },
+   {
+    "id": "toGFQM12JSw",
+    "artist": "Spiritbox",
+    "title": "Holy Roller",
+    "year": 2020,
+    "dur": 171
    },
    {
     "id": "u9Dg-g7t2l4",
@@ -1837,11 +5210,32 @@ export const channels = [
     "dur": 262
    },
    {
+    "id": "u_VsvZmIWxY",
+    "artist": "Five Finger Death Punch",
+    "title": "Bad Company",
+    "year": 2010,
+    "dur": 256
+   },
+   {
     "id": "uhBHL3v4d3I",
     "artist": "Metallica",
     "title": "Hardwired",
     "year": 2016,
     "dur": 198
+   },
+   {
+    "id": "vfpgpf6QVnI",
+    "artist": "Megadeth",
+    "title": "Symphony of Destruction",
+    "year": 1992,
+    "dur": 251
+   },
+   {
+    "id": "wEERFBI9eCg",
+    "artist": "Nightwish",
+    "title": "Wish I Had an Angel",
+    "year": 2004,
+    "dur": 243
    },
    {
     "id": "wJNbtYdr-Hg",
@@ -3339,6 +6733,13 @@ export const channels = [
     "dur": 382
    },
    {
+    "id": "3Iu2SZJr-Lk",
+    "artist": "Eyes Set to Kill",
+    "title": "Broken Frames",
+    "year": 2009,
+    "dur": 174
+   },
+   {
     "id": "4OIAiVIN8Ck",
     "artist": "The Used",
     "title": "Buried Myself Alive",
@@ -3374,11 +6775,39 @@ export const channels = [
     "dur": 261
    },
    {
+    "id": "8yvGCAvOAfM",
+    "artist": "Thirty Seconds to Mars",
+    "title": "The Kill",
+    "year": 2006,
+    "dur": 329
+   },
+   {
+    "id": "9-SQGOYOjxs",
+    "artist": "Rise Against",
+    "title": "Prayer of the Refugee",
+    "year": 2006,
+    "dur": 205
+   },
+   {
+    "id": "9cq3m02fhO8",
+    "artist": "Alesana",
+    "title": "Seduction",
+    "year": 2008,
+    "dur": 243
+   },
+   {
     "id": "9pyA_lSJXK4",
     "artist": "Thrice",
     "title": "Stare at the Sun",
     "year": 2003,
     "dur": 204
+   },
+   {
+    "id": "AWggPLXeOkU",
+    "artist": "Bring Me the Horizon",
+    "title": "Pray for Plagues",
+    "year": 2006,
+    "dur": 261
    },
    {
     "id": "B9CvAdT2JbQ",
@@ -3437,11 +6866,25 @@ export const channels = [
     "dur": 236
    },
    {
+    "id": "HS-Ot3VYMrM",
+    "artist": "At the Drive-In",
+    "title": "One Armed Scissor",
+    "year": 2000,
+    "dur": 226
+   },
+   {
     "id": "I1JSVxySIoI",
     "artist": "The Red Jumpsuit Apparatus",
     "title": "Face Down",
     "year": 2006,
     "dur": 313
+   },
+   {
+    "id": "IW6TxK5HNNg",
+    "artist": "Of Mice & Men",
+    "title": "Would You Still Be There",
+    "year": 2014,
+    "dur": 208
    },
    {
     "id": "Jt-U1wcn_QU",
@@ -3458,6 +6901,13 @@ export const channels = [
     "dur": 209
    },
    {
+    "id": "LhVMjJMczu8",
+    "artist": "Armor for Sleep",
+    "title": "Williamsburg",
+    "year": 2007,
+    "dur": 222
+   },
+   {
     "id": "MiCZdvQXULE",
     "artist": "The Red Jumpsuit Apparatus",
     "title": "False Pretense",
@@ -3469,6 +6919,20 @@ export const channels = [
     "artist": "Atreyu",
     "title": "Falling Down",
     "year": 2007,
+    "dur": 214
+   },
+   {
+    "id": "ODhMdujZeEY",
+    "artist": "Falling in Reverse",
+    "title": "I'm Not a Vampire",
+    "year": 2011,
+    "dur": 290
+   },
+   {
+    "id": "Pn-6eOxnEMI",
+    "artist": "A Day to Remember",
+    "title": "All I Want",
+    "year": 2011,
     "dur": 214
    },
    {
@@ -3486,11 +6950,25 @@ export const channels = [
     "dur": 227
    },
    {
+    "id": "Qq_caFxzKqg",
+    "artist": "Dance Gavin Dance",
+    "title": "We Own the Night",
+    "year": 2015,
+    "dur": 208
+   },
+   {
     "id": "RaFZXbnLjoA",
     "artist": "Underoath",
     "title": "Writing on the Walls",
     "year": 2006,
     "dur": 242
+   },
+   {
+    "id": "RpG7FzXrNSs",
+    "artist": "Thirty Seconds to Mars",
+    "title": "From Yesterday",
+    "year": 2006,
+    "dur": 444
    },
    {
     "id": "RvnkAtWcKYg",
@@ -3505,6 +6983,13 @@ export const channels = [
     "title": "A Decade Under the Influence",
     "year": 2004,
     "dur": 249
+   },
+   {
+    "id": "SDDn4Kh65MA",
+    "artist": "Blessthefall",
+    "title": "Hollow Bodies",
+    "year": 2013,
+    "dur": 259
    },
    {
     "id": "SDZO5KihUbc",
@@ -3526,6 +7011,13 @@ export const channels = [
     "title": "Reinventing Your Exit",
     "year": 2004,
     "dur": 259
+   },
+   {
+    "id": "T_yCTsL3pOU",
+    "artist": "Memphis May Fire",
+    "title": "Vices",
+    "year": 2011,
+    "dur": 250
    },
    {
     "id": "Td64jjOCqd4",
@@ -3556,11 +7048,32 @@ export const channels = [
     "dur": 238
    },
    {
+    "id": "X6FKBCvNyus",
+    "artist": "Dance Gavin Dance",
+    "title": "Me and Zoloft Get Along Just Fine",
+    "year": 2008,
+    "dur": 188
+   },
+   {
     "id": "X8DXS47ZG8o",
     "artist": "Story of the Year",
     "title": "We Don't Care Anymore",
     "year": 2005,
     "dur": 212
+   },
+   {
+    "id": "Xl1lS6B9pMc",
+    "artist": "Asking Alexandria",
+    "title": "The Death of Me",
+    "year": 2013,
+    "dur": 262
+   },
+   {
+    "id": "XnABRPS37hk",
+    "artist": "Coheed and Cambria",
+    "title": "The Suffering",
+    "year": 2005,
+    "dur": 230
    },
    {
     "id": "ZC7zQMjIC7I",
@@ -3612,6 +7125,13 @@ export const channels = [
     "dur": 205
    },
    {
+    "id": "e8X3ACToii0",
+    "artist": "Rise Against",
+    "title": "Savior",
+    "year": 2009,
+    "dur": 241
+   },
+   {
     "id": "h3YVKTxTOgU",
     "artist": "Brand New",
     "title": "Sic Transit Gloria... Glory Fades",
@@ -3626,11 +7146,25 @@ export const channels = [
     "dur": 243
    },
    {
+    "id": "i9lYwVm1NDg",
+    "artist": "Asking Alexandria",
+    "title": "Moving On",
+    "year": 2014,
+    "dur": 242
+   },
+   {
     "id": "icXUkIfZxyg",
     "artist": "Pierce the Veil",
     "title": "King for a Day",
     "year": 2012,
     "dur": 293
+   },
+   {
+    "id": "j4XVbfDb-NI",
+    "artist": "Bring Me the Horizon",
+    "title": "Chelsea Smile",
+    "year": 2008,
+    "dur": 252
    },
    {
     "id": "j82FBbgpUy4",
@@ -3645,6 +7179,13 @@ export const channels = [
     "title": "Sidewalks",
     "year": 2004,
     "dur": 221
+   },
+   {
+    "id": "jMxU2ToSunY",
+    "artist": "AFI",
+    "title": "Miss Murder",
+    "year": 2006,
+    "dur": 203
    },
    {
     "id": "l9WKZpC9UbU",
@@ -3668,6 +7209,20 @@ export const channels = [
     "dur": 209
    },
    {
+    "id": "nn55oxf6gCg",
+    "artist": "Issues",
+    "title": "Stingray Affliction",
+    "year": 2014,
+    "dur": 260
+   },
+   {
+    "id": "pD-2VsWaJo0",
+    "artist": "Every Avenue",
+    "title": "Tell Me I'm a Wreck",
+    "year": 2009,
+    "dur": 233
+   },
+   {
     "id": "pejvzJZSLpw",
     "artist": "Thursday",
     "title": "Signals Over the Air",
@@ -3682,6 +7237,13 @@ export const channels = [
     "dur": 238
    },
    {
+    "id": "qSeiG6qMhaI",
+    "artist": "Of Mice & Men",
+    "title": "Second & Sebring",
+    "year": 2010,
+    "dur": 233
+   },
+   {
     "id": "qgtkPKZ2OPk",
     "artist": "Brand New",
     "title": "The Quiet Things That No One Ever Knows",
@@ -3694,6 +7256,41 @@ export const channels = [
     "title": "Roses for the Dead",
     "year": 2006,
     "dur": 242
+   },
+   {
+    "id": "rLQBebfEXpc",
+    "artist": "Asking Alexandria",
+    "title": "Final Episode (Let's Change the Channel)",
+    "year": 2010,
+    "dur": 280
+   },
+   {
+    "id": "rPLLXQDNoFI",
+    "artist": "Memphis May Fire",
+    "title": "The Sinner",
+    "year": 2012,
+    "dur": 242
+   },
+   {
+    "id": "rgWr2nln83s",
+    "artist": "Falling in Reverse",
+    "title": "The Drug in Me Is You",
+    "year": 2011,
+    "dur": 229
+   },
+   {
+    "id": "rsrEXwozK-Y",
+    "artist": "AFI",
+    "title": "Love Like Winter",
+    "year": 2006,
+    "dur": 167
+   },
+   {
+    "id": "tNqOEt5ptr4",
+    "artist": "Pierce the Veil",
+    "title": "Circles",
+    "year": 2016,
+    "dur": 314
    },
    {
     "id": "tj0PtMZaWss",
@@ -3724,11 +7321,1718 @@ export const channels = [
     "dur": 236
    },
    {
+    "id": "xN0FFK8JSYE",
+    "artist": "Flyleaf",
+    "title": "All Around Me",
+    "year": 2007,
+    "dur": 211
+   },
+   {
+    "id": "zX_ko50O6gI",
+    "artist": "Circa Survive",
+    "title": "Get Out",
+    "year": 2010,
+    "dur": 187
+   },
+   {
     "id": "zntsH1ceN5I",
     "artist": "The Used",
     "title": "Take It Away",
     "year": 2004,
     "dur": 197
+   }
+  ]
+ },
+ {
+  "id": "modernemo",
+  "name": "Modern Emo",
+  "videos": [
+   {
+    "id": "-8KQVMkwRPU",
+    "artist": "Free Throw",
+    "title": "Today Is Especially Delicious",
+    "year": 2019,
+    "dur": 124
+   },
+   {
+    "id": "-bFDFjaykaA",
+    "artist": "Have Mercy",
+    "title": "Coexist",
+    "year": 2016,
+    "dur": 193
+   },
+   {
+    "id": "0P1WIpgKqcA",
+    "artist": "Moose Blood",
+    "title": "Honey",
+    "year": 2016,
+    "dur": 202
+   },
+   {
+    "id": "0sHHdRHMVXE",
+    "artist": "One Step Closer",
+    "title": "Chrysanthemum",
+    "year": 2021,
+    "dur": 199
+   },
+   {
+    "id": "13FI55-BUig",
+    "artist": "Balance and Composure",
+    "title": "Any Means",
+    "year": 2024,
+    "dur": 223
+   },
+   {
+    "id": "17Noe_YZrD8",
+    "artist": "Movements",
+    "title": "Heaven Sent",
+    "year": 2023,
+    "dur": 179
+   },
+   {
+    "id": "1DiNlZMBPY0",
+    "artist": "Remo Drive",
+    "title": "Romeo",
+    "year": 2019,
+    "dur": 178
+   },
+   {
+    "id": "1kaMiIaT-sg",
+    "artist": "Remo Drive",
+    "title": "Yer Killin' Me",
+    "year": 2017,
+    "dur": 249
+   },
+   {
+    "id": "1qgBzCv-fY8",
+    "artist": "Spanish Love Songs",
+    "title": "Good American",
+    "year": 2026,
+    "dur": 269
+   },
+   {
+    "id": "1znb3HysRJo",
+    "artist": "Tiny Voices",
+    "title": "A Reasonable Bully",
+    "year": 2024,
+    "dur": 278
+   },
+   {
+    "id": "2IQ_kt434Es",
+    "artist": "Joyce Manor",
+    "title": "Falling in Love Again",
+    "year": 2014,
+    "dur": 147
+   },
+   {
+    "id": "2Rs9dnR5B1k",
+    "artist": "Prince Daddy & the Hyena",
+    "title": "Shoelaces",
+    "year": 2022,
+    "dur": 230
+   },
+   {
+    "id": "2Zzuhl-JKvs",
+    "artist": "Teenage Wrist",
+    "title": "Sunshine",
+    "year": 2023,
+    "dur": 200
+   },
+   {
+    "id": "3UE0aluwQAI",
+    "artist": "Anxious",
+    "title": "Growing Up Song",
+    "year": 2022,
+    "dur": 234
+   },
+   {
+    "id": "3fQdcZtdcsA",
+    "artist": "Slaughter Beach, Dog",
+    "title": "Float Away",
+    "year": 2023,
+    "dur": 182
+   },
+   {
+    "id": "3hbcBrsUuz4",
+    "artist": "The Wonder Years",
+    "title": "Cigarettes & Saints",
+    "year": 2015,
+    "dur": 295
+   },
+   {
+    "id": "3iVrOOCYD80",
+    "artist": "PUP",
+    "title": "Kids",
+    "year": 2019,
+    "dur": 279
+   },
+   {
+    "id": "3l-rY1MByy0",
+    "artist": "Knuckle Puck",
+    "title": "No Good",
+    "year": 2014,
+    "dur": 207
+   },
+   {
+    "id": "3oMzfSQpp7U",
+    "artist": "Microwave",
+    "title": "Vomit",
+    "year": 2016,
+    "dur": 191
+   },
+   {
+    "id": "4-xExH_tpZk",
+    "artist": "Moose Blood",
+    "title": "Knuckles",
+    "year": 2016,
+    "dur": 222
+   },
+   {
+    "id": "4RDWojpvgSA",
+    "artist": "Weakened Friends",
+    "title": "Torn",
+    "year": 2025,
+    "dur": 230
+   },
+   {
+    "id": "4g9h5jKChSM",
+    "artist": "Summerbruise",
+    "title": "Van",
+    "year": 2025,
+    "dur": 177
+   },
+   {
+    "id": "4jPvFO3JUQw",
+    "artist": "Tiny Moving Parts",
+    "title": "Headache",
+    "year": 2016,
+    "dur": 223
+   },
+   {
+    "id": "51yb3yJfrj4",
+    "artist": "Dogleg",
+    "title": "Fox",
+    "year": 2019,
+    "dur": 196
+   },
+   {
+    "id": "59yeUE6bRlY",
+    "artist": "Boston Manor",
+    "title": "Trapped Nerve",
+    "year": 2015,
+    "dur": 207
+   },
+   {
+    "id": "5D7s5glNk8k",
+    "artist": "Joyce Manor",
+    "title": "Gotta Let It Go",
+    "year": 2022,
+    "dur": 113
+   },
+   {
+    "id": "5IL7XubNnlM",
+    "artist": "Turnover",
+    "title": "Plant Sugar",
+    "year": 2019,
+    "dur": 137
+   },
+   {
+    "id": "6c5xITzAhjw",
+    "artist": "Mom Jeans",
+    "title": "What's Up?",
+    "year": 2022,
+    "dur": 141
+   },
+   {
+    "id": "6nSlx8WtJxw",
+    "artist": "Summerbruise",
+    "title": "Never Bothered",
+    "year": 2025,
+    "dur": 200
+   },
+   {
+    "id": "6wL4NM2QOPw",
+    "artist": "Tigers Jaw",
+    "title": "Hesitation",
+    "year": 2021,
+    "dur": 163
+   },
+   {
+    "id": "6xjbCczE38w",
+    "artist": "Driveways",
+    "title": "Drop Dead",
+    "year": 2018,
+    "dur": 212
+   },
+   {
+    "id": "7KZy-1gcvfA",
+    "artist": "Summerbruise",
+    "title": "Man! I Feel Like a Dumbass!",
+    "year": 2025,
+    "dur": 155
+   },
+   {
+    "id": "7Piz6XtvHNs",
+    "artist": "Arm's Length",
+    "title": "Object Permanence",
+    "year": 2022,
+    "dur": 244
+   },
+   {
+    "id": "88PjELlPNaY",
+    "artist": "One Step Closer",
+    "title": "Leap Years",
+    "year": 2024,
+    "dur": 170
+   },
+   {
+    "id": "88rpkwkKST4",
+    "artist": "Tiny Voices",
+    "title": "The Treason of the Couch",
+    "year": 2023,
+    "dur": 187
+   },
+   {
+    "id": "8mJiIUdn5D0",
+    "artist": "Citizen",
+    "title": "Yellow Love",
+    "year": 2015,
+    "dur": 195
+   },
+   {
+    "id": "8n3Zt69FJFY",
+    "artist": "Joyce Manor",
+    "title": "Don't Try",
+    "year": 2022,
+    "dur": 99
+   },
+   {
+    "id": "8vzaVDAMFjs",
+    "artist": "Modern Baseball",
+    "title": "Rock Bottom",
+    "year": 2014,
+    "dur": 174
+   },
+   {
+    "id": "99bdqmGFohU",
+    "artist": "Tiny Voices",
+    "title": "The Ridge Gets Thinner",
+    "year": 2023,
+    "dur": 222
+   },
+   {
+    "id": "9CtK_Jx5_Gc",
+    "artist": "Bearings",
+    "title": "Aforementioned",
+    "year": 2018,
+    "dur": 206
+   },
+   {
+    "id": "9HClma0_zeI",
+    "artist": "Carly Cosgrove",
+    "title": "You Old Dog",
+    "year": 2024,
+    "dur": 202
+   },
+   {
+    "id": "9My6zxrlTm8",
+    "artist": "Saturdays at Your Place",
+    "title": "Forever",
+    "year": 2024,
+    "dur": 207
+   },
+   {
+    "id": "9XiuaoT0Zzg",
+    "artist": "Tigers Jaw",
+    "title": "Head Is Like a Sinking Stone",
+    "year": 2025,
+    "dur": 182
+   },
+   {
+    "id": "A_DpxqKrfDI",
+    "artist": "Macseal",
+    "title": "Cats",
+    "year": 2016,
+    "dur": 234
+   },
+   {
+    "id": "AopbOIH37gs",
+    "artist": "Foxing",
+    "title": "Slapstick",
+    "year": 2018,
+    "dur": 320
+   },
+   {
+    "id": "AzP7OJoMiqY",
+    "artist": "Origami Angel",
+    "title": "Doctor Whomst",
+    "year": 2019,
+    "dur": 183
+   },
+   {
+    "id": "Bb5iDKTf_ZU",
+    "artist": "Equipment",
+    "title": "Minnow",
+    "year": 2023,
+    "dur": 230
+   },
+   {
+    "id": "Bn-SQiIw3Uw",
+    "artist": "Joyce Manor",
+    "title": "Eighteen",
+    "year": 2016,
+    "dur": 126
+   },
+   {
+    "id": "Bpk9EJ3Cnkk",
+    "artist": "Riley!",
+    "title": "Keep Your Cool, Man",
+    "year": 2024,
+    "dur": 180
+   },
+   {
+    "id": "C1DqkNifDmI",
+    "artist": "Super American",
+    "title": "Hopefully Pitchfork Doesn't Hear This",
+    "year": 2024,
+    "dur": 146
+   },
+   {
+    "id": "CoeNaSxnyKM",
+    "artist": "Carly Cosgrove",
+    "title": "Munck",
+    "year": 2022,
+    "dur": 304
+   },
+   {
+    "id": "DBCTHyKwT94",
+    "artist": "Tigers Jaw",
+    "title": "New Detroit",
+    "year": 2021,
+    "dur": 170
+   },
+   {
+    "id": "DH5mQGSJQzE",
+    "artist": "Remo Drive",
+    "title": "Blue Ribbon",
+    "year": 2018,
+    "dur": 178
+   },
+   {
+    "id": "DKoYnPLfFCY",
+    "artist": "Macseal",
+    "title": "Golden Harbor",
+    "year": 2024,
+    "dur": 159
+   },
+   {
+    "id": "DYm1M_I8Qo4",
+    "artist": "The Wonder Years",
+    "title": "Passing Through a Screen Door",
+    "year": 2013,
+    "dur": 224
+   },
+   {
+    "id": "DdCvM1l2geo",
+    "artist": "Saturdays at Your Place",
+    "title": "Tarot Cards",
+    "year": 2023,
+    "dur": 181
+   },
+   {
+    "id": "Dv6DQliiHT8",
+    "artist": "Belmont",
+    "title": "By My Side",
+    "year": 2019,
+    "dur": 178
+   },
+   {
+    "id": "EJE6rU0iX5U",
+    "artist": "Glass Beach",
+    "title": "Orchids",
+    "year": 2019,
+    "dur": 273
+   },
+   {
+    "id": "EiI0FfciZfo",
+    "artist": "Origami Angel",
+    "title": "Dirty Mirror Selfie",
+    "year": 2024,
+    "dur": 422
+   },
+   {
+    "id": "EvZaZ0CINCM",
+    "artist": "Tiny Voices",
+    "title": "Minnesota? Wild.",
+    "year": 2023,
+    "dur": 259
+   },
+   {
+    "id": "F1IHmLrOQwE",
+    "artist": "Citizen",
+    "title": "How Does It Feel?",
+    "year": 2013,
+    "dur": 257
+   },
+   {
+    "id": "Ff3Lh1fVdrU",
+    "artist": "Basement",
+    "title": "Be Here Now",
+    "year": 2018,
+    "dur": 241
+   },
+   {
+    "id": "FmM4B5VSkMo",
+    "artist": "Joyce Manor",
+    "title": "Constant Headache",
+    "year": 2011,
+    "dur": 186
+   },
+   {
+    "id": "FrBIfkwOCaM",
+    "artist": "Ben Quad",
+    "title": "Painless",
+    "year": 2025,
+    "dur": 209
+   },
+   {
+    "id": "FsVAMSWobRo",
+    "artist": "Boston Manor",
+    "title": "Laika",
+    "year": 2016,
+    "dur": 196
+   },
+   {
+    "id": "Fty0D0B46Q0",
+    "artist": "Boston Manor",
+    "title": "Passenger",
+    "year": 2022,
+    "dur": 206
+   },
+   {
+    "id": "GQWLwROJ0Bg",
+    "artist": "Worst Party Ever",
+    "title": "All You Can Post Card",
+    "year": 2025,
+    "dur": 100
+   },
+   {
+    "id": "Gf3tpU4-P54",
+    "artist": "McCafferty",
+    "title": "Paper, Pencil, Copyright",
+    "year": 2018,
+    "dur": 208
+   },
+   {
+    "id": "HAHRW50kwx0",
+    "artist": "Ben Quad",
+    "title": "Your Face as an Effigy",
+    "year": 2024,
+    "dur": 168
+   },
+   {
+    "id": "HFs6-TbhlaI",
+    "artist": "Trash Boat",
+    "title": "Strangers",
+    "year": 2016,
+    "dur": 211
+   },
+   {
+    "id": "I4tY6KXrJG4",
+    "artist": "Sincere Engineer",
+    "title": "Trust Me",
+    "year": 2021,
+    "dur": 186
+   },
+   {
+    "id": "ICelcCbttD8",
+    "artist": "Sincere Engineer",
+    "title": "California King",
+    "year": 2023,
+    "dur": 233
+   },
+   {
+    "id": "INnKAK0OFTU",
+    "artist": "Stars Hollow",
+    "title": "With Weight",
+    "year": 2021,
+    "dur": 117
+   },
+   {
+    "id": "JNNMsAvbpz4",
+    "artist": "Heart Attack Man",
+    "title": "Loud & Clear",
+    "year": 2022,
+    "dur": 153
+   },
+   {
+    "id": "JS58Z3pbyjM",
+    "artist": "Saturdays at Your Place",
+    "title": "What Am I Supposed to Do?",
+    "year": 2025,
+    "dur": 182
+   },
+   {
+    "id": "JUpS2L-7RLg",
+    "artist": "Boston Manor",
+    "title": "Foxglove",
+    "year": 2022,
+    "dur": 252
+   },
+   {
+    "id": "JxFvAh2OKMs",
+    "artist": "Spanish Love Songs",
+    "title": "Losers",
+    "year": 2019,
+    "dur": 269
+   },
+   {
+    "id": "K1TOm_xdB30",
+    "artist": "Foxing",
+    "title": "Night Channels",
+    "year": 2015,
+    "dur": 678
+   },
+   {
+    "id": "K76phVDRuUs",
+    "artist": "Movements",
+    "title": "Lead Pipe",
+    "year": 2023,
+    "dur": 216
+   },
+   {
+    "id": "KECET96wVnM",
+    "artist": "Future Teens",
+    "title": "Adjust Failure",
+    "year": 2025,
+    "dur": 225
+   },
+   {
+    "id": "KLftX96X9MI",
+    "artist": "Action/Adventure",
+    "title": "Parachutes",
+    "year": 2018,
+    "dur": 252
+   },
+   {
+    "id": "KV4tJJsIh5M",
+    "artist": "Tigers Jaw",
+    "title": "Cat's Cradle",
+    "year": 2020,
+    "dur": 155
+   },
+   {
+    "id": "KY1d05K3hqI",
+    "artist": "Future Teens",
+    "title": "Unmade Bed",
+    "year": 2026,
+    "dur": 210
+   },
+   {
+    "id": "KeFitI50hwU",
+    "artist": "Macseal",
+    "title": "Lucky for Some",
+    "year": 2019,
+    "dur": 124
+   },
+   {
+    "id": "KrfueEvUpAs",
+    "artist": "Citizen",
+    "title": "The Summer",
+    "year": 2013,
+    "dur": 180
+   },
+   {
+    "id": "KuZg66Sup7A",
+    "artist": "Free Throw",
+    "title": "Down & Out",
+    "year": 2021,
+    "dur": 230
+   },
+   {
+    "id": "Ld88m2jLhwY",
+    "artist": "Moose Blood",
+    "title": "Gum",
+    "year": 2014,
+    "dur": 191
+   },
+   {
+    "id": "LnkvOC82BQc",
+    "artist": "Riley!",
+    "title": "It's All Downhill from Here",
+    "year": 2021,
+    "dur": 224
+   },
+   {
+    "id": "LpRjKEdW1mw",
+    "artist": "Boston Manor",
+    "title": "Lead Feet",
+    "year": 2016,
+    "dur": 218
+   },
+   {
+    "id": "LtZwvC-eWdM",
+    "artist": "Foxing",
+    "title": "Go Down Together",
+    "year": 2021,
+    "dur": 210
+   },
+   {
+    "id": "MJXGscQdKyQ",
+    "artist": "Modern Baseball",
+    "title": "Wedding Singer",
+    "year": 2016,
+    "dur": 263
+   },
+   {
+    "id": "MbrUzJlTffs",
+    "artist": "Modern Baseball",
+    "title": "Your Graduation",
+    "year": 2014,
+    "dur": 185
+   },
+   {
+    "id": "MpGbko4PluQ",
+    "artist": "Arm's Length",
+    "title": "Funny Face",
+    "year": 2025,
+    "dur": 219
+   },
+   {
+    "id": "MtfepBHiCxA",
+    "artist": "Driveways",
+    "title": "Side Mirror",
+    "year": 2016,
+    "dur": 147
+   },
+   {
+    "id": "NLigcz6ynRs",
+    "artist": "Citizen",
+    "title": "Black and Red",
+    "year": 2021,
+    "dur": 177
+   },
+   {
+    "id": "NqowVWu_4f0",
+    "artist": "Sorority Noise",
+    "title": "No Halo",
+    "year": 2017,
+    "dur": 186
+   },
+   {
+    "id": "NvywbZka82U",
+    "artist": "Just Friends",
+    "title": "Sizzle",
+    "year": 2021,
+    "dur": 127
+   },
+   {
+    "id": "Ny0BJfwXEcc",
+    "artist": "Joyce Manor",
+    "title": "Last You Heard of Me",
+    "year": 2016,
+    "dur": 209
+   },
+   {
+    "id": "O7FCxJ61DDY",
+    "artist": "Basement",
+    "title": "Aquasun",
+    "year": 2016,
+    "dur": 216
+   },
+   {
+    "id": "O8LQwpBonkM",
+    "artist": "Mom Jeans",
+    "title": "Graduating Life",
+    "year": 2022,
+    "dur": 156
+   },
+   {
+    "id": "OEj0p6OyrTQ",
+    "artist": "Tiny Moving Parts",
+    "title": "Applause",
+    "year": 2018,
+    "dur": 215
+   },
+   {
+    "id": "OjfpS-_dfbU",
+    "artist": "Driveways",
+    "title": "Skeletons",
+    "year": 2019,
+    "dur": 167
+   },
+   {
+    "id": "P-v1KfCKVj0",
+    "artist": "The World Is a Beautiful Place & I Am No Longer Afraid to Die",
+    "title": "Gram",
+    "year": 2017,
+    "dur": 229
+   },
+   {
+    "id": "PLK_WjFzU0Y",
+    "artist": "Riley!",
+    "title": "73 Summers",
+    "year": 2026,
+    "dur": 190
+   },
+   {
+    "id": "PedACuLiMxU",
+    "artist": "Movements",
+    "title": "Daylily",
+    "year": 2017,
+    "dur": 209
+   },
+   {
+    "id": "QEG2ChDQ_Lo",
+    "artist": "Joyce Manor",
+    "title": "I Used to Go to This Bar",
+    "year": 2026,
+    "dur": 132
+   },
+   {
+    "id": "Q_QATLNC6JA",
+    "artist": "Pool Kids",
+    "title": "$5 Subtweet",
+    "year": 2018,
+    "dur": 143
+   },
+   {
+    "id": "QoqTv3YddT4",
+    "artist": "Weakened Friends",
+    "title": "Smoke and Mirrors",
+    "year": 2025,
+    "dur": 186
+   },
+   {
+    "id": "R-PdZo_Xy4Q",
+    "artist": "Knuckle Puck",
+    "title": "True Contrite",
+    "year": 2015,
+    "dur": 296
+   },
+   {
+    "id": "R5QKgSmVWYk",
+    "artist": "Mom Jeans",
+    "title": "Circus Clown",
+    "year": 2022,
+    "dur": 152
+   },
+   {
+    "id": "RJOaLix7juM",
+    "artist": "Trash Boat",
+    "title": "Shade",
+    "year": 2018,
+    "dur": 205
+   },
+   {
+    "id": "Rw85yLl0Rk8",
+    "artist": "Boston Manor",
+    "title": "Halo",
+    "year": 2018,
+    "dur": 224
+   },
+   {
+    "id": "SE41j8h6P4g",
+    "artist": "Title Fight",
+    "title": "Shed",
+    "year": 2011,
+    "dur": 143
+   },
+   {
+    "id": "Sova3Mzl4UY",
+    "artist": "Saturdays at Your Place",
+    "title": "Pourover",
+    "year": 2023,
+    "dur": 148
+   },
+   {
+    "id": "SreZW6B4gi4",
+    "artist": "The Wonder Years",
+    "title": "Cardinals",
+    "year": 2015,
+    "dur": 211
+   },
+   {
+    "id": "T9BQBYwvljA",
+    "artist": "Tiny Moving Parts",
+    "title": "Medicine",
+    "year": 2019,
+    "dur": 191
+   },
+   {
+    "id": "TUiBE22OApA",
+    "artist": "Koyo",
+    "title": "You're on the List (Minus One)",
+    "year": 2023,
+    "dur": 200
+   },
+   {
+    "id": "TeL6X0xhD5E",
+    "artist": "Real Friends",
+    "title": "Waiting Room",
+    "year": 2024,
+    "dur": 214
+   },
+   {
+    "id": "TeVYgjYYxBc",
+    "artist": "Superheaven",
+    "title": "I've Been Bored",
+    "year": 2015,
+    "dur": 202
+   },
+   {
+    "id": "TkASFXeAafU",
+    "artist": "Turnover",
+    "title": "New Scream",
+    "year": 2015,
+    "dur": 261
+   },
+   {
+    "id": "Tu9KgGqXDyw",
+    "artist": "Title Fight",
+    "title": "Head in the Ceiling Fan",
+    "year": 2012,
+    "dur": 213
+   },
+   {
+    "id": "UuNWDRq9PEg",
+    "artist": "Hot Mulligan",
+    "title": "Decay",
+    "year": 2025,
+    "dur": 239
+   },
+   {
+    "id": "UxXh3Hguljw",
+    "artist": "Cliffdiver",
+    "title": "Dayz Gone",
+    "year": 2024,
+    "dur": 211
+   },
+   {
+    "id": "VB3Y42CU2RY",
+    "artist": "Jeff Rosenstock",
+    "title": "All This Useless Energy",
+    "year": 2018,
+    "dur": 204
+   },
+   {
+    "id": "VBllNOz2rhg",
+    "artist": "Balance and Composure",
+    "title": "Quake",
+    "year": 2011,
+    "dur": 258
+   },
+   {
+    "id": "VCnBJiVXZyo",
+    "artist": "Retirement Party",
+    "title": "Compensation",
+    "year": 2020,
+    "dur": 162
+   },
+   {
+    "id": "VaTGDIXnlMQ",
+    "artist": "Sincere Engineer",
+    "title": "Landline",
+    "year": 2023,
+    "dur": 179
+   },
+   {
+    "id": "VhGKeCyh-_w",
+    "artist": "Driveways",
+    "title": "There for a Reason",
+    "year": 2019,
+    "dur": 193
+   },
+   {
+    "id": "WXGOwsz85Sg",
+    "artist": "Home Is Where",
+    "title": "Yes! Yes! A Thousand Times Yes!",
+    "year": 2023,
+    "dur": 361
+   },
+   {
+    "id": "WePwQ11UZhw",
+    "artist": "Super American",
+    "title": "Hands Down Olivia",
+    "year": 2018,
+    "dur": 156
+   },
+   {
+    "id": "X0V6cHdbCfc",
+    "artist": "Driveways",
+    "title": "Obsession",
+    "year": 2021,
+    "dur": 207
+   },
+   {
+    "id": "XsWpO6fSzkY",
+    "artist": "Hot Mulligan",
+    "title": "Fly Move (The Whole Time)",
+    "year": 2024,
+    "dur": 192
+   },
+   {
+    "id": "YJRGAcu2fb8",
+    "artist": "Title Fight",
+    "title": "Chlorine",
+    "year": 2015,
+    "dur": 189
+   },
+   {
+    "id": "YOJ2346dG1Y",
+    "artist": "The Front Bottoms",
+    "title": "Voodoo Magic",
+    "year": 2021,
+    "dur": 168
+   },
+   {
+    "id": "YOpFXulS2EE",
+    "artist": "Tiny Moving Parts",
+    "title": "Feel Alive",
+    "year": 2018,
+    "dur": 212
+   },
+   {
+    "id": "YuW1sfeNFy8",
+    "artist": "Free Throw",
+    "title": "Randy, I Am the Liquor",
+    "year": 2017,
+    "dur": 226
+   },
+   {
+    "id": "Yv6Wm1wDP74",
+    "artist": "Arm's Length",
+    "title": "Garamond",
+    "year": 2021,
+    "dur": 201
+   },
+   {
+    "id": "ZKIy8oH8Wx8",
+    "artist": "Prince Daddy & the Hyena",
+    "title": "I Forgot to Take My Meds Today",
+    "year": 2016,
+    "dur": 149
+   },
+   {
+    "id": "ZQsuR-wZfsE",
+    "artist": "Cliffdiver",
+    "title": "Who Let the Hawgz Out?",
+    "year": 2022,
+    "dur": 222
+   },
+   {
+    "id": "ZevkADNUU3I",
+    "artist": "Weakened Friends",
+    "title": "Quitter",
+    "year": 2021,
+    "dur": 217
+   },
+   {
+    "id": "Znj7l0JAcig",
+    "artist": "Carpool",
+    "title": "Can We Just Get High?",
+    "year": 2023,
+    "dur": 204
+   },
+   {
+    "id": "Zy6lqgpZP5A",
+    "artist": "Carly Cosgrove",
+    "title": "The Great Doheny",
+    "year": 2022,
+    "dur": 194
+   },
+   {
+    "id": "_V0XSZMY8aM",
+    "artist": "La Dispute",
+    "title": "Footsteps at the Pond",
+    "year": 2019,
+    "dur": 208
+   },
+   {
+    "id": "aC5vsqixGMc",
+    "artist": "Retirement Party",
+    "title": "Runaway Dog",
+    "year": 2020,
+    "dur": 243
+   },
+   {
+    "id": "aU7hNbcym4o",
+    "artist": "Tigers Jaw",
+    "title": "Lemon Mouth",
+    "year": 2020,
+    "dur": 189
+   },
+   {
+    "id": "aZ9PD6OaJbI",
+    "artist": "Tiny Moving Parts",
+    "title": "Always Focused",
+    "year": 2014,
+    "dur": 181
+   },
+   {
+    "id": "aa3Afg3fzAQ",
+    "artist": "PUP",
+    "title": "Sleep in the Heat",
+    "year": 2016,
+    "dur": 220
+   },
+   {
+    "id": "afg4NxQacvY",
+    "artist": "Jeff Rosenstock",
+    "title": "Melba",
+    "year": 2018,
+    "dur": 184
+   },
+   {
+    "id": "ayB8Whgkg_E",
+    "artist": "Pool Kids",
+    "title": "Arm's Length",
+    "year": 2022,
+    "dur": 249
+   },
+   {
+    "id": "b2T0tt5oQcU",
+    "artist": "Tigers Jaw",
+    "title": "Window",
+    "year": 2017,
+    "dur": 255
+   },
+   {
+    "id": "b5ikdSN0V3s",
+    "artist": "Prince Daddy & the Hyena",
+    "title": "Lauren (Track 2)",
+    "year": 2019,
+    "dur": 214
+   },
+   {
+    "id": "b7OGvulBkuo",
+    "artist": "Turnover",
+    "title": "Super Natural",
+    "year": 2017,
+    "dur": 267
+   },
+   {
+    "id": "b7XeDrlStMc",
+    "artist": "Into It. Over It.",
+    "title": "No Amount of Sound",
+    "year": 2013,
+    "dur": 226
+   },
+   {
+    "id": "bj7LFuIjC2U",
+    "artist": "Cliffdiver",
+    "title": "IKEA Strikes Back",
+    "year": 2022,
+    "dur": 227
+   },
+   {
+    "id": "bxNRTJgoZgI",
+    "artist": "Tiny Voices",
+    "title": "Backseat Therapist",
+    "year": 2025,
+    "dur": 278
+   },
+   {
+    "id": "ccIyBeLEjGM",
+    "artist": "The Wonder Years",
+    "title": "Sister Cities",
+    "year": 2018,
+    "dur": 218
+   },
+   {
+    "id": "cpS7FeAIs6g",
+    "artist": "Koyo",
+    "title": "Ten Digits Away",
+    "year": 2022,
+    "dur": 210
+   },
+   {
+    "id": "cv3JDZngzVg",
+    "artist": "Tigers Jaw",
+    "title": "Breezer",
+    "year": 2026,
+    "dur": 214
+   },
+   {
+    "id": "cwOKCrlgTZs",
+    "artist": "Free Throw",
+    "title": "MissingNo.",
+    "year": 2026,
+    "dur": 193
+   },
+   {
+    "id": "d2X-BHvlcTE",
+    "artist": "Carly Cosgrove",
+    "title": "What Are You, a Cop?",
+    "year": 2024,
+    "dur": 252
+   },
+   {
+    "id": "d34G0ZkJsqw",
+    "artist": "Turnover",
+    "title": "Most of the Time",
+    "year": 2013,
+    "dur": 250
+   },
+   {
+    "id": "dAGcWrgYY9c",
+    "artist": "Knuckle Puck",
+    "title": "Disdain",
+    "year": 2015,
+    "dur": 161
+   },
+   {
+    "id": "ddbpZ1d3so0",
+    "artist": "Carpool",
+    "title": "Open Container Blues",
+    "year": 2024,
+    "dur": 334
+   },
+   {
+    "id": "due-qiswArQ",
+    "artist": "Jeff Rosenstock",
+    "title": "9/10",
+    "year": 2018,
+    "dur": 213
+   },
+   {
+    "id": "dyXT6dgEHuM",
+    "artist": "Free Throw",
+    "title": "The Corner's Dilemma",
+    "year": 2019,
+    "dur": 208
+   },
+   {
+    "id": "ecE4ytbuiVA",
+    "artist": "Tigers Jaw",
+    "title": "June",
+    "year": 2017,
+    "dur": 211
+   },
+   {
+    "id": "efg3kI4xAXY",
+    "artist": "The Wonder Years",
+    "title": "Summer Clothes",
+    "year": 2022,
+    "dur": 247
+   },
+   {
+    "id": "evXVYwROlp8",
+    "artist": "Cliffdiver",
+    "title": "New Vegas Bomb",
+    "year": 2022,
+    "dur": 180
+   },
+   {
+    "id": "f-oyCXuqFlk",
+    "artist": "Knuckle Puck",
+    "title": "Want Me Around",
+    "year": 2017,
+    "dur": 214
+   },
+   {
+    "id": "fablzPZTJiw",
+    "artist": "Foxing",
+    "title": "Rory",
+    "year": 2013,
+    "dur": 232
+   },
+   {
+    "id": "frciW7xsQMw",
+    "artist": "Tigers Jaw",
+    "title": "Escape Plan",
+    "year": 2017,
+    "dur": 242
+   },
+   {
+    "id": "gBgzA74TLEg",
+    "artist": "Joyce Manor",
+    "title": "Silly Games",
+    "year": 2018,
+    "dur": 156
+   },
+   {
+    "id": "gatGb2tvGLE",
+    "artist": "Oso Oso",
+    "title": "Basking in the Glow",
+    "year": 2019,
+    "dur": 244
+   },
+   {
+    "id": "glYcr99Grkg",
+    "artist": "Movements",
+    "title": "Tightrope",
+    "year": 2023,
+    "dur": 280
+   },
+   {
+    "id": "gmV1bPRW2eU",
+    "artist": "Free Throw",
+    "title": "This Is Fine.",
+    "year": 2023,
+    "dur": 212
+   },
+   {
+    "id": "gs7CWDUtuws",
+    "artist": "Can't Swim",
+    "title": "We Won't Sleep",
+    "year": 2017,
+    "dur": 163
+   },
+   {
+    "id": "h62vHfHFUtU",
+    "artist": "Knuckle Puck",
+    "title": "You & I",
+    "year": 2023,
+    "dur": 223
+   },
+   {
+    "id": "hZtHMd0nAK4",
+    "artist": "The Front Bottoms",
+    "title": "Outlook",
+    "year": 2023,
+    "dur": 231
+   },
+   {
+    "id": "hqjzBSq1DDc",
+    "artist": "Ben Quad",
+    "title": "Would You Tell Picasso to Sell His Guitars?",
+    "year": 2022,
+    "dur": 206
+   },
+   {
+    "id": "hymslXaMw70",
+    "artist": "Driveways",
+    "title": "Damage Control",
+    "year": 2017,
+    "dur": 208
+   },
+   {
+    "id": "i3D0tMQxLo4",
+    "artist": "The World Is a Beautiful Place & I Am No Longer Afraid to Die",
+    "title": "I Can Be Afraid of Anything",
+    "year": 2015,
+    "dur": 419
+   },
+   {
+    "id": "i4mBJ7Dx-BU",
+    "artist": "The Front Bottoms",
+    "title": "Raining",
+    "year": 2017,
+    "dur": 189
+   },
+   {
+    "id": "iVuB1ZASrGw",
+    "artist": "PUP",
+    "title": "DVP",
+    "year": 2016,
+    "dur": 148
+   },
+   {
+    "id": "isof4t4k1So",
+    "artist": "Sincere Engineer",
+    "title": "Fireplace",
+    "year": 2023,
+    "dur": 193
+   },
+   {
+    "id": "j2WOLKYL5bA",
+    "artist": "Driveways",
+    "title": "Fifteen over Five",
+    "year": 2020,
+    "dur": 155
+   },
+   {
+    "id": "jCuhb-RlbGk",
+    "artist": "Joyce Manor",
+    "title": "Catalina Fight Song",
+    "year": 2014,
+    "dur": 63
+   },
+   {
+    "id": "jd4Q_j42cpg",
+    "artist": "Movements",
+    "title": "Colorblind",
+    "year": 2017,
+    "dur": 237
+   },
+   {
+    "id": "kyqMKNCJAaA",
+    "artist": "Mom Jeans",
+    "title": "White Trash Millionaire",
+    "year": 2022,
+    "dur": 177
+   },
+   {
+    "id": "l-9KBFvxKzE",
+    "artist": "Citizen",
+    "title": "Jet",
+    "year": 2017,
+    "dur": 224
+   },
+   {
+    "id": "lhhJ1P4tPlc",
+    "artist": "Real Friends",
+    "title": "Nervous Wreck",
+    "year": 2021,
+    "dur": 163
+   },
+   {
+    "id": "m71t00tUIEM",
+    "artist": "Pool Kids",
+    "title": "That's Physics, Baby",
+    "year": 2022,
+    "dur": 263
+   },
+   {
+    "id": "m90lpXj8gDk",
+    "artist": "Spanish Love Songs",
+    "title": "Doom Tripping",
+    "year": 2026,
+    "dur": 254
+   },
+   {
+    "id": "mD0BLLigDw0",
+    "artist": "Heart Attack Man",
+    "title": "Spit",
+    "year": 2025,
+    "dur": 146
+   },
+   {
+    "id": "mVg0lBtzgQQ",
+    "artist": "The World Is a Beautiful Place & I Am No Longer Afraid to Die",
+    "title": "January 10th, 2014",
+    "year": 2015,
+    "dur": 340
+   },
+   {
+    "id": "mxat0Y-l59g",
+    "artist": "Tigers Jaw",
+    "title": "Hum",
+    "year": 2014,
+    "dur": 192
+   },
+   {
+    "id": "nPxxn_Jpv_0",
+    "artist": "Weakened Friends",
+    "title": "Awkward",
+    "year": 2023,
+    "dur": 167
+   },
+   {
+    "id": "nVKzdqvfjO8",
+    "artist": "Movements",
+    "title": "Full Circle",
+    "year": 2018,
+    "dur": 204
+   },
+   {
+    "id": "nn7Hq_XFIj8",
+    "artist": "Koyo",
+    "title": "I Might Not Get Through All of This",
+    "year": 2024,
+    "dur": 241
+   },
+   {
+    "id": "nuYUQr9e4IM",
+    "artist": "Belmont",
+    "title": "Pushing Daisies",
+    "year": 2018,
+    "dur": 168
+   },
+   {
+    "id": "nuchmmelKok",
+    "artist": "Ben Quad",
+    "title": "Joan of Hill",
+    "year": 2022,
+    "dur": 256
+   },
+   {
+    "id": "o88Q0wKgo0Q",
+    "artist": "Can't Swim",
+    "title": "No Backbone",
+    "year": 2024,
+    "dur": 152
+   },
+   {
+    "id": "okkooxUgtW0",
+    "artist": "Hot Mulligan",
+    "title": "And a Big Load",
+    "year": 2025,
+    "dur": 225
+   },
+   {
+    "id": "p7QNHphZtJM",
+    "artist": "Mom Jeans",
+    "title": "40 Hands",
+    "year": 2023,
+    "dur": 269
+   },
+   {
+    "id": "pUXYKeIN_gE",
+    "artist": "Jeff Rosenstock",
+    "title": "Scram!",
+    "year": 2020,
+    "dur": 171
+   },
+   {
+    "id": "pw7Tg8ULH4E",
+    "artist": "Heart Attack Man",
+    "title": "Burn Down the Mall",
+    "year": 2017,
+    "dur": 176
+   },
+   {
+    "id": "qVsVmxMdvkk",
+    "artist": "Weakened Friends",
+    "title": "Main Bitch",
+    "year": 2016,
+    "dur": 132
+   },
+   {
+    "id": "qfe8NvYSPmY",
+    "artist": "Holding Absence",
+    "title": "Afterlife",
+    "year": 2020,
+    "dur": 230
+   },
+   {
+    "id": "qn_jePJTIRk",
+    "artist": "Tiny Moving Parts",
+    "title": "Caution",
+    "year": 2018,
+    "dur": 209
+   },
+   {
+    "id": "qq277u8rr0g",
+    "artist": "The Front Bottoms",
+    "title": "Montgomery Forever",
+    "year": 2020,
+    "dur": 278
+   },
+   {
+    "id": "qsQgB8LhyMg",
+    "artist": "Turnover",
+    "title": "Much After Feeling",
+    "year": 2019,
+    "dur": 238
+   },
+   {
+    "id": "qwblBKgu5Z8",
+    "artist": "Movements",
+    "title": "Killing Time",
+    "year": 2023,
+    "dur": 233
+   },
+   {
+    "id": "rYc_wtSV-Wc",
+    "artist": "Foxing",
+    "title": "The Medic",
+    "year": 2013,
+    "dur": 203
+   },
+   {
+    "id": "sYwm2yFXWg8",
+    "artist": "Glass Beach",
+    "title": "Coelacanth",
+    "year": 2024,
+    "dur": 405
+   },
+   {
+    "id": "siDhacKVxdE",
+    "artist": "Superheaven",
+    "title": "Stare at the Void",
+    "year": 2025,
+    "dur": 246
+   },
+   {
+    "id": "slrSkLX2s_U",
+    "artist": "Mom Jeans",
+    "title": "Crybaby (On the Phone)",
+    "year": 2022,
+    "dur": 181
+   },
+   {
+    "id": "ssZzBewTRJg",
+    "artist": "Bearings",
+    "title": "Indecision",
+    "year": 2015,
+    "dur": 172
+   },
+   {
+    "id": "tQoRslFa9jc",
+    "artist": "Belmont",
+    "title": "Hollowed Out",
+    "year": 2018,
+    "dur": 184
+   },
+   {
+    "id": "tcV8J-TxRzc",
+    "artist": "Anxious",
+    "title": "In April",
+    "year": 2021,
+    "dur": 207
+   },
+   {
+    "id": "tjMaZnGWeQY",
+    "artist": "Knuckle Puck",
+    "title": "Pretense",
+    "year": 2015,
+    "dur": 218
+   },
+   {
+    "id": "trcz8_Biasc",
+    "artist": "Driveways",
+    "title": "Are You Afraid of the Dark?",
+    "year": 2021,
+    "dur": 233
+   },
+   {
+    "id": "vLuXRvZbcPE",
+    "artist": "Hot Mulligan",
+    "title": "Gans Media Retro Games",
+    "year": 2023,
+    "dur": 220
+   },
+   {
+    "id": "vZRooUoFkds",
+    "artist": "One Step Closer",
+    "title": "Pringle Street",
+    "year": 2021,
+    "dur": 184
+   },
+   {
+    "id": "vgBPrBtLMXc",
+    "artist": "Balance and Composure",
+    "title": "Savior Mode",
+    "year": 2023,
+    "dur": 289
+   },
+   {
+    "id": "voVL8Ey-CiI",
+    "artist": "Superheaven",
+    "title": "Cruel Times",
+    "year": 2025,
+    "dur": 181
+   },
+   {
+    "id": "vzHNVRmsgpM",
+    "artist": "Saturdays at Your Place",
+    "title": "Waste Away",
+    "year": 2025,
+    "dur": 189
+   },
+   {
+    "id": "w9bJOE__K4g",
+    "artist": "Saturdays at Your Place",
+    "title": "Cross My Heart",
+    "year": 2025,
+    "dur": 103
+   },
+   {
+    "id": "wE3XhaY4dO4",
+    "artist": "Oso Oso",
+    "title": "The View",
+    "year": 2019,
+    "dur": 201
+   },
+   {
+    "id": "wQ1sDUEXF3A",
+    "artist": "Saturdays at Your Place",
+    "title": "Future",
+    "year": 2023,
+    "dur": 181
+   },
+   {
+    "id": "wkdoATNbEWk",
+    "artist": "Real Friends",
+    "title": "Me First",
+    "year": 2018,
+    "dur": 204
+   },
+   {
+    "id": "wmAN0R2TPrY",
+    "artist": "Origami Angel",
+    "title": "Wretched Trajectory",
+    "year": 2024,
+    "dur": 248
+   },
+   {
+    "id": "x20fHtR4KYE",
+    "artist": "Glass Beach",
+    "title": "Calico",
+    "year": 2019,
+    "dur": 194
+   },
+   {
+    "id": "xYGFen7Mhog",
+    "artist": "Tigers Jaw",
+    "title": "Primary Colors",
+    "year": 2026,
+    "dur": 216
+   },
+   {
+    "id": "xxGv-JdWRWU",
+    "artist": "Jeff Rosenstock",
+    "title": "Liked U Better",
+    "year": 2023,
+    "dur": 183
+   },
+   {
+    "id": "y8vJxLjnhBw",
+    "artist": "Jeff Rosenstock",
+    "title": "Doubt",
+    "year": 2023,
+    "dur": 269
+   },
+   {
+    "id": "z-LacaR40jg",
+    "artist": "Hot Mulligan",
+    "title": "It Smells Like Fudge Axe in Here",
+    "year": 2025,
+    "dur": 303
+   },
+   {
+    "id": "z-OEBWKMlOw",
+    "artist": "Future Teens",
+    "title": "Frequent Crier",
+    "year": 2019,
+    "dur": 189
+   },
+   {
+    "id": "z-ZfmSfOduY",
+    "artist": "The World Is a Beautiful Place & I Am No Longer Afraid to Die",
+    "title": "Dissolving",
+    "year": 2025,
+    "dur": 213
+   },
+   {
+    "id": "zSjTpcSxgjQ",
+    "artist": "La Dispute",
+    "title": "For Mayor in Splitsville",
+    "year": 2014,
+    "dur": 214
+   },
+   {
+    "id": "zlA1ZN2V1SY",
+    "artist": "Weakened Friends",
+    "title": "Tough Luck (Bleed Me Out)",
+    "year": 2025,
+    "dur": 166
+   },
+   {
+    "id": "zmm16dyqU2g",
+    "artist": "La Dispute",
+    "title": "Woman (In Mirror)",
+    "year": 2014,
+    "dur": 216
+   },
+   {
+    "id": "zrfWIdvAjKE",
+    "artist": "Have Mercy",
+    "title": "Two Years",
+    "year": 2014,
+    "dur": 245
    }
   ]
  },
@@ -3779,6 +9083,13 @@ export const channels = [
     "dur": 237
    },
    {
+    "id": "5haUDLGriEM",
+    "artist": "Celldweller",
+    "title": "Switchback",
+    "year": 2003,
+    "dur": 277
+   },
+   {
     "id": "6EefPcht54c",
     "artist": "Marilyn Manson",
     "title": "I Don't Like the Drugs (But the Drugs Like Me)",
@@ -3791,6 +9102,27 @@ export const channels = [
     "title": "Breathe",
     "year": 1996,
     "dur": 239
+   },
+   {
+    "id": "6zpvlMp04D0",
+    "artist": "Tool",
+    "title": "Stinkfist",
+    "year": 1996,
+    "dur": 314
+   },
+   {
+    "id": "B0AX81gv5aM",
+    "artist": "Mindless Self Indulgence",
+    "title": "Shut Me Up",
+    "year": 2005,
+    "dur": 194
+   },
+   {
+    "id": "BPNmc71b7iE",
+    "artist": "IAMX",
+    "title": "Spit It Out",
+    "year": 2006,
+    "dur": 223
    },
    {
     "id": "BlVcdXowPvQ",
@@ -3819,6 +9151,13 @@ export const channels = [
     "title": "Cars",
     "year": 1999,
     "dur": 201
+   },
+   {
+    "id": "DC5HXFnUlpE",
+    "artist": "IAMX",
+    "title": "My Secret Friend",
+    "year": 2009,
+    "dur": 258
    },
    {
     "id": "Dv6Th7kJ64Q",
@@ -3856,6 +9195,13 @@ export const channels = [
     "dur": 303
    },
    {
+    "id": "Glu9wA4HjE0",
+    "artist": "Laibach",
+    "title": "Tanz mit Laibach",
+    "year": 2003,
+    "dur": 225
+   },
+   {
     "id": "GrC_yuzO-Ss",
     "artist": "Depeche Mode",
     "title": "Walking in My Shoes",
@@ -3868,6 +9214,13 @@ export const channels = [
     "title": "Haifisch",
     "year": 2010,
     "dur": 270
+   },
+   {
+    "id": "Im3JzxlatUs",
+    "artist": "Gary Numan",
+    "title": "Cars",
+    "year": 1979,
+    "dur": 229
    },
    {
     "id": "IsvfofcIE1Q",
@@ -3940,6 +9293,13 @@ export const channels = [
     "dur": 235
    },
    {
+    "id": "QywKQkFge78",
+    "artist": "HEALTH",
+    "title": "Hateful",
+    "year": 2022,
+    "dur": 243
+   },
+   {
     "id": "THNEolxBmso",
     "artist": "Marilyn Manson",
     "title": "Long Hard Road Out of Hell",
@@ -3954,11 +9314,25 @@ export const channels = [
     "dur": 272
    },
    {
+    "id": "UNEDa3Hqnic",
+    "artist": "Prong",
+    "title": "Snap Your Fingers, Snap Your Neck",
+    "year": 1994,
+    "dur": 263
+   },
+   {
     "id": "Uq_REsvdCg0",
     "artist": "Filter",
     "title": "Welcome to the Fold",
     "year": 1999,
     "dur": 296
+   },
+   {
+    "id": "UrfFHzqGBZI",
+    "artist": "Peter Murphy",
+    "title": "Cuts You Up",
+    "year": 1990,
+    "dur": 254
    },
    {
     "id": "V7GCrTFCXYo",
@@ -3989,11 +9363,32 @@ export const channels = [
     "dur": 282
    },
    {
+    "id": "XiMrrleH_hI",
+    "artist": "Underworld",
+    "title": "Born Slippy .NUXX",
+    "year": 1996,
+    "dur": 267
+   },
+   {
+    "id": "YTjgRGpF9P0",
+    "artist": "Front Line Assembly",
+    "title": "Mindphaser",
+    "year": 1992,
+    "dur": 402
+   },
+   {
     "id": "Ypkv0HeUvTc",
     "artist": "Marilyn Manson",
     "title": "The Beautiful People",
     "year": 1996,
     "dur": 226
+   },
+   {
+    "id": "Z8S0_DppB14",
+    "artist": "Gravity Kills",
+    "title": "Guilty",
+    "year": 1996,
+    "dur": 273
    },
    {
     "id": "ZkW-K5RQdzo",
@@ -4031,6 +9426,13 @@ export const channels = [
     "dur": 271
    },
    {
+    "id": "dL381E4mhHY",
+    "artist": "Front Line Assembly",
+    "title": "Millennium",
+    "year": 1994,
+    "dur": 269
+   },
+   {
     "id": "dhh21crSohs",
     "artist": "Nine Inch Nails",
     "title": "Hurt",
@@ -4045,11 +9447,32 @@ export const channels = [
     "dur": 312
    },
    {
+    "id": "fJlDyRbUtxI",
+    "artist": "Poppy",
+    "title": "Bloodmoney",
+    "year": 2019,
+    "dur": 182
+   },
+   {
     "id": "fLm9mhh7gvg",
     "artist": "Skinny Puppy",
     "title": "Testure",
     "year": 1989,
     "dur": 270
+   },
+   {
+    "id": "fnayvmyploE",
+    "artist": "Powerman 5000",
+    "title": "Bombshell",
+    "year": 2001,
+    "dur": 220
+   },
+   {
+    "id": "gGH_16SICL0",
+    "artist": "Siouxsie and the Banshees",
+    "title": "Peek-a-Boo",
+    "year": 1988,
+    "dur": 194
    },
    {
     "id": "gNdnVVHfseA",
@@ -4073,6 +9496,13 @@ export const channels = [
     "dur": 271
    },
    {
+    "id": "jPeheoBa2_Y",
+    "artist": "Björk",
+    "title": "Army of Me",
+    "year": 1995,
+    "dur": 266
+   },
+   {
     "id": "kuoFiIFkdAA",
     "artist": "Nine Inch Nails",
     "title": "Wish",
@@ -4080,11 +9510,25 @@ export const channels = [
     "dur": 224
    },
    {
+    "id": "lYIsZr9L_rM",
+    "artist": "3TEETH",
+    "title": "Pumped Up Kicks",
+    "year": 2018,
+    "dur": 271
+   },
+   {
     "id": "mdwZV4Y95Nw",
     "artist": "Marilyn Manson",
     "title": "mOBSCENE",
     "year": 2003,
     "dur": 231
+   },
+   {
+    "id": "mlgdJjqFfjg",
+    "artist": "KMFDM",
+    "title": "Juke Joint Jezebel",
+    "year": 1995,
+    "dur": 257
    },
    {
     "id": "mui0sj-kxLY",
@@ -4113,6 +9557,13 @@ export const channels = [
     "title": "Hey Man Nice Shot",
     "year": 1995,
     "dur": 262
+   },
+   {
+    "id": "p5NX1FC-7-w",
+    "artist": "The Chemical Brothers",
+    "title": "Setting Sun",
+    "year": 1996,
+    "dur": 238
    },
    {
     "id": "qSsRt_1l740",
@@ -4169,6 +9620,13 @@ export const channels = [
     "title": "Firestarter",
     "year": 1996,
     "dur": 225
+   },
+   {
+    "id": "wsOHvP1XnRg",
+    "artist": "Siouxsie and the Banshees",
+    "title": "Cities in Dust",
+    "year": 1985,
+    "dur": 245
    },
    {
     "id": "x1U1Ue_5kq8",
@@ -6588,6 +12046,13 @@ export const channels = [
     "title": "Informer",
     "year": 1992,
     "dur": 245
+   },
+   {
+    "id": "Ug3d4KkHmI4",
+    "artist": "SR-71",
+    "title": "Right Now",
+    "year": 2000,
+    "dur": 174
    },
    {
     "id": "V83JR2IoI8k",

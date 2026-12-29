@@ -89,5 +89,5 @@ dialog p{margin:16px 0 0;font-size:15px}dialog b{display:block;margin-top:4px;ov
 .tv aside{grid-area:2/2;min-height:0}.tv .guide{grid-area:3/1/4/3;display:grid;align-content:start;overflow:hidden}
 .tv .credit .artist{font-size:32px}.tv .credit .title{font-size:25px}.tv .credit a{display:none}
 .tv nav{grid-template-columns:1fr 1fr;gap:7px 14px}.tv nav button{font-size:18px}.tv nav button span{padding:9px 10px}
-.squat nav{grid-template-columns:repeat(3,1fr);gap:6px 10px}.squat nav button span{padding:7px 8px}
+.squat nav{grid-template-columns:repeat(3,1fr);gap:4px 10px}.squat nav button span{padding:3px 8px}
 @media(orientation:portrait){.tv #turn{display:block;position:fixed;left:0;right:0;bottom:0;margin:0;padding:40px;background:#000;color:#fff;font:70px/1.1 var(--fat);text-align:center}}

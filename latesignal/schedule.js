@@ -1,7 +1,8 @@
 // The whole broadcast is a pure function of the clock, so every visitor computes the same answer.
 export const GAP = 4;                       // seconds between videos
 const EPOCH = Date.UTC(2026, 0, 1) / 1000;
-const KEEP_APART = 10;                      // no video repeats within this many slots across a reshuffle
+const KEEP_APART = 20;                      // no video repeats within this many slots across a reshuffle
+const FAR = 20;                             // bands are kept up to this many slots apart, if the channel has enough of them
 
 function rng(text) {                        // string -> repeatable random numbers
   let h = 2166136261;
@@ -14,50 +15,60 @@ function rng(text) {                        // string -> repeatable random numbe
   };
 }
 
-function shuffled(videos, seed) {
-  const r = rng(seed), a = [...videos];
+function shuffled(videos, r) {
+  const a = [...videos];
   for (let i = a.length - 1; i > 0; i--) {
     const j = Math.floor(r() * (i + 1));
     [a[i], a[j]] = [a[j], a[i]];
   }
-  // avoid the same artist twice in a row
-  const ok = (i) => !a[i] || (i < 1 || a[i].artist !== a[i - 1].artist) && (!a[i + 1] || a[i].artist !== a[i + 1].artist);
-  for (let i = 1; i < a.length; i++) {
-    if (a[i].artist !== a[i - 1].artist) continue;
-    for (let k = 1; k < a.length; k++) {
-      const j = (i + k) % a.length;
-      [a[i], a[j]] = [a[j], a[i]];
-      if (ok(i) && ok(j) && ok(i + 1) && ok(i - 1)) break;
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-  }
   return a;
 }
 
+// Swaps videos among the first `free` places until the same band is well spread out. `before` is what played just before.
+// Only whole numbers are compared, so every browser ends up with the same order.
+function spread(a, free, before, r) {
+  const count = new Map(), all = [...before, ...a], off = before.length, n = a.length;
+  for (const v of a) count.set(v.artist, (count.get(v.artist) || 0) + 1);
+  // How far apart a band's videos should be: most of the way to perfectly even, so it still feels random.
+  const want = (v) => Math.min(FAR, Math.floor((n * 3) / (count.get(v.artist) * 4)));
+  const cost = (i) => {
+    let c = 0; const v = all[i], w = want(v);
+    for (let d = 1; d <= FAR; d++) for (const o of [all[i - d], all[i + d]]) {
+      if (!o) continue;
+      if (o.id === v.id && d <= KEEP_APART) c += 1000;
+      if (o.artist === v.artist && d < w) c += (w - d) * (w - d);
+    }
+    return c;
+  };
+  for (let round = 0; round < 12; round++) {
+    let clean = true;
+    for (let i = off; i < off + free; i++) {
+      if (!cost(i)) continue;
+      clean = false;
+      for (let tries = 0; tries < 40; tries++) {
+        const j = off + Math.floor(r() * free), was = cost(i) + cost(j);
+        [all[i], all[j]] = [all[j], all[i]];
+        if (cost(i) + cost(j) < was) break;
+        [all[i], all[j]] = [all[j], all[i]];
+      }
+    }
+    if (clean) break;
+  }
+  return all.slice(off);
+}
+
 const cache = new Map();
+function remember(key, make) {
+  if (!cache.has(key)) { if (cache.size > 60) cache.clear(); cache.set(key, make()); }
+  return cache.get(key);
+}
+function draft(channel, key) {
+  return remember('draft/' + key, () => { const r = rng(key); return spread(shuffled(channel.videos, r), channel.videos.length, [], r); });
+}
 export function cycleOrder(channel, seed, n) {
   const key = `${seed}/${channel.id}/${n}`;
-  if (cache.has(key)) return cache.get(key);
-  const a = shuffled(channel.videos, key);
-  const tail = shuffled(channel.videos, `${seed}/${channel.id}/${n - 1}`).slice(-KEEP_APART);
-  const recent = new Set(tail.map((v) => v.id));
-  const fits = (i) => {
-    const before = i ? a[i - 1] : tail[tail.length - 1];
-    return before.artist !== a[i].artist && (!a[i + 1] || a[i + 1].artist !== a[i].artist);
-  };
-  // Only the front half is changed, so the last few videos always match what the next cycle expects.
-  for (let i = 0; i < KEEP_APART; i++) {
-    if (!recent.has(a[i].id) && fits(i)) continue;
-    for (let j = KEEP_APART; j < a.length - KEEP_APART - 1; j++) {
-      if (recent.has(a[j].id)) continue;
-      [a[i], a[j]] = [a[j], a[i]];
-      if (fits(i) && fits(j)) break;
-      [a[i], a[j]] = [a[j], a[i]];
-    }
-  }
-  if (cache.size > 40) cache.clear();
-  cache.set(key, a);
-  return a;
+  // Only the first half moves here, so the end of a cycle is always the end of its draft, which is what the next one starts from.
+  return remember(key, () => spread(draft(channel, key), channel.videos.length >> 1, draft(channel, `${seed}/${channel.id}/${n - 1}`).slice(-FAR), rng(key + '/join')));
 }
 
 // Slots from the one on air at `now` (unix seconds) up to `until`.
