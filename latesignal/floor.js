@@ -23,7 +23,7 @@ const ICONS = {
   spin: ['#b4f22b', '<path d="M19.500 13.500A7.800 7.800 0 1 1 17 6.500" stroke-width="3.400"/><path d="M20.500 1.500v8.500H12z" fill="currentColor" stroke="none"/>'],
   lighter: ['#ff9a1f', '<path d="M12 .8q6 5.700 2.600 9.700h-5.200Q6 6.500 12 .8zM6 12.500h12V23H6z" fill="currentColor" stroke="none"/>'],
 };
-const MOSHERS = new Set(['punk', 'metal', 'numetal']), LAP = 3.5;   // three of these standing close start a pit; seconds per lap
+const MOSHERS = new Set(['poppunk', 'punk', 'metal', 'numetal']), LAP = 3.5;   // three of these standing close start a pit; seconds per lap
 
 export function setupFloor({ channels, getChannel, now, tune, playing }) {
   if (!address) return { follow() {} };
