@@ -119,4 +119,4 @@
 .tv .bubble{bottom:calc(100% + 2px - (1000 - var(--z))*.022px);font-size:13px;line-height:1.15;border-width:2px;padding:1px 6px 3px}.tv .song{font-size:13px;margin-top:1px}.tv .bubble::after{display:none}
 .tv .stage{top:36px}.tv .lights{height:60px}.tv .dancer{width:62px;margin-left:-31px}.tv .dancer .tag{font-size:13px;padding:0 5px}
 .tv.dancing aside{justify-content:flex-start}.tv.dancing.squat aside{justify-content:space-between}
-.tv.dancing:not(.squat) nav{grid-template-columns:repeat(3,1fr);gap:4px 10px}.tv.dancing:not(.squat) nav button{font-size:14px;line-height:1.15}.tv.dancing:not(.squat) nav button b{width:28px}.tv.dancing:not(.squat) nav button span{padding:2px 6px;align-self:center}
+.tv.dancing:not(.squat) nav{grid-template:repeat(var(--third),auto)/repeat(3,1fr);gap:4px 10px}.tv.dancing:not(.squat) nav button{font-size:14px;line-height:1.15}.tv.dancing:not(.squat) nav button b{width:28px}.tv.dancing:not(.squat) nav button span{padding:2px 6px;align-self:center}

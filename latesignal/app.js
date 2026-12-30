@@ -194,6 +194,7 @@ $('soonNo').onclick = () => { if (offer) declined.add(offer.key); offer = null; 
 // Full screen covers anything opened before it, so open the box again on top
 document.addEventListener('fullscreenchange', () => { const box = $('soon'); if (!box.hidden) { box.hidePopover?.(); box.showPopover?.(); } });
 
+$('channels').style.cssText = `--half:${Math.ceil(channels.length / 2)};--third:${Math.ceil(channels.length / 3)}`;   // rows for two or three columns
 const buttons = channels.map((c, i) => {
   const b = el('button'); b.append(el('b', '', i + 1), el('span', '', c.name)); b.style.setProperty('--c', chip(c.id)); b.onclick = () => tune(c); $('channels').append(b); return b;
 });
