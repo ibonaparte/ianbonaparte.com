@@ -79,7 +79,6 @@ nav button[aria-current=true]:focus-visible{outline-color:var(--yellow)}
 .slot:hover i,.slot:focus-visible i,.slot[aria-pressed=true] i{opacity:1}.slot[aria-pressed=true] path{fill:currentColor;stroke:#fff;stroke-width:2.2}
 .slot[aria-pressed=true] span:first-child{padding-right:23px}
 @media(hover:none){.slot:hover{background:var(--blue)}.slot[aria-pressed=false]:hover i{opacity:0}}
-.hint{margin:0;padding:4px 10px;color:#c9d3ff;font-size:15px}.tv .hint{display:none}
 .times span{color:var(--yellow);padding:2px 8px;font-variant-numeric:tabular-nums}.times .name{color:var(--ink);padding:2px 10px}
 .row.on .slot:first-child:hover{background:#b5301f}.row.on .slot:first-child{background:#9c2418;border-color:#c94435 #5e130b #5e130b #c94435}.row.on .slot:first-child .t{color:#ffd9d3}
 footer{padding-top:16px;padding-bottom:28px}footer p{margin:0;display:inline-block;background:#000;color:#fff;font-size:15px;padding:7px 12px}

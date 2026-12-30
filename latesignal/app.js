@@ -206,8 +206,6 @@ const guideRows = [null, ...channels].map((c) => {
   row.append(name, el('div', 'track')); $('guide').append(row); return row;
 });
 
-$('guide').append(el('p', 'hint', 'Press any song to love it. You\'ll get a heads-up before it starts.'));
-
 function drawGuide(t) {
   const span = innerWidth < 900 && !inTvView() ? 10 * 60 : 24 * 60;
   const step = 300;                                      // time labels every five minutes
