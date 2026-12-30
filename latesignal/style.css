@@ -58,6 +58,13 @@ nav button[aria-current=true]{background:var(--c);color:#000;transform:translate
 nav button[aria-current=true] b{background:#000;color:var(--c)}
 nav button[aria-current=true]:focus-visible{outline-color:var(--yellow)}
 
+/* Beside the set, the credits and channels never stand taller than the TV. If there's too little room, the channel list scrolls. */
+@media(min-width:901px){
+ html:not(.tv) aside{height:0;min-height:100%;gap:8px}html:not(.tv) .credit{flex:none}
+ html:not(.tv) nav{grid-template-columns:1fr 1fr;gap:5px 8px;min-height:0;overflow-y:auto;scrollbar-width:thin;margin:0 -10px -8px;padding:8px 10px}
+ html:not(.tv) nav button{font-size:14px;line-height:1.15;min-height:34px}html:not(.tv) nav button b{width:28px}html:not(.tv) nav button span{padding:1px 7px;align-self:center}
+ html:not(.tv) nav button:hover{transform:translateX(-3px)}html:not(.tv) nav button[aria-current=true]{transform:rotate(-1.2deg)}}
+
 /* The guide: modelled on the cable listings channel. Leave as is. */
 .guide{grid-column:1/-1;background:var(--blue-lo);border:2px solid var(--blue-lo)}
 .row{display:grid;grid-template-columns:150px minmax(0,1fr);height:54px}.row.times{height:32px}

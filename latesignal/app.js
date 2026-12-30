@@ -44,6 +44,8 @@ function tune(c) {
   follow(c);
   floor.follow();
   resync();
+  const list = $('channels'), b = buttons[channels.indexOf(c)].getBoundingClientRect(), box = list.getBoundingClientRect();
+  list.scrollTop += Math.min(0, b.top - box.top - 8) + Math.max(0, b.bottom - box.bottom + 8);   // in a small window the list scrolls, so keep this channel in sight
 }
 function resync() { loaded = cued = failed = null; paused = false; guideKey = ''; tick(); }
 
